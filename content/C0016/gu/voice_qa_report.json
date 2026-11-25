@@ -1,0 +1,310 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 50,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "narration_asr",
+        "speech_rate"
+      ],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 51.34,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.6 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 5: CER 0.174 length ratio 0.87 (warn) — listen and regenerate if mispronounced"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "દેવ્રાજે એક રાજાનો અશ્વચોર્યો."
+          },
+          {
+            "scene": 2,
+            "cer": 0.143,
+            "length_ratio": 1.0,
+            "heard": "રામના પૂરવદ સગરે હિમવાન અને વિંધ્યવતચે યગનમાંડ્યો."
+          },
+          {
+            "scene": 3,
+            "cer": 0.062,
+            "length_ratio": 1.03,
+            "heard": "પઉત્ર અંશુમાન, માહરથી, ધનોરધાર, યગ્નાના અશવની રક્ષા કરતો હતો."
+          },
+          {
+            "scene": 4,
+            "cer": 0.071,
+            "length_ratio": 1.04,
+            "heard": "પણ યગને ના પરવે એક રાક્ષસ્જેવી આક્રૂતી અશવને હરી ગઈ"
+          },
+          {
+            "scene": 5,
+            "cer": 0.174,
+            "length_ratio": 0.87,
+            "heard": "એ રાક્ષસ નો તો? રાક્ષસ રુપે સ્વય મિં રહતા."
+          },
+          {
+            "scene": 6,
+            "cer": 0.08,
+            "length_ratio": 1.0,
+            "heard": "પૂરોહીતો બોલયા કે યગન ખંડિત થાય તો સોનું અમંંગળ થાય."
+          },
+          {
+            "scene": 7,
+            "cer": 0.074,
+            "length_ratio": 1.04,
+            "heard": "પ્યારે સગરે સાહી થજાર પુત્રોને આખી પ્રુથ્વી શોધવા મોકલ્યા."
+          },
+          {
+            "scene": 8,
+            "cer": 0.08,
+            "length_ratio": 0.96,
+            "heard": "વજ્ર જેવા હાથે ધર્તી ખોદ આ તેઓ રસાતળ સુધી પ�ંચયા"
+          },
+          {
+            "scene": 9,
+            "cer": 0.125,
+            "length_ratio": 1.04,
+            "heard": "ધધર્તિ કણસી ઉઠી નીચે નાગોને જીવોનો આર્તનાદ ઉઠેઓ"
+          },
+          {
+            "scene": 10,
+            "cer": 0.04,
+            "length_ratio": 0.96,
+            "heard": "આખી ધર્તી ખોદાતી જોઈ ગભરાયલા દેવો બ્રમા પાસે ગયા."
+          },
+          {
+            "scene": 11,
+            "cer": 0.043,
+            "length_ratio": 1.0,
+            "heard": "દેવોયે કહ્યું સગર પુત્રો દરેક જીવની ચોર માને છે."
+          }
+        ],
+        "transcripts": [
+          "QA cache (wav hash)",
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 4: speech rate +28% vs gu reference"
+      ],
+      "data": {
+        "reference_letters_per_s": 5.808,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.64,
+            "letters_per_s": 5.68,
+            "deviation": -0.022
+          },
+          {
+            "scene": 2,
+            "seconds": 4.96,
+            "letters_per_s": 5.65,
+            "deviation": -0.027
+          },
+          {
+            "scene": 3,
+            "seconds": 5.52,
+            "letters_per_s": 5.8,
+            "deviation": -0.001
+          },
+          {
+            "scene": 4,
+            "seconds": 3.76,
+            "letters_per_s": 7.45,
+            "deviation": 0.283
+          },
+          {
+            "scene": 5,
+            "seconds": 3.84,
+            "letters_per_s": 5.99,
+            "deviation": 0.031
+          },
+          {
+            "scene": 6,
+            "seconds": 4.32,
+            "letters_per_s": 5.79,
+            "deviation": -0.003
+          },
+          {
+            "scene": 7,
+            "seconds": 4.24,
+            "letters_per_s": 6.37,
+            "deviation": 0.097
+          },
+          {
+            "scene": 8,
+            "seconds": 3.92,
+            "letters_per_s": 6.38,
+            "deviation": 0.098
+          },
+          {
+            "scene": 9,
+            "seconds": 4.48,
+            "letters_per_s": 5.36,
+            "deviation": -0.077
+          },
+          {
+            "scene": 10,
+            "seconds": 4.8,
+            "letters_per_s": 5.21,
+            "deviation": -0.103
+          },
+          {
+            "scene": 11,
+            "seconds": 4.48,
+            "letters_per_s": 5.13,
+            "deviation": -0.117
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 22,
+        "window_median": 0.707,
+        "window_min": 0.575,
+        "scene_min": 0.674,
+        "median_f0": 164,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-25T10:58:50+0530",
+  "id": 189
+}

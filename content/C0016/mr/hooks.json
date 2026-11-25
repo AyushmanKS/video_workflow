@@ -1,0 +1,135 @@
+[
+  {
+    "text": "देवराजांनी एका राजाचा अश्व चोरला.",
+    "type": "contradiction (pays off the Ep13 card)",
+    "spoken_s": 2.65,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "First beat (how could the king of gods steal a horse?) is opened by the hook and answered at the verse card (scene 5, Indra in a rakshasa's form, 1.39.7–8), starting at about 19.7 s. The main loop (what does the theft set loose?) escalates through the priests' warning, Sagara's command and the digging (scenes 6–9) and closes in scene 10, when the troubled gods themselves go to Brahma because the whole earth is being dug (1.39.23–25), ending at about 89% of runtime by lint. Scene 11 (the gods' report, 1.39.26) and the Next card open the next question; they are not counted as the payoff.",
+    "reasoning": "Selected: highest total. It pays off the Ep13 card ('The Stolen Horse') at once and makes it a contradiction: the king of the gods takes the horse of a human king's sacrifice. True to 1.39.7–8 (वासवः… यज्ञियाश्वमपाहरत्); 'stole' is the text's own sense (अपाहरत्; हर्तारम्, 1.39.10; यज्ञहरः, 1.39.26). It leads on wonder and contradiction, never on the rakshasa form or the digging, as the sensitivity plan asks, and it does not name Indra, so the verse card (scene 5) still lands as the reveal. Frame 0 (a white horse led away from a sacrificial fire by a faceless storm shape) reads muted as 'something took the horse'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "रामाच्या पूर्वजांचा अश्व एका देवाने नेला.",
+    "type": "bold claim (resonance, 1.39.2)",
+    "spoken_s": 3.15,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (Rama calls Sagara पूर्वजो मे, 1.39.2) and strongly resonant, but 'lost' is weaker than 'stole', and it runs over 3.0 s in gu, te and mr. Kept as the G1 fallback for en and hi.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "एका देवाने राजाच्या यज्ञाचा अश्व चोरला.",
+    "type": "contradiction (the brief's form)",
+    "spoken_s": 3.15,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True and clear, but slower (en 2.99 s, at the limit) and less sharp than the king-against-king contrast.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "यज्ञाचा अश्व चोरण्याचे धाडस कोणी केले?",
+    "type": "question",
+    "spoken_s": 3.15,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 1,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 19,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "A real question, but no name, number or image; weak stake.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "एका अश्वासाठी साठ हजार राजपुत्रांनी पृथ्वी खणली.",
+    "type": "number",
+    "spoken_s": 3.98,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (1.39.14–15, 18, 21) and specific, but over 3.0 s in every language and it skips the theft that pays off the card.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "साठ हजार राजपुत्र खणत गेले, पृथ्वी आक्रंदली.",
+    "type": "sensory in medias res (1.39.19)",
+    "spoken_s": 3.81,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 5,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "The strongest sound image (1.39.19 ननाद), but over 3.0 s in most languages and it opens on the harm passage, which the sensitivity plan keeps restrained.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "राक्षसरूपात इंद्राने यज्ञाचा अश्व चोरला.",
+    "type": "forbidden or unknown detail",
+    "spoken_s": 3.48,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 20,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Gives the reveal away in the first second and 'disguised' tilts toward mockery of a deity; rejected by the sensitivity plan.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

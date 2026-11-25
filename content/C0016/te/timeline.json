@@ -1,0 +1,227 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 49.87,
+  "frames": 1496,
+  "first_word": 0.15,
+  "hook_end": 3.27,
+  "verses": [
+    {
+      "index": 4,
+      "start": 19.19,
+      "end": 22.58
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.9,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.27,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 2.9,
+      "cut": 3.45,
+      "end": 8.19,
+      "draw_end": 4.25,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.45,
+      "narration_end": 8.01,
+      "kind": "story",
+      "image": 1,
+      "shot": "EWS",
+      "move": "pull",
+      "accent": "ayodhya",
+      "emphasis": "సగరుని యాగం"
+    },
+    {
+      "start": 8.19,
+      "cut": 8.19,
+      "end": 13.33,
+      "draw_end": 8.99,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.19,
+      "narration_end": 13.15,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "emphasis": "అంశుమంతుడు"
+    },
+    {
+      "start": 13.33,
+      "cut": 13.33,
+      "end": 18.64,
+      "draw_end": 14.13,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.33,
+      "narration_end": 18.69,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine"
+    },
+    {
+      "start": 18.64,
+      "cut": 19.19,
+      "end": 22.58,
+      "draw_end": 21.79,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 19.19,
+      "narration_end": 22.63,
+      "kind": "verse",
+      "image": 4
+    },
+    {
+      "start": 22.58,
+      "cut": 23.13,
+      "end": 27.23,
+      "draw_end": 23.93,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 23.13,
+      "narration_end": 27.05,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 27.23,
+      "cut": 27.23,
+      "end": 31.41,
+      "draw_end": 28.03,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 27.23,
+      "narration_end": 31.23,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 31.41,
+      "cut": 31.41,
+      "end": 35.19,
+      "draw_end": 32.166,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 31.41,
+      "narration_end": 35.01,
+      "kind": "story",
+      "image": 7,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "అశ్వాన్ని అపహరించిన దేవుడెవరు?"
+    },
+    {
+      "start": 35.19,
+      "cut": 35.19,
+      "end": 39.83,
+      "draw_end": 35.99,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 35.19,
+      "narration_end": 39.43,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 39.83,
+      "cut": 39.83,
+      "end": 43.96,
+      "draw_end": 40.63,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 39.83,
+      "narration_end": 44.23,
+      "kind": "story",
+      "image": 9,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "బ్రహ్మ వద్దకు"
+    },
+    {
+      "start": 43.96,
+      "cut": 44.41,
+      "end": 49.87,
+      "draw_end": 45.21,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 44.41,
+      "narration_end": 48.89,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "తర్వాత: బ్రహ్మ సమాధానం"
+    }
+  ]
+}

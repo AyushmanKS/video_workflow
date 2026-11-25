@@ -1,0 +1,227 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 50.75,
+  "frames": 1522,
+  "first_word": 0.15,
+  "hook_end": 2.79,
+  "verses": [
+    {
+      "index": 4,
+      "start": 18.07,
+      "end": 21.86
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.42,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.79,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 2.42,
+      "cut": 2.97,
+      "end": 8.11,
+      "draw_end": 3.77,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.97,
+      "narration_end": 7.93,
+      "kind": "story",
+      "image": 1,
+      "shot": "EWS",
+      "move": "pull",
+      "accent": "ayodhya",
+      "emphasis": "સગરનો યજ્ઞ"
+    },
+    {
+      "start": 8.11,
+      "cut": 8.11,
+      "end": 13.81,
+      "draw_end": 8.91,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.11,
+      "narration_end": 13.63,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "emphasis": "અંશુમાન"
+    },
+    {
+      "start": 13.81,
+      "cut": 13.81,
+      "end": 17.52,
+      "draw_end": 14.552,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.81,
+      "narration_end": 17.57,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine"
+    },
+    {
+      "start": 17.52,
+      "cut": 18.07,
+      "end": 21.86,
+      "draw_end": 20.723,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 18.07,
+      "narration_end": 21.91,
+      "kind": "verse",
+      "image": 4
+    },
+    {
+      "start": 21.86,
+      "cut": 22.41,
+      "end": 26.91,
+      "draw_end": 23.21,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 22.41,
+      "narration_end": 26.73,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 26.91,
+      "cut": 26.91,
+      "end": 31.33,
+      "draw_end": 27.71,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 26.91,
+      "narration_end": 31.15,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 31.33,
+      "cut": 31.33,
+      "end": 35.43,
+      "draw_end": 32.13,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 31.33,
+      "narration_end": 35.25,
+      "kind": "story",
+      "image": 7,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "અશ્વ કયા દેવે ચોર્યો?"
+    },
+    {
+      "start": 35.43,
+      "cut": 35.43,
+      "end": 40.31,
+      "draw_end": 36.23,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 35.43,
+      "narration_end": 39.91,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 40.31,
+      "cut": 40.31,
+      "end": 44.84,
+      "draw_end": 41.11,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 40.31,
+      "narration_end": 45.11,
+      "kind": "story",
+      "image": 9,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "બ્રહ્મા પાસે"
+    },
+    {
+      "start": 44.84,
+      "cut": 45.29,
+      "end": 50.75,
+      "draw_end": 46.09,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 45.29,
+      "narration_end": 49.77,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "આગળ: બ્રહ્માનો ઉત્તર"
+    }
+  ]
+}

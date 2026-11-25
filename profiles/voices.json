@@ -110,6 +110,11 @@
       "window": 0.45,
       "scene": 0.6,
       "basis": "2026-11-16: Malini self windows median 0.62/p10 0.53/min 0.48; other female median 0.42; male 0.20; reference = centroid of 4 test lines"
+    },
+    "af_heart": {
+      "window": 0.5,
+      "scene": 0.65,
+      "basis": "2026-11-25 calibration (owner approved): Kokoro af_heart is one deterministic voice; 66 en scenes Ep09-14 scored min 0.669, p10 0.76, median 0.842 against profiles/voices/en_af_heart reference; short hooks (2.7-3.0 s) score lowest (0.669-0.784), so the Veena-era 0.7 scene bar false-alarmed on a 2.8 s hook"
     }
   }
 }

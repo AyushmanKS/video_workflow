@@ -1,0 +1,227 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 50.83,
+  "frames": 1524,
+  "first_word": 0.15,
+  "hook_end": 2.79,
+  "verses": [
+    {
+      "index": 4,
+      "start": 19.99,
+      "end": 23.7
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.42,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.79,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 2.42,
+      "cut": 2.97,
+      "end": 8.19,
+      "draw_end": 3.77,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.97,
+      "narration_end": 8.01,
+      "kind": "story",
+      "image": 1,
+      "shot": "EWS",
+      "move": "pull",
+      "accent": "ayodhya",
+      "emphasis": "सगरांचा यज्ञ"
+    },
+    {
+      "start": 8.19,
+      "cut": 8.19,
+      "end": 14.29,
+      "draw_end": 8.99,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.19,
+      "narration_end": 14.11,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "emphasis": "अंशुमान"
+    },
+    {
+      "start": 14.29,
+      "cut": 14.29,
+      "end": 19.44,
+      "draw_end": 15.09,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 14.29,
+      "narration_end": 19.49,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine"
+    },
+    {
+      "start": 19.44,
+      "cut": 19.99,
+      "end": 23.7,
+      "draw_end": 22.59,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 19.99,
+      "narration_end": 23.75,
+      "kind": "verse",
+      "image": 4
+    },
+    {
+      "start": 23.7,
+      "cut": 24.25,
+      "end": 28.27,
+      "draw_end": 25.05,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 24.25,
+      "narration_end": 28.09,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 28.27,
+      "cut": 28.27,
+      "end": 32.53,
+      "draw_end": 29.07,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 28.27,
+      "narration_end": 32.35,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 32.53,
+      "cut": 32.53,
+      "end": 36.55,
+      "draw_end": 33.33,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 32.53,
+      "narration_end": 36.37,
+      "kind": "story",
+      "image": 7,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "अश्व कोणत्या देवाने चोरला?"
+    },
+    {
+      "start": 36.55,
+      "cut": 36.55,
+      "end": 41.91,
+      "draw_end": 37.35,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 36.55,
+      "narration_end": 41.51,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 41.91,
+      "cut": 41.91,
+      "end": 45.72,
+      "draw_end": 42.672,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 41.91,
+      "narration_end": 45.99,
+      "kind": "story",
+      "image": 9,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "ब्रह्मदेवांकडे"
+    },
+    {
+      "start": 45.72,
+      "cut": 46.17,
+      "end": 50.83,
+      "draw_end": 46.97,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 46.17,
+      "narration_end": 49.85,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "पुढे: ब्रह्मदेवांचे उत्तर"
+    }
+  ]
+}

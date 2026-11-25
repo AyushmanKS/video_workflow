@@ -1,0 +1,302 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 50.93,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.5 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "देवराज ने चुराया एक राजा का घोडा।"
+          },
+          {
+            "scene": 2,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "राम की पूर्वज सगर ने हिमवान और विंध्य के बीच यग्य रचा"
+          },
+          {
+            "scene": 3,
+            "cer": 0.029,
+            "length_ratio": 1.03,
+            "heard": "सगर के पौत्र अन्शुमान, महारती, धनुर्धर, यग्य के अश्वकी रक्षा करता था।"
+          },
+          {
+            "scene": 4,
+            "cer": 0.033,
+            "length_ratio": 1.0,
+            "heard": "पर यग्य के पर्व पर एक राक्षसी आक्रिती अश्वकों हर ले गई."
+          },
+          {
+            "scene": 5,
+            "cer": 0.0,
+            "length_ratio": 1.05,
+            "heard": "वह राक्षस नहीं, राक्षस रूप में स्वयम इंद्र थे।"
+          },
+          {
+            "scene": 6,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "पुरोहित बोले कि यग्य भंग हुआ तो सबका अमंगल होगा."
+          },
+          {
+            "scene": 7,
+            "cer": 0.071,
+            "length_ratio": 1.04,
+            "heard": "तब सगर ने अपने 60,000 पुत्रों को सारी प्रित्वी खोचने भेजा।"
+          },
+          {
+            "scene": 8,
+            "cer": 0.08,
+            "length_ratio": 1.0,
+            "heard": "वज्रसी भुजाओं से धर्तीक होते, वे रसातल तक जा पहुँचे."
+          },
+          {
+            "scene": 9,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "धर्ती कराह उठी, नीचे नागों और प्राणियों का आर्तनाद उठा."
+          },
+          {
+            "scene": 10,
+            "cer": 0.077,
+            "length_ratio": 0.96,
+            "heard": "सारी धर्ती खुती देख घबराय देवता ब्रह्मा के पास गए।"
+          },
+          {
+            "scene": 11,
+            "cer": 0.036,
+            "length_ratio": 1.0,
+            "heard": "देवताओं ने कहा सगर के पुत्र हर प्राणी को चोड समझ रहे हैं."
+          }
+        ],
+        "transcripts": [
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 6.114,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.2,
+            "letters_per_s": 4.69,
+            "deviation": -0.233
+          },
+          {
+            "scene": 2,
+            "seconds": 4.88,
+            "letters_per_s": 5.74,
+            "deviation": -0.061
+          },
+          {
+            "scene": 3,
+            "seconds": 6.16,
+            "letters_per_s": 5.68,
+            "deviation": -0.071
+          },
+          {
+            "scene": 4,
+            "seconds": 4.64,
+            "letters_per_s": 6.47,
+            "deviation": 0.058
+          },
+          {
+            "scene": 5,
+            "seconds": 3.68,
+            "letters_per_s": 5.98,
+            "deviation": -0.022
+          },
+          {
+            "scene": 6,
+            "seconds": 4.16,
+            "letters_per_s": 5.77,
+            "deviation": -0.056
+          },
+          {
+            "scene": 7,
+            "seconds": 3.92,
+            "letters_per_s": 7.14,
+            "deviation": 0.168
+          },
+          {
+            "scene": 8,
+            "seconds": 4.64,
+            "letters_per_s": 5.39,
+            "deviation": -0.118
+          },
+          {
+            "scene": 9,
+            "seconds": 4.4,
+            "letters_per_s": 5.91,
+            "deviation": -0.033
+          },
+          {
+            "scene": 10,
+            "seconds": 4.08,
+            "letters_per_s": 6.37,
+            "deviation": 0.042
+          },
+          {
+            "scene": 11,
+            "seconds": 4.96,
+            "letters_per_s": 5.65,
+            "deviation": -0.076
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 21,
+        "window_median": 0.729,
+        "window_min": 0.599,
+        "scene_min": 0.696,
+        "median_f0": 185,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-25T10:52:53+0530",
+  "id": 185
+}

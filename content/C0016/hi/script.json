@@ -1,0 +1,433 @@
+{
+  "title": "यज्ञ-अश्व की चोरी | रामायण भाग 14",
+  "topic": "Vishvamitra tells Rama, at his request, how his forefather Sagara held the sacrifice: between Himavan and the Vindhyas, with Anshuman guarding the horse; on a parva day Indra, taking a rakshasa's form, carries off the sacrificial horse; the priests warn that a broken rite brings ill to all; Sagara sends his sixty thousand sons to search the sea-girt earth and dig until the horse is found; they dig down to Rasatala, the earth cries out and cries rise from the beings below; the troubled gods go to Brahma and report that Sagara's sons take every creature for the thief (Valmiki Ramayana 1.39.1–26; Next card 1.40.1)",
+  "style": "chalk",
+  "language": "hi",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "देवराज ने चुराया एक राजा का घोड़ा।",
+      "keywords": [
+        "देवराज",
+        "घोड़ा।"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a sacrificial ground at night under a dark sky, on the left a square red-brick fire altar with a tall steady sacrificial fire and open dark board around its flames, on the right {yajna_ashva} drawn large, about a third of the frame height, in clean side view facing right, walking calmly away from the altar, its four legs clear and apart, beside and just ahead of the horse on the far right {indra_storm} rising tall, a long soft wisp of cloud drifting beside the horse's garland, a wide band of open dark board between the altar and the horse, open dark board around the horse's head and ears and around the rounded top of the storm, the storm staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 16101
+    },
+    {
+      "narration": "राम के पूर्वज सगर ने हिमवान और विंध्य के बीच यज्ञ रचा।",
+      "keywords": [
+        "सगर",
+        "यज्ञ"
+      ],
+      "emphasis": "सगर का यज्ञ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a wide sacrificial ground on an open plain at dusk in warm golden light, far on the left horizon a range of pale golden snowy peaks, far on the right horizon a range of low rounded dark brown hills, the two ranges facing each other across the plain, in the centre a square red-brick fire altar with a tall steady fire, {sagara} standing on the left beside the altar in three-quarter side view facing right, his right hand, the near arm, raised a little toward the fire with the palm open, held clear of his body, his left arm at his side held a little away from the body, open dark board around his head and crown and around the flames, the peaks and hills staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "move": "pull",
+      "transition": "erase",
+      "accent": "ayodhya",
+      "seed": 16102
+    },
+    {
+      "narration": "सगर के पौत्र अंशुमान, महारथी धनुर्धर, यज्ञ के अश्व की रक्षा करता था।",
+      "keywords": [
+        "अंशुमान,",
+        "रक्षा"
+      ],
+      "emphasis": "अंशुमान",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the edge of the sacrificial ground in warm morning light, {yajna_ashva} standing on the left in clean side view facing left, its four legs clear and apart, its head held high, {anshuman}, a grown man, standing on the right in three-quarter side view facing left, watchful, a small quiver on his back, the bow held upright in his left hand clear of his body, his right arm at his side held a little away from the body, a wide gap of open board between the prince and the horse, open dark board around both heads and around the top of the bow, a low line of distant warm brown hills staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "dust",
+      "accent": "ayodhya",
+      "seed": 16103
+    },
+    {
+      "narration": "पर यज्ञ के पर्व पर एक राक्षस-सी आकृति अश्व को हर ले गई।",
+      "keywords": [
+        "राक्षस-सी",
+        "हर"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, the sacrificial ground at night lit by thin threads of golden lightning, {indra_storm} drawn large on the left, rising tall and leaning toward the right, {yajna_ashva} on the right in clean side view facing left, standing calm with its head held high, its four legs clear and apart, a long soft wisp of cloud drifting beside the horse's garland, a low plain wooden sacrificial post standing empty in the lower centre, a wide band of open board between the storm and the horse, open dark board around the horse's head and around the rounded top of the storm, the storm staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "static",
+      "transition": "flash",
+      "accent": "divine",
+      "seed": 16104
+    },
+    {
+      "narration": "वह राक्षस नहीं, राक्षस-रूप में स्वयं इंद्र थे।",
+      "keywords": [
+        "इंद्र",
+        "राक्षस-रूप"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [],
+      "quote_src": "VR 1.39.7–8 (vulgate)",
+      "visual": "the verse written in chalk",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "तस्य पर्वणि तं यज्ञं",
+        "यजमानस्य वासवः।",
+        "राक्षसीं तनुमास्थाय",
+        "यज्ञियाश्वमपाहरत्॥"
+      ],
+      "source": "Valmiki Ramayana 1.39.7–8 (vulgate)",
+      "edition": "vulgate (sa.wikisource)"
+    },
+    {
+      "narration": "पुरोहित बोले कि यज्ञ भंग हुआ तो सबका अमंगल होगा।",
+      "keywords": [
+        "भंग",
+        "अमंगल"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "bell"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the sacrificial ground at first light, a square red-brick fire altar with a low steady fire far behind in the centre, {yajna_priest} standing on the left in three-quarter side view facing right, both forearms raised before him with the palms open in alarm, held clear of his body against open board, {sagara} standing on the right in three-quarter side view facing left, listening gravely, both arms at his sides held a little away from the body, a wide gap of open board between the priest and the king, open dark board around both heads and the crown, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "static",
+      "transition": "erase",
+      "accent": "ayodhya",
+      "seed": 16006
+    },
+    {
+      "narration": "तब सगर ने अपने साठ हज़ार पुत्रों को सारी पृथ्वी खोजने भेजा।",
+      "keywords": [
+        "साठ",
+        "पृथ्वी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "conch"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a wide plain seen from a low hill at dawn in warm golden light, {sagara} standing on the hilltop on the left in three-quarter side view facing right, his right arm, the near arm, extended forward with the palm open, pointing out across the land, held clear of his body, his left arm at his side, below him on the right {sagara_sons_lights} streaming out across the plain toward the far horizon, where a distant sea is drawn as a few long pale golden lines, open dark board around the king's head and crown, the horizon staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "dust",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 16107
+    },
+    {
+      "narration": "वज्र-सी भुजाओं से धरती खोदते वे रसातल तक जा पहुँचे।",
+      "keywords": [
+        "वज्र-सी",
+        "रसातल"
+      ],
+      "emphasis": "घोड़ा किस देवता ने चुराया?",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "rocks"
+        },
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a vast landscape seen from high above at dusk, {dug_earth}, at the centre one great deep shaft cut down into the earth, its stepped walls of layered warm brown rock dropping away into darkness, far down inside the shaft a faint warm golden glow, small {sagara_sons_lights} scattered along the rims of the trenches, landscape only, the horizon staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "cut",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 16008
+    },
+    {
+      "narration": "धरती कराह उठी, नीचे नागों और प्राणियों का आर्तनाद उठा।",
+      "keywords": [
+        "कराह",
+        "आर्तनाद"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a broad dark landscape at night, long jagged cracks spreading across the ground from a deep trench in the centre, soft plumes of warm dust rising from the cracks, far down inside the cracks small trembling points of amber light, the land drawn as plain earth and rock, landscape only, the horizon staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "static",
+      "transition": "cut",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 16009
+    },
+    {
+      "narration": "सारी धरती खुदती देख घबराए देवता ब्रह्मा के पास गए।",
+      "keywords": [
+        "ब्रह्मा",
+        "धरती"
+      ],
+      "emphasis": "ब्रह्मा के पास",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, the open night sky above a low dark horizon of torn earth, {brahma_light} floating in the middle of the frame, {devas_light} rising toward it from the lower left in a gentle arc, each orb with open dark board around it, a wide band of open board between the orbs and the lotus, far below a thin line of trenches and dust along the horizon, the lotus and its rays staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "push",
+      "transition": "dust",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 16010
+    },
+    {
+      "narration": "देवताओं ने कहा, सगर के पुत्र हर प्राणी को चोर समझ रहे हैं।",
+      "keywords": [
+        "प्राणी",
+        "चोर"
+      ],
+      "emphasis": "आगे: ब्रह्मा का उत्तर",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the same framing as the opening: the sacrificial ground at night, on the left the square red-brick fire altar with a tall steady sacrificial fire and open dark board around its flames, on the right a low plain wooden sacrificial post standing empty with a loose marigold garland lying at its foot, far behind on the right long dark trenches of torn earth running toward a low horizon with soft plumes of dust, a few tiny golden lights scattered far along the trenches, a wide band of open dark board between the altar and the post, the horizon staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "black",
+      "accent": "ayodhya",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 16111
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 0,
+    "devanagari": "",
+    "title": "यज्ञ-अश्व की चोरी",
+    "series": "The Epic in Chalk",
+    "episode": "भाग 14",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.39.1–3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Rama, delighted at the end of Vishvamitra's tale, asks to hear in full how his forefather (पूर्वजो मे) held the sacrifice; Vishvamitra, as if smiling, begins"
+    },
+    {
+      "ref": "VR 1.39.4–5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Himavan, Shankara's father-in-law, and the Vindhya mountain face each other; between them Sagara's sacrifice took place"
+    },
+    {
+      "ref": "VR 1.39.6–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "that land is praised for sacrifice; Anshuman, a great chariot warrior with a firm bow, at Sagara's will, followed and guarded the horse (अश्वचर्याम्)"
+    },
+    {
+      "ref": "VR 1.39.7–8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "on a parva day of the sacrifice, Vasava (Indra), taking a rakshasa's body (राक्षसीं तनुमास्थाय), carried off the sacrificial horse (verse card 1.39.7cd–8ab)"
+    },
+    {
+      "ref": "VR 1.39.8–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "as the horse was carried off, all the priests told the sacrificer: the horse is being swiftly led away; kill the thief and bring back the horse; this breach in the rite will bring ill to us all (यज्ञच्छिद्रं… सर्वेषामशिवाय नः); see that the sacrifice is without breach (the order to kill is not narrated)"
+    },
+    {
+      "ref": "VR 1.39.11–13",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in the assembly the king told his sixty thousand sons: I see no way for rakshasas to reach this great rite, attended by blessed ones purified by mantras; go and search, my sons, and may good befall you"
+    },
+    {
+      "ref": "VR 1.39.14–15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "go over the whole sea-garlanded earth (समुद्रमालिनीं); each of you take one yojana; dig the earth until the horse is seen, seeking the horse-thief at my command"
+    },
+    {
+      "ref": "VR 1.39.16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "I, consecrated, with my grandson (पौत्रसहितः) and the priests, will stay here until the horse is seen (not narrated)"
+    },
+    {
+      "ref": "VR 1.39.17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "all the mighty princes, glad at heart and bound by their father's word, went over the earth"
+    },
+    {
+      "ref": "VR 1.39.18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "having gone over the whole earth and not seen the horse, each split a yojana of ground with arms like the touch of the thunderbolt (वज्रस्पर्शसमैर्भुजैः)"
+    },
+    {
+      "ref": "VR 1.39.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "with spears like thunderbolts and fearsome ploughs, the earth, being split, cried out (भिद्यमाना वसुमती ननाद)"
+    },
+    {
+      "ref": "VR 1.39.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "a fearsome cry arose from the nagas, asuras, rakshasas and beings as they were struck (narrated only as 'cries rose from serpents and beings below', sensitivity plan 2)"
+    },
+    {
+      "ref": "VR 1.39.21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "they split the earth sixty thousand yojanas, down to the matchless Rasatala"
+    },
+    {
+      "ref": "VR 1.39.22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "so the princes went all around Jambudvipa, crowded with mountains, digging (not narrated)"
+    },
+    {
+      "ref": "VR 1.39.23–24",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "then the gods with the gandharvas, asuras and serpents, troubled in mind, went to the Grandsire (Brahma) and, with downcast faces and in great fear, spoke"
+    },
+    {
+      "ref": "VR 1.39.25",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Lord, the whole earth is being dug by the sons of Sagara (पृथिवी सर्वा खन्यते सगरात्मजैः), and many great-souled water-dwellers are being struck (the second half is not narrated, sensitivity plan 2)"
+    },
+    {
+      "ref": "VR 1.39.26",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "'this is the stealer of our sacrifice, by him the horse is taken': saying so, the sons of Sagara harm all beings (narrated as 'took every creature for the thief'); the sarga ends"
+    },
+    {
+      "ref": "VR 1.40.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Brahma replies to the frightened gods (Next-card label only, not narrated)"
+    },
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_३९ (raw wikitext, accessed 2026-11-25)",
+    "https://www.valmikiramayan.net/utf8/baala/sarga39/balasans39.htm (live site returned HTTP 500 on 2026-11-25; read via https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga39/balasans39.htm, accessed 2026-11-25)",
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४० (Next-card label only, 1.40.1, accessed 2026-11-25)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+    "caption_font_index": 2,
+    "caption_size": 80,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 36,
+      "finding": "F1",
+      "how": "Applied. The stake is in the first sentence (देवराज ने चुराया एक राजा का घोड़ा। 1.39.7–8), and the turn, the verse card that reveals Indra in a rakshasa's form (1.39.7–8), starts at about 19.3 s, inside A1's 18–25 s window. The script keeps eleven scenes because the owner listed seven events of sarga 39 (the sacrifice, the theft, the priests, the command, the digging, the earth's cry, the gods' plea); the 35 s shape would drop the payoff. This script is 50.93 s by lint."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. The hook (देवराज ने चुराया एक राजा का घोड़ा।) is 2.45 s, under the 3.0 s limit and the 2.9 s aim, with the stake in the first sentence, written natively short in this language with a finite verb. Frame 0 is the white horse led away from the sacrificial fire by a faceless storm shape, which the engine draws at least 70% by frame 0 (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 36,
+      "finding": "F10",
+      "how": "Partly applied. Cut below the owner's ceiling for hi (52 s) rather than to the lower half of 35–55 s, because the sarga's seven events need eleven scenes: 50.93 s by lint. Lines stay one clause each; scene 10 now gives the cause in one clause (review F2) instead of a second clause; Sagara's order to dig a yojana each and the circuit of Jambudvipa (1.39.14, 22) are left out."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 36,
+      "finding": "F11",
+      "how": "Applied on screen. Scene 8, the wonder beat (they dug down to Rasatala), carries the share prompt 'घोड़ा किस देवता ने चुराया?' (the Hindi form of the 5-word English line 'Which god stole the horse?') as its title card; the answer, Indra, is spoken in scene 5 (1.39.7–8). It is not spoken (no seconds to spare). The same line is suggested as the pinned comment so shares/reach can be compared with Ep13."
+    }
+  ],
+  "estimated_seconds": 51
+}

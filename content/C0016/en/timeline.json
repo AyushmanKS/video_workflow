@@ -1,0 +1,227 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 50.34,
+  "frames": 1510,
+  "first_word": 0.15,
+  "hook_end": 2.95,
+  "verses": [
+    {
+      "index": 4,
+      "start": 18.465,
+      "end": 22.865
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.58,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.95,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 2.58,
+      "cut": 3.13,
+      "end": 8.56,
+      "draw_end": 3.93,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.13,
+      "narration_end": 8.38,
+      "kind": "story",
+      "image": 1,
+      "shot": "EWS",
+      "move": "pull",
+      "accent": "ayodhya",
+      "emphasis": "Sagara's Sacrifice"
+    },
+    {
+      "start": 8.56,
+      "cut": 8.56,
+      "end": 13.74,
+      "draw_end": 9.36,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.56,
+      "narration_end": 13.56,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "emphasis": "Anshuman"
+    },
+    {
+      "start": 13.74,
+      "cut": 13.74,
+      "end": 17.915,
+      "draw_end": 14.54,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.74,
+      "narration_end": 17.965,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine"
+    },
+    {
+      "start": 17.915,
+      "cut": 18.465,
+      "end": 22.865,
+      "draw_end": 21.545,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 18.465,
+      "narration_end": 22.915,
+      "kind": "verse",
+      "image": 4
+    },
+    {
+      "start": 22.865,
+      "cut": 23.415,
+      "end": 27.195,
+      "draw_end": 24.171,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 23.415,
+      "narration_end": 27.015,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 27.195,
+      "cut": 27.195,
+      "end": 31.8,
+      "draw_end": 27.995,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 27.195,
+      "narration_end": 31.62,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 31.8,
+      "cut": 31.8,
+      "end": 36.28,
+      "draw_end": 32.6,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 31.8,
+      "narration_end": 36.1,
+      "kind": "story",
+      "image": 7,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "Which god stole the horse?"
+    },
+    {
+      "start": 36.28,
+      "cut": 36.28,
+      "end": 41.08,
+      "draw_end": 37.08,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 36.28,
+      "narration_end": 40.68,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 41.08,
+      "cut": 41.08,
+      "end": 45.185,
+      "draw_end": 41.88,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 41.08,
+      "narration_end": 45.455,
+      "kind": "story",
+      "image": 9,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "To Brahma"
+    },
+    {
+      "start": 45.185,
+      "cut": 45.635,
+      "end": 50.34,
+      "draw_end": 46.435,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 45.635,
+      "narration_end": 49.36,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "Next: Brahma's Answer"
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "id": "C0016",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 14,
+  "topic": "Ramayana Episode 14: The Stolen Horse",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "gu",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-11-25T10:21:33+0530",
+      "note": "story-review fixes applied; lint pass (hook warn only)"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-11-25T10:21:33+0530",
+      "note": "story-review fixes applied; lint pass (hook warn only)"
+    },
+    "script:gu": {
+      "status": "done",
+      "at": "2026-11-25T10:21:33+0530",
+      "note": "story-review fixes applied; lint pass (hook warn only)"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-11-25T10:21:33+0530",
+      "note": "story-review fixes applied; lint pass (hook warn only)"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-11-25T10:21:33+0530",
+      "note": "story-review fixes applied; lint pass (hook warn only)"
+    },
+    "gate:script": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "gu",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-11-25T10:22:13+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep14 scripts in chat",
+          "sha256": "5f0a7377b2a5c886e8c37084245551f01ab85971719eaa1c1d1e088ab8b57191",
+          "file": "content/C0016/en/script.json"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-25T10:22:13+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep14 scripts in chat",
+          "sha256": "cac8c3ff913d1667fb5e2e9b3a2f575b5c841f17afea381c5c51fc2fff8cd1a3",
+          "file": "content/C0016/hi/script.json"
+        },
+        "gu": {
+          "status": "approved",
+          "at": "2026-11-25T10:22:13+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep14 scripts in chat",
+          "sha256": "f84c8723bd4fc36df262b1b78d8b9525c695f85573464434520b9eeb973888ac",
+          "file": "content/C0016/gu/script.json"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-11-25T10:22:13+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep14 scripts in chat",
+          "sha256": "63acd180ae644f3cfe5e9a697513f18ca85040f633c1e612b46dfb7a1979f191",
+          "file": "content/C0016/te/script.json"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-25T10:22:13+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep14 scripts in chat",
+          "sha256": "018d15da2365078556c4bfef402b7a79df1203316317d28c1c2f7c4f70b16cf2",
+          "file": "content/C0016/mr/script.json"
+        }
+      },
+      "history": [],
+      "at": "2026-11-25T10:22:13+0530",
+      "note": "owner approved Ep14 scripts in chat"
+    },
+    "voice:en": {
+      "status": "done",
+      "at": "2026-11-25T10:22:37+0530"
+    },
+    "voice:hi": {
+      "status": "done",
+      "at": "2026-11-25T10:23:28+0530"
+    },
+    "voice:gu": {
+      "status": "done",
+      "at": "2026-11-25T10:24:16+0530"
+    },
+    "voice:te": {
+      "status": "done",
+      "at": "2026-11-25T10:25:02+0530"
+    },
+    "voice:mr": {
+      "status": "done",
+      "at": "2026-11-25T10:25:49+0530"
+    },
+    "images:en": {
+      "status": "done",
+      "at": "2026-11-25T12:08:15+0530"
+    },
+    "voice_qa:en": {
+      "status": "done",
+      "at": "2026-11-25T11:02:00+0530",
+      "note": "warn (report #193)"
+    },
+    "voice_qa:hi": {
+      "status": "done",
+      "at": "2026-11-25T10:52:53+0530",
+      "note": "warn (report #185)"
+    },
+    "voice_qa:gu": {
+      "status": "done",
+      "at": "2026-11-25T10:58:50+0530",
+      "note": "warn (report #189)"
+    },
+    "voice_qa:te": {
+      "status": "done",
+      "at": "2026-11-25T10:55:59+0530",
+      "note": "warn (report #187)"
+    },
+    "voice_qa:mr": {
+      "status": "done",
+      "at": "2026-11-25T10:59:12+0530",
+      "note": "warn (report #190)"
+    },
+    "render:en": {
+      "status": "done",
+      "at": "2026-11-25T12:13:01+0530"
+    },
+    "video_qa:en": {
+      "status": "done",
+      "at": "2026-11-25T12:13:09+0530",
+      "note": "warn (report #199)"
+    },
+    "images:hi": {
+      "status": "done",
+      "at": "2026-11-25T12:13:10+0530"
+    },
+    "render:hi": {
+      "status": "done",
+      "at": "2026-11-25T12:18:32+0530"
+    },
+    "video_qa:hi": {
+      "status": "done",
+      "at": "2026-11-25T12:18:41+0530",
+      "note": "warn (report #200)"
+    },
+    "images:gu": {
+      "status": "done",
+      "at": "2026-11-25T12:18:43+0530"
+    },
+    "render:gu": {
+      "status": "done",
+      "at": "2026-11-25T12:23:46+0530"
+    },
+    "video_qa:gu": {
+      "status": "done",
+      "at": "2026-11-25T12:23:55+0530",
+      "note": "warn (report #201)"
+    },
+    "images:te": {
+      "status": "done",
+      "at": "2026-11-25T12:23:56+0530"
+    },
+    "render:te": {
+      "status": "done",
+      "at": "2026-11-25T12:30:18+0530"
+    },
+    "video_qa:te": {
+      "status": "done",
+      "at": "2026-11-25T12:30:28+0530",
+      "note": "warn (report #202)"
+    },
+    "images:mr": {
+      "status": "done",
+      "at": "2026-11-25T12:30:30+0530"
+    },
+    "render:mr": {
+      "status": "done",
+      "at": "2026-11-25T12:35:58+0530"
+    },
+    "video_qa:mr": {
+      "status": "done",
+      "at": "2026-11-25T12:36:08+0530",
+      "note": "warn (report #203)"
+    },
+    "gate:final": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "gu",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:44+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep14 videos",
+          "sha256": "8cebfb6b55f705e364679272a7d150811c521f3f580552c2cd4a8d0b22a458a1",
+          "file": "content/C0016/en/C0016-en.mp4",
+          "qa_report_id": 199
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep14 videos",
+          "sha256": "769a50ab47ab040efb85e3fbe89df27d4c3f6713153830223ea850cf4f092957",
+          "file": "content/C0016/hi/C0016-hi.mp4",
+          "qa_report_id": 200
+        },
+        "gu": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep14 videos",
+          "sha256": "b41ef95234a2064f17dcc7ea5487930030c296eff6d65f95609c6845eff5dab7",
+          "file": "content/C0016/gu/C0016-gu.mp4",
+          "qa_report_id": 201
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep14 videos",
+          "sha256": "e1ab230c827fe375346ca31698e65ceaa5177ad78894ab41678ed214c7daeec8",
+          "file": "content/C0016/te/C0016-te.mp4",
+          "qa_report_id": 202
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep14 videos",
+          "sha256": "31596737e2ca91c329f17fd5e33fabf67d69c9f3683c17e6d93680e37b9d4f7c",
+          "file": "content/C0016/mr/C0016-mr.mp4",
+          "qa_report_id": 203
+        }
+      },
+      "history": [],
+      "at": "2026-11-25T12:37:45+0530",
+      "note": "owner watched and approved the Ep14 videos"
+    },
+    "gate:publish:youtube": {
+      "status": "approved",
+      "langs": [
+        "te",
+        "mr",
+        "gu",
+        "hi",
+        "en"
+      ],
+      "entries": {
+        "te": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "youtube",
+          "time": "2026-11-28T18:30:00+05:30",
+          "video": "content/C0016/te/C0016-te.mp4",
+          "video_sha256": "e1ab230c827fe375346ca31698e65ceaa5177ad78894ab41678ed214c7daeec8",
+          "meta": "content/C0016/te/publish.json",
+          "meta_sha256": "a1b6d71c24a5e40c8b32887942f5c79907af4062161f84eaf8d40bbefb395b76",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "youtube",
+          "time": "2026-11-28T19:00:00+05:30",
+          "video": "content/C0016/mr/C0016-mr.mp4",
+          "video_sha256": "31596737e2ca91c329f17fd5e33fabf67d69c9f3683c17e6d93680e37b9d4f7c",
+          "meta": "content/C0016/mr/publish.json",
+          "meta_sha256": "63ad8f603dbb61887f6f29a825e1d684316ad70f9b0ba06024d55c6cbfb10b84",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "gu": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "youtube",
+          "time": "2026-11-28T19:30:00+05:30",
+          "video": "content/C0016/gu/C0016-gu.mp4",
+          "video_sha256": "b41ef95234a2064f17dcc7ea5487930030c296eff6d65f95609c6845eff5dab7",
+          "meta": "content/C0016/gu/publish.json",
+          "meta_sha256": "391863447af66283e30576df5cb2ddbb229461d1139367688df75cfc5e21cd61",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "youtube",
+          "time": "2026-11-28T20:30:00+05:30",
+          "video": "content/C0016/hi/C0016-hi.mp4",
+          "video_sha256": "769a50ab47ab040efb85e3fbe89df27d4c3f6713153830223ea850cf4f092957",
+          "meta": "content/C0016/hi/publish.json",
+          "meta_sha256": "b387f442adb700fd14d5d4d77df6e5c3007a5528efb3ec983688bac735ca179c",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "en": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "youtube",
+          "time": "2026-11-28T21:30:00+05:30",
+          "video": "content/C0016/en/C0016-en.mp4",
+          "video_sha256": "8cebfb6b55f705e364679272a7d150811c521f3f580552c2cd4a8d0b22a458a1",
+          "meta": "content/C0016/en/publish.json",
+          "meta_sha256": "f2d50659ff693177d3ffb504430d5d65fd4d4d6ae69f1b1d0afc7c27e8ebe986",
+          "meta_hash_scope": "publish.json['youtube']"
+        }
+      },
+      "history": [],
+      "at": "2026-11-25T12:37:45+0530",
+      "note": "Sat Nov 28 evening slots"
+    },
+    "gate:publish:instagram": {
+      "status": "approved",
+      "langs": [
+        "te",
+        "mr",
+        "gu",
+        "hi",
+        "en"
+      ],
+      "entries": {
+        "te": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "instagram",
+          "time": "2026-11-28T20:00:00+05:30",
+          "video": "content/C0016/te/C0016-te.mp4",
+          "video_sha256": "e1ab230c827fe375346ca31698e65ceaa5177ad78894ab41678ed214c7daeec8",
+          "meta": "content/C0016/te/publish.json",
+          "meta_sha256": "e1f5200142348591842cf06127172e8bb0cbbf10067812332c847c5675937174",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "instagram",
+          "time": "2026-11-28T20:15:00+05:30",
+          "video": "content/C0016/mr/C0016-mr.mp4",
+          "video_sha256": "31596737e2ca91c329f17fd5e33fabf67d69c9f3683c17e6d93680e37b9d4f7c",
+          "meta": "content/C0016/mr/publish.json",
+          "meta_sha256": "0c2e6db5fff8b4c8c913fd2ec4b51e5bc071652c33699f085181866591cfd81d",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "gu": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "instagram",
+          "time": "2026-11-28T20:30:00+05:30",
+          "video": "content/C0016/gu/C0016-gu.mp4",
+          "video_sha256": "b41ef95234a2064f17dcc7ea5487930030c296eff6d65f95609c6845eff5dab7",
+          "meta": "content/C0016/gu/publish.json",
+          "meta_sha256": "d2d73db01e84b9389c71da01bb058c7eeb047dee03390ebd10dfc43a1ffd4205",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "instagram",
+          "time": "2026-11-28T20:45:00+05:30",
+          "video": "content/C0016/hi/C0016-hi.mp4",
+          "video_sha256": "769a50ab47ab040efb85e3fbe89df27d4c3f6713153830223ea850cf4f092957",
+          "meta": "content/C0016/hi/publish.json",
+          "meta_sha256": "e85be24c27604c028d553d15ef8c10b458d439a6d0acb0ff71f5ebe12552b3cc",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "en": {
+          "status": "approved",
+          "at": "2026-11-25T12:37:45+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Sat Nov 28 evening slots",
+          "platform": "instagram",
+          "time": "2026-11-28T21:00:00+05:30",
+          "video": "content/C0016/en/C0016-en.mp4",
+          "video_sha256": "8cebfb6b55f705e364679272a7d150811c521f3f580552c2cd4a8d0b22a458a1",
+          "meta": "content/C0016/en/publish.json",
+          "meta_sha256": "d4bab331980536e49a9233d11f93c9269fe17f5f4bf8a0f42d0d3fdfb1cd6a0c",
+          "meta_hash_scope": "publish.json['instagram']"
+        }
+      },
+      "history": [],
+      "at": "2026-11-25T12:37:45+0530",
+      "note": "Sat Nov 28 evening slots"
+    },
+    "instagram_scheduled:te": {
+      "status": "done",
+      "at": "2026-11-25T12:37:45+0530",
+      "note": "2026-11-28T20:00:00+05:30"
+    },
+    "instagram_scheduled:mr": {
+      "status": "done",
+      "at": "2026-11-25T12:37:46+0530",
+      "note": "2026-11-28T20:15:00+05:30"
+    },
+    "instagram_scheduled:gu": {
+      "status": "done",
+      "at": "2026-11-25T12:37:46+0530",
+      "note": "2026-11-28T20:30:00+05:30"
+    },
+    "instagram_scheduled:hi": {
+      "status": "done",
+      "at": "2026-11-25T12:37:46+0530",
+      "note": "2026-11-28T20:45:00+05:30"
+    },
+    "instagram_scheduled:en": {
+      "status": "done",
+      "at": "2026-11-25T12:37:46+0530",
+      "note": "2026-11-28T21:00:00+05:30"
+    }
+  },
+  "platforms": [
+    "youtube",
+    "instagram"
+  ]
+}

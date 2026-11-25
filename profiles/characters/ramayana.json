@@ -231,6 +231,31 @@
       "prompt": "rows of round-bellied clay jars with narrow necks, plain warm brown earthenware, each jar with a small soft golden glow rising from its open mouth like a lamp flame",
       "source_episode": "C0015",
       "notes": "The jars filled with ghee in which the nurses raised the sons (घृतपूर्णेषु कुम्भेषु, VR 1.38.18). Each glow stands for a son; never infants drawn in or near the jars (C0015 sensitivity plan 1). Rows well apart so glows can brighten row by row."
+    },
+    "yajna_ashva": {
+      "prompt": "a dignified white sacrificial horse with a warm ivory chalk coat, drawn in clean side view, standing tall with its head held high, a short neat mane, a plain saffron cloth with a narrow gold border laid across its back, a simple marigold garland around its neck, all four slender legs clearly apart and visible, its long tail hanging free",
+      "source_episode": "C0016",
+      "notes": "Sagara's sacrificial horse (यज्ञियाश्व, VR 1.39.6–9). Always calm and dignified, never rearing, struck, bound by the legs or hurt (C0016 sensitivity plan 3). Side view with the four legs apart so the rig can pivot head and tail; hooves stay pinned (no walk cycle). Warm ivory, not silver or cool white (cool tones drift green)."
+    },
+    "indra_storm": {
+      "prompt": "a tall rounded column of storm cloud leaning forward like a great looming presence, a smooth rounded featureless top, soft smoky grey-white chalk with darker charcoal shading inside the billows, thin threads of golden lightning glowing inside the cloud, its lower edge trailing away like smoke",
+      "source_episode": "C0016",
+      "notes": "Indra in the rakshasa form he takes to carry off the horse (वासवः… राक्षसीं तनुमास्थाय, VR 1.39.7–8). Deity rule and C0016 sensitivity plan 1: a faceless storm shape only, never a face, fangs, horns, claws, limbs, weapons or a gory or monstrous rakshasa, and never a figure of Indra himself. The golden threads hint at the thunderbolt god inside the borrowed form. The rig moves it as an element (drift and lean, brightness flicker), never as a puppet. C0016 review V2: no 'cloaked figure' wording (hooded-wraith risk); smoky grey-white with charcoal shading for contrast on the dark board. V4: a wisp of cloud drifts beside the horse's garland, never a rope, bit or bridle."
+    },
+    "anshuman": {
+      "prompt": "Prince Anshuman, a grown man, a tall Indian warrior prince in his twenties with brown skin, a short neat dark beard, dark hair tied in a topknot under a small plain gold circlet, a deep red-ochre dhoti, a cream sash crossing his chest, a small quiver of arrows on his back, a long wooden bow held upright in his left hand, exactly two arms",
+      "source_episode": "C0016",
+      "notes": "Anshuman, Sagara's grandson, a great chariot warrior with a firm bow (दृढधन्वा महारथः, VR 1.39.6–7); he guards the horse. Drawn as a grown man with a short beard so he never reads as a boy (C0015 G2 lesson on the Asamanja figure). Bow held clear of the body for rigging; the bow is attached to the left forearm. C0016 review V6: 'a grown man' and a small quiver."
+    },
+    "yajna_priest": {
+      "prompt": "a Vedic priest of middle age with brown skin, a shaven head with a small tuft of hair at the crown, a short dark beard, three ash lines on the forehead, a white dhoti and a white upper cloth over his left shoulder, a sacred thread across the chest, exactly two arms",
+      "source_episode": "C0016",
+      "notes": "Stands for Sagara's priests (उपाध्यायगणाः, VR 1.39.9–11), one figure so each scene keeps 1–2 large figures. Distinct from Bhrigu (white beard) and Vishvamitra (matted grey hair)."
+    },
+    "dug_earth": {
+      "prompt": "long deep straight trenches of freshly turned earth in warm brown and ochre chalk cut across the land in parallel lines toward the horizon, low ridges of heaped soil along their edges and soft plumes of golden dust rising above them",
+      "source_episode": "C0016",
+      "notes": "The earth dug by Sagara's sons (VR 1.39.14–15, 18–22). Always landscape: furrows, trenches, shafts and dust, never diggers with tools, never creatures, bodies or blood (C0016 sensitivity plan 2). The sons appear only as small golden lights along the rims (sagara_sons_lights)."
     }
   },
   "rules": [

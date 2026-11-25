@@ -1,0 +1,36 @@
+{
+  "language": "hi",
+  "verdict": "warn",
+  "estimate": {
+    "rate": 2.639,
+    "letter_rate": 6.114,
+    "basis": "letters",
+    "scene_seconds": [
+      2.45,
+      4.58,
+      5.72,
+      4.91,
+      3.6,
+      3.93,
+      4.58,
+      4.09,
+      4.25,
+      4.25,
+      4.58
+    ],
+    "pauses": 2.84,
+    "total": 50.93,
+    "words": 118
+  },
+  "rate_source": "calibrated 2026-11-16 from 5 renders",
+  "findings": [
+    {
+      "rule": "hook",
+      "level": "warn",
+      "message": "hook scene spoken 2.5 s > 2.2 s",
+      "scene": 1
+    }
+  ],
+  "at": "2026-11-25T12:13:09+0530",
+  "script_sha256": "cac8c3ff913d1667fb5e2e9b3a2f575b5c841f17afea381c5c51fc2fff8cd1a3"
+}
