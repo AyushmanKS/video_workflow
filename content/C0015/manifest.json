@@ -373,6 +373,79 @@
       "entries": {
         "te": {
           "status": "approved",
+          "at": "2026-11-25T09:52:46+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "moved out of 17:00-20:00 (laptop unavailable)",
+          "platform": "instagram",
+          "time": "2026-11-27T20:00:00+05:30",
+          "video": "content/C0015/te/C0015-te.mp4",
+          "video_sha256": "70908b1fc57cb9592dffc0b4ce2124a358d8e59ead90a0e2da433e89ddd336d1",
+          "meta": "content/C0015/te/publish.json",
+          "meta_sha256": "c1cf579ddd001fede8b510966d98aa98bd4089459cffaca92c29d2318d5ae459",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-25T09:52:46+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "moved out of 17:00-20:00 (laptop unavailable)",
+          "platform": "instagram",
+          "time": "2026-11-27T20:15:00+05:30",
+          "video": "content/C0015/mr/C0015-mr.mp4",
+          "video_sha256": "df2b8da2309da8ea51dcefd78c86f49b083c687eaabef218cdafae349ff406cd",
+          "meta": "content/C0015/mr/publish.json",
+          "meta_sha256": "422f5806c0975a8363ea704c5f324af959322deb8e08ac5813ebfb03276c0e06",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "gu": {
+          "status": "approved",
+          "at": "2026-11-25T09:52:46+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "moved out of 17:00-20:00 (laptop unavailable)",
+          "platform": "instagram",
+          "time": "2026-11-27T20:30:00+05:30",
+          "video": "content/C0015/gu/C0015-gu.mp4",
+          "video_sha256": "75745c318096f8b3e953e2eebd8007b3a7a7eee0a67fe912687db4403885ff5f",
+          "meta": "content/C0015/gu/publish.json",
+          "meta_sha256": "66d40af482e83a02f2164663d92aec95354ae5b7559234990f6b748082f6e574",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-25T09:52:46+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "moved out of 17:00-20:00 (laptop unavailable)",
+          "platform": "instagram",
+          "time": "2026-11-27T20:45:00+05:30",
+          "video": "content/C0015/hi/C0015-hi.mp4",
+          "video_sha256": "729e160381016e40f3034fcb2bfc6f303cc98010400dc4529e64455eb18cc012",
+          "meta": "content/C0015/hi/publish.json",
+          "meta_sha256": "30df186d974000ecb9bf6a5e08036f26d56ee19081c2ff32629a98555f0e3d4f",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "en": {
+          "status": "approved",
+          "at": "2026-11-25T09:52:46+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "moved out of 17:00-20:00 (laptop unavailable)",
+          "platform": "instagram",
+          "time": "2026-11-27T21:00:00+05:30",
+          "video": "content/C0015/en/C0015-en.mp4",
+          "video_sha256": "b913e96127b0703fc88797623d08e7b31d15d034f954fa64945160183b3ecf8d",
+          "meta": "content/C0015/en/publish.json",
+          "meta_sha256": "7a33c00d2cae1a7933062caaa7536a52730f391f35c99d268b954aca9ff9019f",
+          "meta_hash_scope": "publish.json['instagram']"
+        }
+      },
+      "history": [
+        {
+          "lang": "te",
+          "status": "approved",
           "at": "2026-11-25T09:47:25+0530",
           "by": "owner",
           "channel": "terminal",
@@ -385,7 +458,8 @@
           "meta_sha256": "c1cf579ddd001fede8b510966d98aa98bd4089459cffaca92c29d2318d5ae459",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "mr": {
+        {
+          "lang": "mr",
           "status": "approved",
           "at": "2026-11-25T09:47:26+0530",
           "by": "owner",
@@ -399,7 +473,8 @@
           "meta_sha256": "422f5806c0975a8363ea704c5f324af959322deb8e08ac5813ebfb03276c0e06",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "gu": {
+        {
+          "lang": "gu",
           "status": "approved",
           "at": "2026-11-25T09:47:26+0530",
           "by": "owner",
@@ -413,7 +488,8 @@
           "meta_sha256": "66d40af482e83a02f2164663d92aec95354ae5b7559234990f6b748082f6e574",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "hi": {
+        {
+          "lang": "hi",
           "status": "approved",
           "at": "2026-11-25T09:47:26+0530",
           "by": "owner",
@@ -427,7 +503,8 @@
           "meta_sha256": "30df186d974000ecb9bf6a5e08036f26d56ee19081c2ff32629a98555f0e3d4f",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "en": {
+        {
+          "lang": "en",
           "status": "approved",
           "at": "2026-11-25T09:47:26+0530",
           "by": "owner",
@@ -441,35 +518,34 @@
           "meta_sha256": "7a33c00d2cae1a7933062caaa7536a52730f391f35c99d268b954aca9ff9019f",
           "meta_hash_scope": "publish.json['instagram']"
         }
-      },
-      "history": [],
-      "at": "2026-11-25T09:47:26+0530",
-      "note": "Fri Nov 27 evening slots"
+      ],
+      "at": "2026-11-25T09:52:46+0530",
+      "note": "moved out of 17:00-20:00 (laptop unavailable)"
     },
     "instagram_scheduled:te": {
       "status": "done",
-      "at": "2026-11-25T09:47:26+0530",
-      "note": "2026-11-27T19:00:00+05:30"
+      "at": "2026-11-25T09:52:47+0530",
+      "note": "2026-11-27T20:00:00+05:30"
     },
     "instagram_scheduled:mr": {
       "status": "done",
-      "at": "2026-11-25T09:47:26+0530",
-      "note": "2026-11-27T19:15:00+05:30"
+      "at": "2026-11-25T09:52:47+0530",
+      "note": "2026-11-27T20:15:00+05:30"
     },
     "instagram_scheduled:gu": {
       "status": "done",
-      "at": "2026-11-25T09:47:26+0530",
-      "note": "2026-11-27T19:30:00+05:30"
+      "at": "2026-11-25T09:52:47+0530",
+      "note": "2026-11-27T20:30:00+05:30"
     },
     "instagram_scheduled:hi": {
       "status": "done",
-      "at": "2026-11-25T09:47:26+0530",
-      "note": "2026-11-27T20:00:00+05:30"
+      "at": "2026-11-25T09:52:47+0530",
+      "note": "2026-11-27T20:45:00+05:30"
     },
     "instagram_scheduled:en": {
       "status": "done",
-      "at": "2026-11-25T09:47:26+0530",
-      "note": "2026-11-27T20:30:00+05:30"
+      "at": "2026-11-25T09:52:47+0530",
+      "note": "2026-11-27T21:00:00+05:30"
     }
   },
   "platforms": [
