@@ -1,0 +1,15 @@
+{
+ "pass": true,
+ "scenes": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "9": true,
+  "10": true
+ },
+ "rig_sha": "bdd361e4088aba3ed8e1282b708e76ad4eae6ae408aefa9732f979ef9d9fd66d"
+}

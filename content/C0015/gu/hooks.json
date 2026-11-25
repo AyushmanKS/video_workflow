@@ -1,0 +1,116 @@
+[
+  {
+    "text": "નિઃસંતાન રાજાને સાઠ હજાર પુત્રો થયા.",
+    "type": "contradiction (pays off the Ep12 card)",
+    "spoken_s": 2.93,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "Main loop (how does a childless king come to have sixty thousand sons?) is opened by the hook, tightened in scenes 2–4 (Sagara longs for a child; a hundred years of tapas; Bhrigu promises one son to one queen and sixty thousand to the other, 1.38.2–8), turns at the verse card (scene 5, the queens must choose, 1.38.12), and closes in scenes 7–8 (from a gourd came sixty thousand sons, tended in jars till they grew, 1.38.16–19), at about 70% of runtime. The second beat (the one son of the line turns cruel) closes in scene 10, when Sagara banishes his own son for his people's sake (1.38.22), at about 89–90% of runtime by lint, at the late edge of the 85–90% guide. Scene 11 (Anshuman; the resolve to sacrifice, 1.38.22–24) and the Next card open the next question; they are not counted as the payoff.",
+    "reasoning": "Selected: highest total. It pays off Ep12's card ('The Childless King') at once and makes it impossible (a childless king, sixty thousand sons), so the viewer stays to learn how. True to 1.38.2 (अप्रजः), 1.38.6–8 (the boon won by tapas) and 1.38.14–19. It leads on wonder and contradiction, never on the gourd's origin or on Asamanja, as the sensitivity plan asks. Frame 0 (the king on his terrace above a plain of countless small golden lights) reads muted as 'one king, a multitude'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "એક તુંબડામાંથી સાઠ હજાર પુત્રો.",
+    "type": "forbidden or unknown detail (wonder)",
+    "spoken_s": 2.58,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (1.38.17) and the strongest single image, but it opens on the most delicate detail of the sarga (sensitivity plan 1), does not pay off the Ep12 card, and can read as comic out of context. Resonance 3.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "એક પુત્ર કે સાઠ હજાર, તમે શું માગો?",
+    "type": "question (the choice, 1.38.12)",
+    "spoken_s": 2.75,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "A real choice from the text (1.38.12) and it invites replies, but it is over the 3.0 s limit in en and mr and puts the viewer ahead of the story.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "ઋષિએ બે રાણીઓને અનોખી પસંદગી આપી.",
+    "type": "in medias res",
+    "spoken_s": 2.93,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 4,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Accurate (1.38.11–12) but vague: no number, no name, weak stake.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "રામના પૂર્વજને સાઠ હજાર ને એક પુત્ર.",
+    "type": "bold claim (number)",
+    "spoken_s": 3.27,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 3
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Sixty thousand and one sons is true (1.38.16–19), and Rama's forefather is the series' strongest frame, but Sagara is called Rama's forefather only in sarga 39 (पूर्वजो मे, 1.39.2), outside this episode's scope. Over 3.0 s in every language. Accuracy 3 for scope.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "જે પુત્ર ઝંખ્યો, એને જ કાઢ્યો.",
+    "type": "contrast",
+    "spoken_s": 2.24,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Short and sharp, but it leads on the exile rather than wonder, and 'longed for a son' simplifies प्रजाकामः (longing for offspring) while the banished son was one of many. Accuracy 4.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

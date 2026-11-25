@@ -191,6 +191,46 @@
       "prompt": "six small bright stars of bright white chalk light, each a simple point of light with short gentle rays and a faint round halo, spaced well apart in a loose gentle arc like the Pleiades cluster",
       "source_episode": "C0013",
       "notes": "The Krittikas who nurture the newborn (VR 1.37.23–24, 28) are always six stars, never women or figures (C0013 sensitivity plan). Nothing about feeding is drawn; at most soft beams of starlight fall toward the child. Keep each star apart with open board so each can twinkle on its own. C0013 review V4/V8: the visible prompt drops the word 'Krittika' and uses bright white instead of silver-white (cool tones drift green)."
+    },
+    "sagara": {
+      "prompt": "King Sagara, a tall dignified Indian king in his prime with brown skin, a neatly trimmed full black beard that ends at the chin, long dark hair falling to his shoulders under a tall simple gold crown, a single plain gold necklace, a deep saffron dhoti and a cream shawl draped over his left shoulder, exactly two arms",
+      "source_episode": "C0015",
+      "notes": "Sagara of Ayodhya, righteous and childless (VR 1.38.2). Distinct from Dasharatha (grey beard, ornate crown) and Kushanabha (grey-streaked short beard, bare chest, white dhoti): black chin-length beard, long hair, saffron dhoti, cream shawl. An ancient Indian king, nothing Mughal-coded. Side or three-quarter view; the beard ends at the chin and the shawl lies on one shoulder so both arms stay clear for rigging."
+    },
+    "keshini": {
+      "prompt": "Queen Keshini, a dignified young Indian queen with brown skin, a calm gentle face, long dark hair in a single braid, a plain full-length cream cotton sari with a thin saffron border and its end drawn over her head and falling behind her shoulders, both forearms free of the sari, exactly two arms, her ears, wrists and forehead plain and unadorned",
+      "source_episode": "C0015",
+      "notes": "Sagara's elder queen, daughter of the king of Vidarbha, devoted to dharma and truthful (VR 1.38.3). Modest and unadorned, never glamorous or sensual; fully covered, sari end over the head. Distinct from Sumati by colour (cream with a saffron border). Three-quarter view, the raised arm held clear of the sari folds. Never shown with a child or as a mother figure (C0015 sensitivity plan). C0015 review V6: the sari end falls behind the shoulders so the raised forearm stays free; any light she gestures to floats above and in front of the hand, never against the body."
+    },
+    "sumati": {
+      "prompt": "Queen Sumati, a dignified young Indian queen with brown skin, a calm gentle face, long dark hair in a single braid, a plain full-length pale ochre cotton sari with a thin deep red border and its end drawn over her head and falling behind her shoulders, both forearms free of the sari, exactly two arms, her ears, wrists and forehead plain and unadorned",
+      "source_episode": "C0015",
+      "notes": "Sagara's second queen, daughter of Arishtanemi and sister of Suparna (VR 1.38.4). A human queen: no bird features, wings or feathers for Garuda's kinship. Modest and unadorned, never glamorous or sensual. Distinct from Keshini by colour (pale ochre with a deep red border). Never shown with the gourd as a body or with infants (C0015 sensitivity plan). C0015 review V6: the sari end falls behind the shoulders so the raised forearm stays free; any light she gestures to floats above and in front of the hand, never against the body."
+    },
+    "bhrigu": {
+      "prompt": "the sage Bhrigu, a tall lean elderly Indian sage with brown skin, a long white beard that ends above the chest, white matted hair piled in a high topknot, three pale ash lines across his forehead, a white sacred thread across his lean bare chest, a dark ochre dhoti, exactly two arms",
+      "source_episode": "C0015",
+      "notes": "The sage Bhrigu, foremost of the truthful, who gives Sagara the boon (VR 1.38.6–12). A human sage with a face (not a deity). Distinct from Valmiki (saffron cloth, long flowing beard), Vasishtha (silver beard, white robes), Agastya (short, kamandalu) and Vishvamitra (dark-grey beard, deerskin, staff). Side or three-quarter view; the beard ends above the chest so the blessing hand stays clear against open board."
+    },
+    "asamanja_back": {
+      "prompt": "a young Indian prince seen only from behind, slim, bare-headed, dark hair tied at the nape of the neck, a plain dark brown shawl over both shoulders, a plain white dhoti, exactly two arms hanging at his sides, walking away",
+      "source_episode": "C0015",
+      "notes": "Asamanja in exile (VR 1.38.22). Always from behind, small and distant on a road; never a face, never with children, never with a weapon, never near water (C0015 sensitivity plan 2). Translation only in the rig; no limb swing. C0015 review V4: dark brown shawl (warm palette)."
+    },
+    "sagara_sons_lights": {
+      "prompt": "countless tiny warm golden points of light like small lamp flames, each a simple dot of light with a faint soft glow, spread in long gentle curving rows with open dark board between them",
+      "source_episode": "C0015",
+      "notes": "Sagara's sixty thousand sons (VR 1.38.8, 14, 17–19) as lights, never as infants or babies (C0015 sensitivity plan 1). Also used for the boon's 'many' (a soft cloud of tiny lights) beside one single light for the one son."
+    },
+    "tumba_light": {
+      "prompt": "a single round dried gourd with a short curved stem, like the round gourd of a tanpura, standing upright, drawn in warm golden chalk light, softly radiant from within, with a soft round halo of warm light around it and a gentle stream of light rising from its top",
+      "source_episode": "C0015",
+      "notes": "The gourd (तुम्ब, VR 1.38.17) from which the sixty thousand sons came. C0015 review V1 (must-fix): a round dried gourd standing upright, like a tanpura gourd, replaces the long bottle gourd lying on its side, which could read as a body. Drawn as a glowing gourd only, never with a body, a woman, or anything anatomical (C0015 sensitivity plan 1). In the rig it changes brightness only, never scale; keep open board around the halo."
+    },
+    "ghrita_jars": {
+      "prompt": "rows of round-bellied clay jars with narrow necks, plain warm brown earthenware, each jar with a small soft golden glow rising from its open mouth like a lamp flame",
+      "source_episode": "C0015",
+      "notes": "The jars filled with ghee in which the nurses raised the sons (घृतपूर्णेषु कुम्भेषु, VR 1.38.18). Each glow stands for a son; never infants drawn in or near the jars (C0015 sensitivity plan 1). Rows well apart so glows can brighten row by row."
     }
   },
   "rules": [

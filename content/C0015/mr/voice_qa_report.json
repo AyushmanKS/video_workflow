@@ -1,0 +1,308 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 75,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "narration_asr"
+      ],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 53.35,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 3.0 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 3: CER 0.192 length ratio 0.96 (warn) — listen and regenerate if mispronounced",
+        "scene 5: CER 0.167 length ratio 1.0 (warn) — listen and regenerate if mispronounced",
+        "scene 8: CER 0.207 length ratio 1.0 (warn) — listen and regenerate if mispronounced"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.111,
+            "length_ratio": 1.0,
+            "heard": "निपूत्रिक राजाला साथ हजार पुत्र जले।"
+          },
+          {
+            "scene": 2,
+            "cer": 0.074,
+            "length_ratio": 1.0,
+            "heard": "अयोध्येचे राजा सगर धर्मात्मा पंड संतती साथी आसूस लेले."
+          },
+          {
+            "scene": 3,
+            "cer": 0.192,
+            "length_ratio": 0.96,
+            "heard": "राणया केशीनी अणी सुमती सह टेमी हिम्बाना वर्तप केले।"
+          },
+          {
+            "scene": 4,
+            "cer": 0.065,
+            "length_ratio": 1.1,
+            "heard": "शंबर वर्षान्नी भ्रुगून्नी वर्दिला, एकीला एक पुत्र, दुसरीला साथ हजार."
+          },
+          {
+            "scene": 5,
+            "cer": 0.167,
+            "length_ratio": 1.0,
+            "heard": "राणयान्नी विचारले, कोणाला कोण्टा, रुशिन्नी निवड तैंचावर सोपवली."
+          },
+          {
+            "scene": 6,
+            "cer": 0.115,
+            "length_ratio": 0.96,
+            "heard": "केशीनी ने वहुशा सठी पुत्र निवडला, सुमती ने साथ हजार."
+          },
+          {
+            "scene": 7,
+            "cer": 0.0,
+            "length_ratio": 1.03,
+            "heard": "केशीनीचा पुत्र अ समंज, आणी एका तुम्ब्यातुन 60,000 पुत्र आले."
+          },
+          {
+            "scene": 8,
+            "cer": 0.207,
+            "length_ratio": 1.0,
+            "heard": "धात्रीन नी तेन्ना तुपाचा घडयांत वाडवुले, सारे देखने तरून जाले."
+          },
+          {
+            "scene": 9,
+            "cer": 0.077,
+            "length_ratio": 1.04,
+            "heard": "पण असमंज नगरातील मुलांची क्रूर वागे सज्जनान्ना छड़े।"
+          },
+          {
+            "scene": 10,
+            "cer": 0.074,
+            "length_ratio": 1.0,
+            "heard": "प्रजे साथी सगरानी स्वताहचा पुत्राला नगरातुन घालवले."
+          },
+          {
+            "scene": 11,
+            "cer": 0.036,
+            "length_ratio": 1.07,
+            "heard": "नातो अंशुमान सर्वांचा लाड़का होता, मग सगरान्नी यद्न्य आरंभला."
+          }
+        ],
+        "transcripts": [
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 6.037,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.96,
+            "letters_per_s": 6.08,
+            "deviation": 0.007
+          },
+          {
+            "scene": 2,
+            "seconds": 4.72,
+            "letters_per_s": 5.72,
+            "deviation": -0.053
+          },
+          {
+            "scene": 3,
+            "seconds": 4.56,
+            "letters_per_s": 5.7,
+            "deviation": -0.056
+          },
+          {
+            "scene": 4,
+            "seconds": 5.36,
+            "letters_per_s": 5.78,
+            "deviation": -0.043
+          },
+          {
+            "scene": 5,
+            "seconds": 5.2,
+            "letters_per_s": 5.77,
+            "deviation": -0.044
+          },
+          {
+            "scene": 6,
+            "seconds": 3.92,
+            "letters_per_s": 6.63,
+            "deviation": 0.098
+          },
+          {
+            "scene": 7,
+            "seconds": 5.12,
+            "letters_per_s": 5.86,
+            "deviation": -0.029
+          },
+          {
+            "scene": 8,
+            "seconds": 4.4,
+            "letters_per_s": 6.59,
+            "deviation": 0.092
+          },
+          {
+            "scene": 9,
+            "seconds": 4.48,
+            "letters_per_s": 5.8,
+            "deviation": -0.039
+          },
+          {
+            "scene": 10,
+            "seconds": 3.92,
+            "letters_per_s": 6.89,
+            "deviation": 0.141
+          },
+          {
+            "scene": 11,
+            "seconds": 4.56,
+            "letters_per_s": 6.14,
+            "deviation": 0.017
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 24,
+        "window_median": 0.733,
+        "window_min": 0.573,
+        "scene_min": 0.744,
+        "median_f0": 193,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-25T00:17:35+0530",
+  "id": 169
+}

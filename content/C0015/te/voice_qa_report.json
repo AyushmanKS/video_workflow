@@ -1,0 +1,302 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.24,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.9 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.12,
+            "heard": "సంతానమ్లేని రాజుకు అరవఈ వేల కొడుకులు."
+          },
+          {
+            "scene": 2,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "అయోధ్య రాజు సగరుడు ధర్మాత్ముడు సంతానం కోసం తపించేడు"
+          },
+          {
+            "scene": 3,
+            "cer": 0.13,
+            "length_ratio": 0.96,
+            "heard": "రాణులు కేషిని సుమతులతో హిమవంతంపై తపసు చేసాడు."
+          },
+          {
+            "scene": 4,
+            "cer": 0.121,
+            "length_ratio": 0.97,
+            "heard": "వందేల్లకు బ్రుగూ వరమిచారు ఒక రాణికి ఒక్కడు మరోకరికి అరవై వేలు"
+          },
+          {
+            "scene": 5,
+            "cer": 0.037,
+            "length_ratio": 0.96,
+            "heard": "ఎవరికి ఏది అని రాణుల అడగా ఎంపికవారికే వదిలారు ముని."
+          },
+          {
+            "scene": 6,
+            "cer": 0.125,
+            "length_ratio": 1.0,
+            "heard": "వంసానికి ఉక్కడిని కేసిని అరవై వేలను సుమతి కోరారు."
+          },
+          {
+            "scene": 7,
+            "cer": 0.067,
+            "length_ratio": 1.0,
+            "heard": "కేషిని కొడుకు ఆసమంజుడు ఒక తుంబనించి అరవైవేల కొడుకులు వచ్చారు."
+          },
+          {
+            "scene": 8,
+            "cer": 0.08,
+            "length_ratio": 0.92,
+            "heard": "దాదులు వారిని నేతి కుండలు పేంచగా అందరు యువకులైయారు."
+          },
+          {
+            "scene": 9,
+            "cer": 0.033,
+            "length_ratio": 0.97,
+            "heard": "అసమంజుడు నగర పిలల పట్ల క్రూరుడు సజ్జనులను బాధించే వాడు."
+          },
+          {
+            "scene": 10,
+            "cer": 0.087,
+            "length_ratio": 0.96,
+            "heard": "రజలు కోసం సగరుడు సొంత కొడుకునే వెల్లగొట్టేడు."
+          },
+          {
+            "scene": 11,
+            "cer": 0.034,
+            "length_ratio": 1.03,
+            "heard": "మనవడు అమ్సుమంతుడు అందరికి ప్రియుడు సగరుడు యాగం తలపెట్టాడు"
+          }
+        ],
+        "transcripts": [
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 5.928,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.12,
+            "letters_per_s": 5.45,
+            "deviation": -0.081
+          },
+          {
+            "scene": 2,
+            "seconds": 5.12,
+            "letters_per_s": 4.88,
+            "deviation": -0.177
+          },
+          {
+            "scene": 3,
+            "seconds": 4.4,
+            "letters_per_s": 5.23,
+            "deviation": -0.118
+          },
+          {
+            "scene": 4,
+            "seconds": 5.12,
+            "letters_per_s": 6.45,
+            "deviation": 0.088
+          },
+          {
+            "scene": 5,
+            "seconds": 4.16,
+            "letters_per_s": 6.49,
+            "deviation": 0.095
+          },
+          {
+            "scene": 6,
+            "seconds": 4.16,
+            "letters_per_s": 5.77,
+            "deviation": -0.027
+          },
+          {
+            "scene": 7,
+            "seconds": 5.2,
+            "letters_per_s": 5.77,
+            "deviation": -0.027
+          },
+          {
+            "scene": 8,
+            "seconds": 4.24,
+            "letters_per_s": 5.9,
+            "deviation": -0.005
+          },
+          {
+            "scene": 9,
+            "seconds": 4.8,
+            "letters_per_s": 6.25,
+            "deviation": 0.054
+          },
+          {
+            "scene": 10,
+            "seconds": 3.2,
+            "letters_per_s": 7.19,
+            "deviation": 0.213
+          },
+          {
+            "scene": 11,
+            "seconds": 4.72,
+            "letters_per_s": 6.14,
+            "deviation": 0.036
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 23,
+        "window_median": 0.757,
+        "window_min": 0.591,
+        "scene_min": 0.665,
+        "median_f0": 185,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-25T00:16:23+0530",
+  "id": 168
+}

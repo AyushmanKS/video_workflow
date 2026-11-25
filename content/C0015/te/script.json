@@ -1,0 +1,450 @@
+{
+  "title": "సంతానం లేని రాజు | రామాయణం భాగం 13",
+  "topic": "Vishvamitra tells of King Sagara of Ayodhya: righteous and childless, he does tapas on Himavat with his queens Keshini and Sumati; after a hundred years the sage Bhrigu promises one queen a son to carry the line and the other sixty thousand sons, and lets them choose; Keshini chooses the one, Sumati the sixty thousand; Keshini's son is Asamanja, and from a gourd come sixty thousand sons, tended by nurses in jars of ghee until they grow into handsome youths; Asamanja's cruelty to the city's children leads Sagara to banish him for his people's sake; his son Anshuman is loved by all, and Sagara resolves on a sacrifice (Valmiki Ramayana 1.38.1–24; Next card 1.39.6–8)",
+  "style": "chalk",
+  "language": "te",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "సంతానం లేని రాజుకు అరవై వేల కొడుకులు.",
+      "keywords": [
+        "సంతానం",
+        "కొడుకులు."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a high palace terrace of ancient Ayodhya at dusk with a low carved stone balustrade along its edge, {sagara} drawn large in the lower right foreground, about a third of the frame height, standing on the terrace in three-quarter side view facing left, gazing out over the plain, both arms at his sides held a little away from the body, open dark board all around his head and crown, on the left side of the frame, below the terrace and spreading toward the far horizon, {sagara_sons_lights}, a wide band of plain dark board between the king and the nearest lights, far behind on the left a few stepped stone shikhara towers as dark shapes, the towers staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "accent": "ayodhya",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 15001
+    },
+    {
+      "narration": "అయోధ్య రాజు సగరుడు ధర్మాత్ముడు, సంతానం కోసం తపించాడు.",
+      "keywords": [
+        "సగరుడు",
+        "తపించాడు."
+      ],
+      "emphasis": "సగర మహారాజు",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, an inner courtyard of an ancient Indian palace in Ayodhya at night, plain carved stone pillars standing well apart, {sagara} seated alone on a low stone step on the right in three-quarter side view facing left, his head bowed a little in quiet thought, both hands resting open on his knees, clear of his body, a single small clay oil lamp burning on the step beside him with open dark board around its flame, the empty courtyard stretching away on the left under a few faint stars, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "static",
+      "transition": "erase",
+      "accent": "ayodhya",
+      "seed": 15002
+    },
+    {
+      "narration": "రాణులు కేశిని, సుమతులతో హిమవంతంపై తపస్సు చేశాడు.",
+      "keywords": [
+        "కేశిని,",
+        "తపస్సు"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a high Himalayan mountainside in warm golden evening light, a slender waterfall spilling down the rocks on the left into a small clear pool, the water drawn as plain flowing water, {sagara} seated cross-legged in meditation on a broad flat rock on the right in three-quarter side view facing left, his eyes closed, his crossed legs and both hands resting on his knees fully visible, open dark board around his head and crown, a wide band of open board between the king and the waterfall, far ridges of pale golden snow staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "divine",
+      "seed": 15103
+    },
+    {
+      "narration": "వందేళ్లకు భృగువు వరమిచ్చారు, ఒక రాణికి ఒక్కడు, మరొకరికి అరవై వేలు.",
+      "keywords": [
+        "భృగువు",
+        "వేలు."
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "bell"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "quote_src": "VR 1.38.8 (vulgate)",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the same Himalayan mountainside by the slender waterfall at first light, {bhrigu} standing on the left in three-quarter side view facing right, his right hand raised beside his shoulder with the palm open in blessing, held clear of his beard and body against open dark board, his left arm at his side, {sagara} seated cross-legged on a flat rock on the right in three-quarter side view facing left, his head bowed, his crossed legs and both hands resting on his knees fully visible, a wide gap of open board between the sage and the king, in the open air above the gap one single small warm golden light on the left and a wide soft cloud of tiny golden lights on the right, each light with open dark board around it, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "push",
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 15104
+    },
+    {
+      "narration": "ఎవరికి ఏది అని రాణులు అడగగా, ఎంపిక వారికే వదిలారు ముని.",
+      "keywords": [
+        "ఏది",
+        "ఎంపిక"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [],
+      "quote_src": "VR 1.38.10–12 (vulgate)",
+      "visual": "the verse written in chalk",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "एको वंशकरो वास्तु",
+        "बहवो वा महाबलाः।",
+        "कीर्तिमन्तो महोत्साहाः",
+        "का वा कं वरमिच्छति॥"
+      ],
+      "source": "Valmiki Ramayana 1.38.12 (vulgate)",
+      "edition": "vulgate (sa.wikisource)"
+    },
+    {
+      "narration": "వంశానికి ఒక్కడిని కేశిని, అరవై వేలను సుమతి కోరారు.",
+      "keywords": [
+        "వంశానికి",
+        "సుమతి"
+      ],
+      "emphasis": "ఎంపిక",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "love",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a quiet clearing on the Himalayan mountainside in soft morning light, {keshini} standing on the left in three-quarter side view facing right, her right forearm raised a little and free of the sari, the sari end falling behind her shoulders, her palm open beneath one single small warm golden light floating above and in front of her hand, {sumati} standing on the right in three-quarter side view facing left, her left forearm raised a little and free of the sari, the sari end falling behind her shoulders, her palm open beneath a wide soft cloud of tiny golden lights drifting above and in front of her hand, each light well clear of the queens' bodies, a wide gap of open board between the two queens, open dark board around both heads and every light, far ridges of pale golden snow staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "erase",
+      "accent": "divine",
+      "seed": 15106
+    },
+    {
+      "narration": "కేశిని కొడుకు అసమంజుడు, ఒక తుంబ నుంచి అరవై వేల కొడుకులు వచ్చారు.",
+      "keywords": [
+        "అసమంజుడు,",
+        "అరవై"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "whoosh"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a quiet palace chamber of ancient Ayodhya at night drawn as a few plain stone pillars standing well apart, on the left one tall bronze lamp stand with a single steady flame and open dark board around it, in the centre {tumba_light} standing on a low round stone pedestal, rising from the top of the gourd a gentle stream of {sagara_sons_lights} that spreads upward and outward like sparks into the dark, a band of open dark board between the lamp, the gourd and the rising lights, objects and light only, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "push",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 15107
+    },
+    {
+      "narration": "దాదులు వారిని నేతి కుండల్లో పెంచగా, అందరూ యువకులయ్యారు.",
+      "keywords": [
+        "కుండల్లో",
+        "యువకులయ్యారు."
+      ],
+      "emphasis": "అరవై వేలను కోరిన రాణి ఎవరు?",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "love",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a long empty pillared hall of an ancient Indian palace at night seen from a high angle, {ghrita_jars} standing on the stone floor in long curving rows that recede into the distance, the rows well apart with open dark board between them, a few plain stone pillars along the far side, objects and light only, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "dust",
+      "accent": "divine",
+      "seed": 15108
+    },
+    {
+      "narration": "అసమంజుడు నగర పిల్లల పట్ల క్రూరుడు, సజ్జనులను బాధించేవాడు.",
+      "keywords": [
+        "క్రూరుడు,",
+        "సజ్జనులను"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the outer wall of ancient Ayodhya under a warm amber dusk sky, on the right a tall carved wooden city gate set in a stone gateway with a stepped shikhara above it, the two gate doors firmly closed, an empty dusty road leading up to the closed gate from the lower left, the stone wall running away on the left, a few low warm clouds, the gateway staying below the top third of the frame, landscape and architecture only, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "move": "static",
+      "transition": "cut",
+      "accent": "ayodhya",
+      "seed": 15109
+    },
+    {
+      "narration": "ప్రజల కోసం సగరుడు సొంత కొడుకునే వెళ్లగొట్టాడు.",
+      "keywords": [
+        "ప్రజల",
+        "వెళ్లగొట్టాడు."
+      ],
+      "emphasis": "ప్రజల కోసం",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the great carved stone gateway of ancient Ayodhya in warm early dawn light, its gate doors standing open, {sagara} standing tall within the open gateway on the right in three-quarter side view facing left, his face calm and grave, his right hand raised a little before him with the palm open, held clear of his body, his left arm at his side, on the left far down a long straight dusty road {asamanja_back} drawn small, a wide stretch of open road between the king and the walking figure, the road running out toward a low horizon, the gateway's shikhara staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 15110
+    },
+    {
+      "narration": "మనవడు అంశుమంతుడు అందరికీ ప్రియుడు, సగరుడు యాగం తలపెట్టాడు.",
+      "keywords": [
+        "అంశుమంతుడు",
+        "యాగం"
+      ],
+      "emphasis": "తర్వాత: యాగాశ్వ అపహరణ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the same framing as the opening: the high palace terrace of ancient Ayodhya at first light with the low carved stone balustrade, {sagara} drawn large in the lower right foreground, about a third of the frame height, standing in three-quarter side view facing left, both arms at his sides held a little away from the body, open dark board all around his head and crown, on the left side of the frame, where the lights glowed before, a square red-brick fire altar on the plain below with a tall steady sacrificial fire, open dark board around its flames, a wide band of plain dark board between the king and the altar, far behind a few stepped stone shikhara towers as dark shapes staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "black",
+      "accent": "ayodhya",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 15011
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 0,
+    "devanagari": "",
+    "title": "సంతానం లేని రాజు",
+    "series": "The Epic in Chalk",
+    "episode": "భాగం 13",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.38.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Kaushika (Vishvamitra), having told the Kartikeya account to Rama in sweet words, spoke again"
+    },
+    {
+      "ref": "VR 1.38.2",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "once there was a king of Ayodhya named Sagara, righteous (धर्मात्मा), longing for children and childless (प्रजाकामः स चाप्रजः) (pays off the Ep12 card 'The Childless King')"
+    },
+    {
+      "ref": "VR 1.38.3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "his eldest wife Keshini, daughter of the king of Vidarbha, devoted to dharma and truthful"
+    },
+    {
+      "ref": "VR 1.38.4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "his second wife Sumati, daughter of Arishtanemi and sister of Suparna (Garuda); parentage not narrated"
+    },
+    {
+      "ref": "VR 1.38.5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "with both wives the great king did tapas on Himavat, on the mountain Bhriguprasravana (name not narrated)"
+    },
+    {
+      "ref": "VR 1.38.6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "when a hundred years were complete, the sage Bhrigu, foremost of the truthful, pleased by the tapas, gave Sagara a boon"
+    },
+    {
+      "ref": "VR 1.38.7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "you will gain very great offspring and matchless fame in the world (fame not narrated)"
+    },
+    {
+      "ref": "VR 1.38.8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "one wife will bring forth a son to carry your line (वंशकरम्); the other sixty thousand sons (षष्टिं पुत्रसहस्राणि); the begetting verb is rendered as 'promised… a son'"
+    },
+    {
+      "ref": "VR 1.38.9–10",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the two princesses, delighted, with joined palms asked: which of us will have the one son, which the many? Let your word be true"
+    },
+    {
+      "ref": "VR 1.38.11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Bhrigu, supremely righteous, answered: let your own free choice decide (स्वच्छन्दोऽत्र विधीयताम्)"
+    },
+    {
+      "ref": "VR 1.38.12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "one son to carry the line, or many mighty, famed, zealous sons: who wants which boon? (verse card)"
+    },
+    {
+      "ref": "VR 1.38.13",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing the sage, Keshini chose the one son to carry the line, in the king's presence"
+    },
+    {
+      "ref": "VR 1.38.14",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Suparna's sister Sumati then chose sixty thousand zealous, famed sons"
+    },
+    {
+      "ref": "VR 1.38.15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the king and his wives circled the sage, bowed their heads and went home to their city (not narrated)"
+    },
+    {
+      "ref": "VR 1.38.16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in time the eldest, Keshini, had a son of Sagara known as Asamanja; the birth verb (व्यजायत) is rendered as 'came'"
+    },
+    {
+      "ref": "VR 1.38.17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Sumati brought forth a gourd (गर्भतुम्बम्); from the splitting of the gourd (तुम्बभेदात्) sixty thousand sons came out; narrated only as 'from a gourd came sixty thousand sons' (sensitivity plan 1)"
+    },
+    {
+      "ref": "VR 1.38.18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "nurses (धात्र्यः) raised them in jars filled with ghee (घृतपूर्णेषु कुम्भेषु); in a long time all reached youth"
+    },
+    {
+      "ref": "VR 1.38.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "after a long time Sagara's sixty thousand sons were endowed with beauty and youth (रूपयौवनशालिनः)"
+    },
+    {
+      "ref": "VR 1.38.20–21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the eldest, Asamanja, would seize the children and throw them into the Sarayu, and laugh as he watched them sink; so he was sinful in conduct and a tormentor of the good (narrated only as 'cruel to the city's children, a torment to the good', sensitivity plan 2)"
+    },
+    {
+      "ref": "VR 1.38.22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "engaged in harming the citizens (पौराणामहिते युक्तः), he was banished from the city by his father (पित्रा निर्वासितः पुरात्); his son was the valiant Anshuman"
+    },
+    {
+      "ref": "VR 1.38.23",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Anshuman was esteemed by all and kind in speech to everyone; then, after a long time, a resolve arose in Sagara"
+    },
+    {
+      "ref": "VR 1.38.24",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the firm resolve 'I will sacrifice'; the king, learned in the Vedas, with his teachers, began the sacrifice (यष्टुं समुपचक्रमे)"
+    },
+    {
+      "ref": "VR 1.39.6–8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Anshuman guards the sacrificial horse, and Indra, taking a rakshasa form, carries the horse away (Next-card label only, not narrated)"
+    },
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_३८ (accessed 2026-11-24)",
+    "https://www.valmikiramayan.net/utf8/baala/sarga38/balasans38.htm (live site returned HTTP 500 on 2026-11-24; read via the Internet Archive copy, accessed 2026-11-24)",
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_३९ (Next-card label only, 1.39.1–8, accessed 2026-11-24)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+    "caption_font_index": 1,
+    "caption_size": 80,
+    "caption_max_chars": 20
+  },
+  "loop": "composition",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 31,
+      "finding": "F1",
+      "how": "Applied. The stake is in the first sentence (a childless king, sixty thousand sons, 1.38.2, 8, 17–19). The turn, the verse card where Bhrigu lets the queens choose (1.38.12), starts at about 18.2 s, at or just before the opening of A1's 18–25 s window. The 55 s two-beat shape is kept because sarga 38 carries two arcs the owner listed (the boon and the sixty thousand; the one son's cruelty and exile); the 35 s shape would drop the exile. This script is 52.24 s by lint."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. The hook (సంతానం లేని రాజుకు అరవై వేల కొడుకులు.) is 2.87 s, under the 3.0 s limit, with the stake in the first sentence, written natively short in each language (hi: निःसंतान राजा को मिले साठ हज़ार पुत्र। gu: નિઃસંતાન રાજાને સાઠ હજાર પુત્રો. te: సంతానం లేని రాజుకు అరవై వేల కొడుకులు.). Frame 0 is the king on his terrace above a plain of countless small golden lights, which the engine draws at least 70% by frame 0 (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 31,
+      "finding": "F9",
+      "how": "Partly applied. The density needs the two-beat shape, so the script is cut toward the owner's per-language ceilings (en ≤53, hi ≤52, gu ≤51.5, te ≤52.5, mr ≤53.5 s) that allow for render overshoot, rather than to the lower half: 52.24 s by lint. Scene 9 was cut to one clause per arc instead of adding detail."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 31,
+      "finding": "F10",
+      "how": "Applied on screen. Scene 8 carries the share prompt 'అరవై వేలను కోరిన రాణి ఎవరు?' (6 words or fewer) as its title card, right after the answer in scene 6 (Sumati, 1.38.14). It is a safe wonder question that keeps replies away from scene 9. It is not spoken (no seconds to spare). The same line is suggested as the pinned comment so shares/reach can be compared with Ep12."
+    }
+  ],
+  "estimated_seconds": 52
+}

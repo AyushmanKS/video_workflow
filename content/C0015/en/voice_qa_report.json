@@ -1,0 +1,302 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.83,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.8 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "A childless king won 60,000 sons."
+          },
+          {
+            "scene": 2,
+            "cer": 0.106,
+            "length_ratio": 0.96,
+            "heard": "Sagura of Aitya was righteous, yet he longed for a child."
+          },
+          {
+            "scene": 3,
+            "cer": 0.062,
+            "length_ratio": 1.0,
+            "heard": "With his queens, Keshine and Sumuti, he did tapas on Himavon."
+          },
+          {
+            "scene": 4,
+            "cer": 0.016,
+            "length_ratio": 1.0,
+            "heard": "A hundred years on, Brigou promised one queen a son, the other sixty thousand."
+          },
+          {
+            "scene": 5,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "The queens asked whose was whose, and the sage let them choose."
+          },
+          {
+            "scene": 6,
+            "cer": 0.033,
+            "length_ratio": 1.02,
+            "heard": "Keshani chose one son to carry the line, Sumyuti, 60,000 mighty sons."
+          },
+          {
+            "scene": 7,
+            "cer": 0.034,
+            "length_ratio": 1.0,
+            "heard": "In time came Keshine's son, Asamanya, and from a gourd, 60,000 sons."
+          },
+          {
+            "scene": 8,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Nurses tended them in jars of ghee, till all grew into handsome youths."
+          },
+          {
+            "scene": 9,
+            "cer": 0.036,
+            "length_ratio": 1.02,
+            "heard": "But a salmonia grew cruel to the city's children, a torment to the good."
+          },
+          {
+            "scene": 10,
+            "cer": 0.019,
+            "length_ratio": 1.0,
+            "heard": "So Sagura, for his people's sake, banished his own son from the city."
+          },
+          {
+            "scene": 11,
+            "cer": 0.016,
+            "length_ratio": 1.02,
+            "heard": "His grandson, Anshuman, was loved by all, then Sagyura resolved on a sacrifice."
+          }
+        ],
+        "transcripts": [
+          "whisper small"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 12.04,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.98,
+            "letters_per_s": 11.43,
+            "deviation": -0.051
+          },
+          {
+            "scene": 2,
+            "seconds": 4.0,
+            "letters_per_s": 11.75,
+            "deviation": -0.024
+          },
+          {
+            "scene": 3,
+            "seconds": 4.62,
+            "letters_per_s": 10.38,
+            "deviation": -0.138
+          },
+          {
+            "scene": 4,
+            "seconds": 5.12,
+            "letters_per_s": 12.1,
+            "deviation": 0.005
+          },
+          {
+            "scene": 5,
+            "seconds": 3.83,
+            "letters_per_s": 13.07,
+            "deviation": 0.086
+          },
+          {
+            "scene": 6,
+            "seconds": 5.47,
+            "letters_per_s": 11.14,
+            "deviation": -0.075
+          },
+          {
+            "scene": 7,
+            "seconds": 5.28,
+            "letters_per_s": 11.18,
+            "deviation": -0.071
+          },
+          {
+            "scene": 8,
+            "seconds": 4.6,
+            "letters_per_s": 12.39,
+            "deviation": 0.029
+          },
+          {
+            "scene": 9,
+            "seconds": 4.38,
+            "letters_per_s": 12.57,
+            "deviation": 0.044
+          },
+          {
+            "scene": 10,
+            "seconds": 4.6,
+            "letters_per_s": 11.52,
+            "deviation": -0.043
+          },
+          {
+            "scene": 11,
+            "seconds": 5.65,
+            "letters_per_s": 10.97,
+            "deviation": -0.089
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 25,
+        "window_median": 0.755,
+        "window_min": 0.648,
+        "scene_min": 0.713,
+        "median_f0": 198,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-25T00:12:29+0530",
+  "id": 165
+}
