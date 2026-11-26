@@ -1,0 +1,303 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.74,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.6 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.065,
+            "length_ratio": 0.94,
+            "heard": "They call the earth's keeper a thief."
+          },
+          {
+            "scene": 2,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Brahma told the frightened gods this whole earth is Vasudeva's"
+          },
+          {
+            "scene": 3,
+            "cer": 0.032,
+            "length_ratio": 1.02,
+            "heard": "As Kupilla, he bears her always, and the fire of his anger will burn Sagura's sons."
+          },
+          {
+            "scene": 4,
+            "cer": 0.029,
+            "length_ratio": 1.0,
+            "heard": "The princes told Segura they had slain mighty beings, yet found no horse and no thief."
+          },
+          {
+            "scene": 5,
+            "cer": 0.057,
+            "length_ratio": 1.02,
+            "heard": "Angry, Sagira sent them to dig again, and they hurried to Rusachala."
+          },
+          {
+            "scene": 6,
+            "cer": 0.017,
+            "length_ratio": 1.0,
+            "heard": "Their Virupaksha, an elephant like a mountain, bore the earth on his head."
+          },
+          {
+            "scene": 7,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Three more stood south, west, and north. They circled each in reverence."
+          },
+          {
+            "scene": 8,
+            "cer": 0.039,
+            "length_ratio": 1.02,
+            "heard": "In the northeast they found Cupilla, the horse grazing near him."
+          },
+          {
+            "scene": 9,
+            "cer": 0.051,
+            "length_ratio": 0.97,
+            "heard": "Taking him for the thief, they rushed at him with plows, trees, and rocks."
+          },
+          {
+            "scene": 10,
+            "cer": 0.075,
+            "length_ratio": 1.07,
+            "heard": "Then Cupidila in great anger uttered one sound, whom?"
+          },
+          {
+            "scene": 11,
+            "cer": 0.019,
+            "length_ratio": 1.0,
+            "heard": "And all 60,000 sons of Sagura were burned to heaps of ash."
+          }
+        ],
+        "transcripts": [
+          "QA cache (wav hash)",
+          "whisper small"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 12.04,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.5,
+            "letters_per_s": 12.4,
+            "deviation": 0.03
+          },
+          {
+            "scene": 2,
+            "seconds": 4.25,
+            "letters_per_s": 12.24,
+            "deviation": 0.017
+          },
+          {
+            "scene": 3,
+            "seconds": 5.53,
+            "letters_per_s": 11.4,
+            "deviation": -0.053
+          },
+          {
+            "scene": 4,
+            "seconds": 5.53,
+            "letters_per_s": 12.49,
+            "deviation": 0.037
+          },
+          {
+            "scene": 5,
+            "seconds": 4.47,
+            "letters_per_s": 11.84,
+            "deviation": -0.017
+          },
+          {
+            "scene": 6,
+            "seconds": 4.65,
+            "letters_per_s": 12.69,
+            "deviation": 0.054
+          },
+          {
+            "scene": 7,
+            "seconds": 4.6,
+            "letters_per_s": 12.39,
+            "deviation": 0.029
+          },
+          {
+            "scene": 8,
+            "seconds": 4.05,
+            "letters_per_s": 12.59,
+            "deviation": 0.046
+          },
+          {
+            "scene": 9,
+            "seconds": 4.42,
+            "letters_per_s": 13.33,
+            "deviation": 0.107
+          },
+          {
+            "scene": 10,
+            "seconds": 3.8,
+            "letters_per_s": 10.53,
+            "deviation": -0.125
+          },
+          {
+            "scene": 11,
+            "seconds": 4.55,
+            "letters_per_s": 11.65,
+            "deviation": -0.032
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 23,
+        "window_median": 0.763,
+        "window_min": 0.635,
+        "scene_min": 0.664,
+        "median_f0": 194,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-26T12:29:46+0530",
+  "id": 209
+}

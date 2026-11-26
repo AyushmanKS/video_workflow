@@ -1,0 +1,135 @@
+[
+  {
+    "text": "ધરતીના ધારકને તેમણે ચોર કહ્યો.",
+    "type": "contradiction (pays off the Ep14 card)",
+    "spoken_s": 2.75,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The hook opens two gaps: who is the earth's keeper, and what happens when the princes call him a thief. The first is answered at once by Brahma (scene 2) and the verse card (scene 3, 1.40.3), which also foretells the fire of his anger, so the viewer knows more than the princes. The main loop closes in scene 10, when Kapila utters the Hum (1.40.29–30); scene 11 (the heaps of ash, 1.40.30) is its consequence and the sarga's end, and the Next card opens the next question.",
+    "reasoning": "Selected: highest total. A contradiction true to the text: the one Brahma calls the keeper of the earth (यस्येयं वसुधा… धारयत्यनिशं धराम्, 1.40.2–3) is the one the princes take for the thief (हयहरम् / यज्ञहनम्, 1.40.27–28). It pays off the Ep14 card ('Brahma's Answer') at once, because scene 2 and the verse card give that answer. It keeps the payoff (the Hum and the ash) unspent, and frame 0 (a seated sage with the sacred horse grazing beside him) reads muted as 'a sage and the missing horse'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "ધરતીના ધારક પાસે જ અશ્વ ચરતો હતો.",
+    "type": "forbidden or unknown detail (1.40.26)",
+    "spoken_s": 3.1,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (चरन्तमविदूरतः, 1.40.26) and visual, but gives away where the horse is and is slower.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "ધરતીને કોણ ધરે છે? બ્રહ્માએ કહ્યું.",
+    "type": "question (the card's own words, 1.40.2–3)",
+    "spoken_s": 2.93,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Pays off the card in its own words but is a question with two answers in the episode (Vasudeva as Kapila, and the four elephants); weaker stake.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "પર્વત જેવા ચાર દિગ્ગજ ધરતી ધરે છે.",
+    "type": "number / wonder (1.40.13–22)",
+    "spoken_s": 3.1,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True wonder (1.40.13–22), strong share value; kept as the engagement line instead (scene 7). Slower in every language.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "જેને ચોર માન્યો, તેણે કશું ચોર્યું નહોતું.",
+    "type": "bold claim (1.39.7–8 against 1.40.27–28)",
+    "spoken_s": 2.93,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True across sargas (Indra took the horse, 1.39.7–8; the princes call Kapila the thief, 1.40.28) and sharp, but it leans on Ep14 for its meaning and is less concrete.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "સાઠ હજાર રાજકુમારો ખોદતાં ખોદતાં ભગવાન સુધી પહોંચ્યા.",
+    "type": "number (1.40.12, 25)",
+    "spoken_s": 4.48,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Specific and true, but over 3.0 s in most languages and 'a god' is vaguer than the text's Kapila / Vasudeva.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "કપિલના એક હુંકારે સાઠ હજારને રાખ કર્યા.",
+    "type": "consequence (1.40.30)",
+    "spoken_s": 3.44,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 5,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "The most compelling single fact (1.40.30), allowed under the owner's 2026-11-26 instruction, but it spends the payoff in the first line and runs over 3.0 s in every language.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

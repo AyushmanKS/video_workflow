@@ -1,0 +1,233 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 51.15,
+  "frames": 1534,
+  "first_word": 0.15,
+  "hook_end": 2.63,
+  "verses": [
+    {
+      "index": 2,
+      "start": 7.63,
+      "end": 12.86
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.26,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.63,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 2.26,
+      "cut": 2.81,
+      "end": 7.08,
+      "draw_end": 3.61,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.81,
+      "narration_end": 7.13,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "ब्रह्मा का उत्तर"
+    },
+    {
+      "start": 7.08,
+      "cut": 7.63,
+      "end": 12.86,
+      "draw_end": 11.291,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.63,
+      "narration_end": 12.91,
+      "kind": "verse",
+      "image": 2
+    },
+    {
+      "start": 12.86,
+      "cut": 13.41,
+      "end": 19.35,
+      "draw_end": 14.21,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.41,
+      "narration_end": 19.17,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 19.35,
+      "cut": 19.35,
+      "end": 23.93,
+      "draw_end": 20.15,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 19.35,
+      "narration_end": 23.75,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 23.93,
+      "cut": 23.93,
+      "end": 27.71,
+      "draw_end": 24.686,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 23.93,
+      "narration_end": 27.53,
+      "kind": "story",
+      "image": 5,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "विरूपाक्ष"
+    },
+    {
+      "start": 27.71,
+      "cut": 27.71,
+      "end": 33.97,
+      "draw_end": 28.51,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 27.71,
+      "narration_end": 33.79,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "emphasis": "धरती कितने दिग्गज थामे हैं?"
+    },
+    {
+      "start": 33.97,
+      "cut": 33.97,
+      "end": 37.7,
+      "draw_end": 34.716,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 33.97,
+      "narration_end": 37.65,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "कपिल"
+    },
+    {
+      "start": 37.7,
+      "cut": 37.83,
+      "end": 43.35,
+      "draw_end": 38.63,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 37.83,
+      "narration_end": 42.95,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 43.35,
+      "cut": 43.35,
+      "end": 45.88,
+      "draw_end": 43.856,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 43.35,
+      "narration_end": 46.15,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 45.88,
+      "cut": 46.33,
+      "end": 51.15,
+      "draw_end": 47.13,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 46.33,
+      "narration_end": 50.17,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "आगे: अंशुमान की खोज"
+    }
+  ]
+}

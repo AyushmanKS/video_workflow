@@ -256,6 +256,26 @@
       "prompt": "long deep straight trenches of freshly turned earth in warm brown and ochre chalk cut across the land in parallel lines toward the horizon, low ridges of heaped soil along their edges and soft plumes of golden dust rising above them",
       "source_episode": "C0016",
       "notes": "The earth dug by Sagara's sons (VR 1.39.14–15, 18–22). Always landscape: furrows, trenches, shafts and dust, never diggers with tools, never creatures, bodies or blood (C0016 sensitivity plan 2). The sons appear only as small golden lights along the rims (sagara_sons_lights)."
+    },
+    "kapila": {
+      "prompt": "the sage Kapila, a serene ancient Indian ascetic of great radiance, warm brown skin with a soft golden glow, clear chalk-drawn eyes, brows, nose and a short neat black beard, long black matted hair coiled high on his head, a plain warm golden-yellow cloth draped over one shoulder and a warm golden-yellow dhoti, lean bare chest, bare neck and bare wrists, empty hands resting in his lap, seated cross-legged in deep meditation, a soft round golden halo behind his head, exactly two arms",
+      "source_episode": "C0017",
+      "notes": "Kapila, whom the text names the eternal Vasudeva (कपिलं… वासुदेवं सनातनम्, VR 1.40.25; कापिलं रूपमास्थाय, 1.40.3). Owner instruction 2026-11-26 (via coordinator): depict as the text says, a sage with a face like any sage, seated, the horse grazing nearby. Distinct from Valmiki (white hair and beard, saffron), Vishvamitra (dark-and-grey hair, deerskin, staff) and Vasishtha (silver beard, white robes): dark skin, black matted hair, short black beard, pale-yellow cloth. Seated three-quarter view, hands in the lap clear of the knees for rigging; his power in the Hum scene is drawn as a flat wave of golden-orange fire and white-gold radiance pouring from him along the ground. C0017 review V1–V2: clear chalk-drawn features (a smooth bright face turns into a dark hollow oval in the chalk conversion), warm brown skin, warm golden-yellow cloth, bare neck and wrists, empty hands: nothing else on him (no staff, deerskin, beads, crown or jewellery)."
+    },
+    "sagara_prince": {
+      "prompt": "a young Indian prince in his twenties, one of Sagara's sons, brown skin, a short neat dark beard, dark hair tied in a topknot under a small plain gold circlet, a deep saffron dhoti, a cream sash across his chest, strong bare arms, exactly two arms",
+      "source_episode": "C0017",
+      "notes": "Stands for Sagara's sixty thousand sons (षष्टिः पुत्रसहस्राणि, VR 1.40.12, 19, 23) as one large rigable figure per scene (owner instruction 2026-11-26: the sons as men, a few large figures rather than a crowd). A grown man, never a boy. Distinct from Anshuman (red-ochre dhoti, bow and quiver): saffron dhoti, no bow; carries a wooden spade or plough when digging (खनित्रलाङ्गलधराः, 1.40.27). Side or three-quarter view, limbs clear of the body."
+    },
+    "diggaja": {
+      "prompt": "a colossal Indian elephant as vast as a mountain, drawn in clean side view, standing calm and still, its four thick legs clear and apart like pillars of rock, its long trunk hanging down calmly, broad ears, short curved tusks, upon its broad head a great rounded slab of the earth carrying tiny hills and dark forests",
+      "source_episode": "C0017",
+      "notes": "The elephants of the quarters that bear the earth on their heads (दिशागज… धारयन्तं महीतलम्, VR 1.40.13–22): Virupaksha (east), Mahapadma (south), Saumanasa (west), Bhadra (north, snow-white, हिमपाण्डुरम्). State the colour in each scene: warm stone-grey and ochre for Virupaksha, warm ivory-white for Bhadra (never silver or cool white, which drift green). Side view with four legs apart so the rig can sway the trunk and ears; feet pinned; the slab of earth stays below the top third of the frame."
+    },
+    "ash_heaps": {
+      "prompt": "low rounded heaps of soft warm pale ash-grey ash with a faint ochre tint lying on the dark ground of a deep hollow, thin warm grey-white smoke wisps curling up from their tops, a few dropped wooden spades and a plough lying half-buried beside them, the last tiny orange embers fading at their edges",
+      "source_episode": "C0017",
+      "notes": "Sagara's sons made heaps of ash by Kapila (भस्मराशीकृताः सर्वे… सगरात्मजाः, VR 1.40.30). Drawn as the text states: heaps of ash with the dropped tools, no bodies or remains beyond the ash. The smoke and embers move as elements. C0017 review V3: warm ash and smoke colours stated explicitly so the palette does not drift green."
     }
   },
   "rules": [

@@ -1,0 +1,233 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 51.95,
+  "frames": 1558,
+  "first_word": 0.15,
+  "hook_end": 3.11,
+  "verses": [
+    {
+      "index": 2,
+      "start": 7.71,
+      "end": 13.1
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.74,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.11,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 2.74,
+      "cut": 3.29,
+      "end": 7.16,
+      "draw_end": 4.064,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.29,
+      "narration_end": 7.21,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "బ్రహ్మ సమాధానం"
+    },
+    {
+      "start": 7.16,
+      "cut": 7.71,
+      "end": 13.1,
+      "draw_end": 11.483,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.71,
+      "narration_end": 13.15,
+      "kind": "verse",
+      "image": 2
+    },
+    {
+      "start": 13.1,
+      "cut": 13.65,
+      "end": 18.23,
+      "draw_end": 14.45,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.65,
+      "narration_end": 18.05,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 18.23,
+      "cut": 18.23,
+      "end": 22.81,
+      "draw_end": 19.03,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 18.23,
+      "narration_end": 22.63,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 22.81,
+      "cut": 22.81,
+      "end": 27.47,
+      "draw_end": 23.61,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 22.81,
+      "narration_end": 27.29,
+      "kind": "story",
+      "image": 5,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "విరూపాక్షం"
+    },
+    {
+      "start": 27.47,
+      "cut": 27.47,
+      "end": 32.85,
+      "draw_end": 28.27,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 27.47,
+      "narration_end": 32.67,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "emphasis": "భూమిని ఎన్ని దిగ్గజాలు ధరించాయి?"
+    },
+    {
+      "start": 32.85,
+      "cut": 32.85,
+      "end": 37.14,
+      "draw_end": 33.65,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 32.85,
+      "narration_end": 37.09,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "కపిలుడు"
+    },
+    {
+      "start": 37.14,
+      "cut": 37.27,
+      "end": 44.47,
+      "draw_end": 38.07,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 37.27,
+      "narration_end": 44.07,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 44.47,
+      "cut": 44.47,
+      "end": 47.08,
+      "draw_end": 44.992,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 44.47,
+      "narration_end": 47.35,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 47.08,
+      "cut": 47.53,
+      "end": 51.95,
+      "draw_end": 48.33,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 47.53,
+      "narration_end": 50.97,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "తర్వాత: అంశుమంతుని అన్వేషణ"
+    }
+  ]
+}

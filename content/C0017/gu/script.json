@@ -1,0 +1,436 @@
+{
+  "title": "બ્રહ્માનો ઉત્તર | રામાયણ ભાગ 15",
+  "topic": "Brahma answers the frightened gods: the whole earth is Vasudeva's, who in Kapila's form bears her always, and the fire of his anger will burn Sagara's sons; the sons tell Sagara they have found neither horse nor thief; Sagara, angry, sends them to dig again; they reach Rasatala and meet the four elephants of the quarters who bear the earth, circling each in reverence; in the northeast they find Kapila with the horse grazing near him; taking him for the thief they rush at him with spades, ploughs, trees and rocks; Kapila, in great anger, utters 'hum' and all sixty thousand become heaps of ash (Valmiki Ramayana 1.40.1–30; Next card 1.41.1–5)",
+  "style": "chalk",
+  "language": "gu",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "ધરતીના ધારકને તેમણે ચોર કહ્યો.",
+      "keywords": [
+        "ધારકને",
+        "ચોર"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a wide hollow deep beneath the earth at dusk, far walls of layered warm brown rock and a few low ochre boulders, warm golden light, on the right {kapila} drawn large, seated cross-legged in meditation on a low flat rock in three-quarter view facing left, both hands resting in his lap, a soft golden halo behind his head, on the left {yajna_ashva} in clean side view facing left, grazing calmly with its head lowered to a small patch of warm golden grass, its four legs clear and apart, its head and neck bare with only the marigold garland, a wide band of open dark board between the horse and the sage, open dark board around the sage's head and halo and around the horse's head and ears, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 17101
+    },
+    {
+      "narration": "બ્રહ્માએ ડરેલા દેવોને કહ્યું, આખી ધરતી વાસુદેવની છે.",
+      "keywords": [
+        "બ્રહ્માએ",
+        "વાસુદેવની"
+      ],
+      "emphasis": "બ્રહ્માનો ઉત્તર",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a plain dark board sky above a wide curved horizon of the earth drawn as warm brown hills and dark forests, {brahma_light} floating in the middle of the frame, {devas_light} gathered in a low gentle arc beneath it on the lower left, each orb with open dark board around it, a wide band of open board between the orbs and the lotus, the lotus and its rays staying below the top third of the frame, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "push",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 17102
+    },
+    {
+      "narration": "કપિલરૂપે તે જ તેને ધરે છે, તેમના ક્રોધાગ્નિથી સગરપુત્રો બળશે.",
+      "keywords": [
+        "કપિલરૂપે",
+        "ક્રોધાગ્નિથી"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "quote_src": "VR 1.40.3 (vulgate)",
+      "sfx": [],
+      "visual": "the verse written in chalk",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "कापिलं रूपमास्थाय",
+        "धारयत्यनिशं धराम्।",
+        "तस्य कोपाग्निना दग्धा",
+        "भविष्यन्ति नृपात्मजाः॥"
+      ],
+      "source": "Valmiki Ramayana 1.40.3 (vulgate)",
+      "edition": "vulgate (sa.wikisource)"
+    },
+    {
+      "narration": "પુત્રોએ સગરને કહ્યું, બળવાન જીવો હણ્યા, ન અશ્વ મળ્યો ન ચોર.",
+      "keywords": [
+        "બળવાન",
+        "ચોર."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the sacrificial ground at dusk, a square red-brick fire altar with a low steady fire far behind in the centre, {sagara} standing on the right in three-quarter side view facing left, listening gravely with a stern face, his left hand, the near arm, raised a little with the palm open, held clear of his body, his right arm at his side held a little away from the body, {sagara_prince} standing on the left in three-quarter side view facing right, his head bowed a little, both palms joined before his chest with the forearms held clear of his body, a wooden spade standing upright beside his feet, a wide gap of open board between the prince and the king, open dark board around both heads and the crown, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "static",
+      "transition": "erase",
+      "accent": "ayodhya",
+      "seed": 17004
+    },
+    {
+      "narration": "ક્રોધિત સગરે ફરી ખોદવા મોકલ્યા, તેઓ રસાતળે ધસ્યા.",
+      "keywords": [
+        "ક્રોધિત",
+        "રસાતળે"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "rocks"
+        },
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the far edge of the sacrificial ground at dusk, a small square red-brick fire altar with a low steady fire far behind on the left, the rim of a great deep shaft cut into the earth, stepped walls of layered warm brown rock dropping away into darkness with a faint warm golden glow far below, {sagara} standing on the left in three-quarter side view facing right, his right arm, the near arm, extended forward and down with the palm open, pointing into the shaft, held clear of his body, his left arm at his side, {sagara_prince} on the right at the edge of the shaft in side view facing right, striding down onto the first rough step with a wooden spade over his right shoulder, his legs clear and apart, a wide gap of open board between the king and the prince, open dark board around both heads and the crown, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "dust",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 17105
+    },
+    {
+      "narration": "ત્યાં પર્વત શો દિગ્ગજ વિરૂપાક્ષ માથે ધરતી ધરતો હતો.",
+      "keywords": [
+        "વિરૂપાક્ષ",
+        "દિગ્ગજ"
+      ],
+      "emphasis": "વિરૂપાક્ષ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, the deep underworld beneath the earth lit by warm amber light, {diggaja} drawn very large in clean side view facing right, in warm stone-grey and ochre chalk, standing calm and still, the slab of earth on its head staying below the top third of the frame, {sagara_prince} drawn small standing on the ground line on the left in side view facing right, bowing with palms joined, his arms clear of his body, a wide band of open dark board around the elephant's trunk, ears and legs and around the prince, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "cut",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 17006
+    },
+    {
+      "narration": "દક્ષિણ, પશ્ચિમ, ઉત્તરમાં બીજા ત્રણ દિગ્ગજ હતા, સૌની પ્રદક્ષિણા કરી.",
+      "keywords": [
+        "ત્રણ",
+        "પ્રદક્ષિણા"
+      ],
+      "emphasis": "ધરતી કેટલા દિગ્ગજ ધરે છે?",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the deep underworld in warm amber light, {diggaja} drawn large in clean side view facing left, in warm ivory-white chalk, standing calm and still, tiny pale golden snowy peaks and dark forests on the slab of earth on its head, the slab staying below the top third of the frame, {sagara_prince} standing on the right a short step from the elephant's front leg in side view facing left, his left arm, the near arm, stretched out so that only his open hand rests reverently on the elephant's foreleg, a clear band of open dark board between his body and the leg, his right arm at his side held a little away from the body, open dark board around the prince's head and around the elephant's trunk and ears, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "dust",
+      "accent": "ayodhya",
+      "seed": 17107
+    },
+    {
+      "narration": "ઈશાન ખૂણે કપિલ દેખાયા, પાસે અશ્વ ચરતો હતો.",
+      "keywords": [
+        "કપિલ",
+        "અશ્વ"
+      ],
+      "emphasis": "કપિલ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a closer view of the deep hollow at dusk in warm golden light, {kapila} on the right seated cross-legged in meditation on a low flat rock in three-quarter view facing left, eyes closed, both hands resting in his lap, a soft golden halo behind his head, {yajna_ashva} on the left in clean side view facing left, grazing calmly with its head lowered, its four legs clear and apart, its head and neck bare with only the marigold garland, far behind in the rock wall the rough mouth of a dug tunnel with a faint warm glow, open dark board around the sage's head and halo and around the horse's head, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "push",
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 17108
+    },
+    {
+      "narration": "તેમને ચોર માની પુત્રો કોદાળી, હળ, વૃક્ષ, પથ્થર લઈ ધસ્યા.",
+      "keywords": [
+        "ચોર",
+        "પથ્થર"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "sfx": [
+        {
+          "name": "whoosh"
+        },
+        {
+          "name": "rocks"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the deep hollow at dusk, {kapila} on the right seated cross-legged on the low flat rock in three-quarter view facing left, eyes closed, calm and still, a soft golden halo behind his head, {sagara_prince} on the left in side view facing right, rushing toward the sage in a long stride, a heavy wooden plough raised above his right shoulder in his right hand, a rough grey rock gripped in his left hand held out from his body, his face fierce with anger, his legs clear and apart, a wide gap of open board between the prince and the sage, open dark board around both heads and around the plough, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "static",
+      "transition": "whip",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 17109
+    },
+    {
+      "narration": "ત્યારે કપિલે મહાક્રોધે એક હુંકાર કર્યો.",
+      "keywords": [
+        "મહાક્રોધે",
+        "હુંકાર"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "rise",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, the deep hollow at dusk, {kapila} on the right seated cross-legged on the low flat rock in three-quarter view facing left, eyes wide open, brows drawn together in great anger, the face still noble, lips parted in one deep sound, his halo blazing bright gold, a low wide band of golden-orange flame and white-gold radiance no taller than the sage's seated shoulder, pouring out from him and spreading flat along the ground to the left edge of the frame, a dropped wooden plough dark within the flames, open dark board around the sage's head and halo, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 17110
+    },
+    {
+      "narration": "સગરના સાઠ હજાર પુત્રો બળી રાખના ઢગલા થયા.",
+      "keywords": [
+        "સાઠ",
+        "રાખના"
+      ],
+      "emphasis": "આગળ: અંશુમાનની શોધ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the same framing as the opening: the wide hollow deep beneath the earth at dusk, far walls of layered warm brown rock, on the right {kapila} seated cross-legged in meditation on the low flat rock in three-quarter view facing left, eyes closed, calm, a soft golden halo behind his head, on the left {yajna_ashva} in clean side view facing left, grazing calmly, its four legs clear and apart, its head and neck bare with only the marigold garland, in the middle ground between them and stretching toward the far wall {ash_heaps}, open dark board around the sage's head and halo and around the horse's head, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "black",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 17111
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 5,
+    "devanagari": "",
+    "title": "ધરતીનો ધારક કોણ?",
+    "series": "The Epic in Chalk",
+    "episode": "ભાગ 15",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.40.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "having heard the gods' words, the Grandsire (Brahma) replies to the deeply frightened gods"
+    },
+    {
+      "ref": "VR 1.40.2",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "this whole earth belongs to the wise Vasudeva; she is Madhava's queen; he is the Lord"
+    },
+    {
+      "ref": "VR 1.40.3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "taking the form of Kapila he bears the earth always; by the fire of his anger the princes will be burned (verse card)"
+    },
+    {
+      "ref": "VR 1.40.4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the splitting of the earth and the destruction of Sagara's sons are foreseen as ordained (not narrated, length)"
+    },
+    {
+      "ref": "VR 1.40.5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing the Grandsire, the thirty-three gods, overjoyed, went back as they had come (not narrated, length)"
+    },
+    {
+      "ref": "VR 1.40.6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "a great sound like thunder arose from Sagara's sons as the earth was split (not narrated, length)"
+    },
+    {
+      "ref": "VR 1.40.7–9",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "having split the whole earth and gone round it, the sons said to their father: the whole earth is traversed, mighty beings slain (सत्त्ववन्तश्च सूदिताः), gods, danavas, rakshasas, pishachas, uragas and pannagas; but we see neither the horse nor the horse-thief; what shall we do?"
+    },
+    {
+      "ref": "VR 1.40.10–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing them, Sagara, in anger (समन्युः), said: dig again, split the earth, find the horse-thief and return with your purpose done"
+    },
+    {
+      "ref": "VR 1.40.12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "at their father's word the sixty thousand sons rushed toward Rasatala (रसातलमभिद्रवन्)"
+    },
+    {
+      "ref": "VR 1.40.13–16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "digging, they saw Virupaksha, the mountain-like elephant of the quarter, bearing the earth with its mountains and forests on his head; when he shakes his weary head, the earth quakes; they circled him in reverence and went on"
+    },
+    {
+      "ref": "VR 1.40.17–18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in the south they saw Mahapadma, mountain-like, bearing the earth on his head, and were greatly amazed"
+    },
+    {
+      "ref": "VR 1.40.19–21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in the west they saw Saumanasa; they circled him and asked after his well-being"
+    },
+    {
+      "ref": "VR 1.40.22–23",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in the north they saw Bhadra, snow-white, bearing this earth; they touched him (समालभ्य), circled him and split the earth again"
+    },
+    {
+      "ref": "VR 1.40.24",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "then the sons of Sagara went to the famed northeast and in fury dug the earth"
+    },
+    {
+      "ref": "VR 1.40.25–26",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "there they saw Kapila, the eternal Vasudeva, and the horse grazing not far from that god (चरन्तमविदूरतः), and all were overjoyed"
+    },
+    {
+      "ref": "VR 1.40.27–29",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "taking him for the destroyer of the sacrifice (यज्ञहनम्; valmikiramayan.net हयहरम्, horse-thief), their eyes clouded with anger, holding spades, ploughs, trees and rocks, they rushed at him crying 'stay, stay; you have stolen our sacrificial horse; know, fool, that we are Sagara's sons'"
+    },
+    {
+      "ref": "VR 1.40.29–30",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing them, Kapila, filled with great anger, made the sound 'hum'; then by the immeasurable, great-souled Kapila all Sagara's sons were made heaps of ash (भस्मराशीकृताः); the sarga ends"
+    },
+    {
+      "ref": "VR 1.41.1–5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Sagara, knowing his sons long gone, speaks to his grandson Anshuman, who sets out (Next-card label only, not narrated)"
+    },
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४० (raw wikitext, accessed 2026-11-26)",
+    "https://www.valmikiramayan.net/utf8/baala/sarga40/balasans40.htm (live site returned HTTP 500 on 2026-11-26; read via https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga40/balasans40.htm, accessed 2026-11-26)",
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४१ (Next-card label only, 1.41.1–5, accessed 2026-11-26)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/KohinoorGujarati.ttc",
+    "caption_font_index": 0,
+    "caption_size": 80,
+    "caption_max_chars": 22
+  },
+  "loop": "composition",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 41,
+      "finding": "F1",
+      "how": "Partly applied. The stake is in the first sentence (ધરતીના ધારકને તેમણે ચોર કહ્યો. 1.40.2–3, 27–28) and a reveal comes early: the verse card (1.40.3: he bears the earth, and the fire of his anger will burn the princes) starts at about 8.3 s, earlier than A1's 18–25 s window, because Brahma's answer opens the sarga. The second turn (Kapila found with the horse, scene 8) starts at about 34.5 s. The 55 s eleven-scene shape is kept because sarga 40 has eight events (Brahma's answer, the report, the command, the four elephants, Kapila and the horse, the rush, the Hum, the ash); 51.34 s by lint."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. The hook (ધરતીના ધારકને તેમણે ચોર કહ્યો.) is 2.75 s, under the 3.0 s limit and the 2.9 s aim, written natively short in Gujarati with a finite verb and the stake (the earth's keeper called a thief) in the first sentence. Frame 0 is Kapila seated in meditation with the sacred horse grazing beside him, drawn at least 70% at frame 0 (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 41,
+      "finding": "F11",
+      "how": "Partly applied. 51.34 s by lint, under the owner's ceiling for gu (51.5 s) but not in the lower half of 35–55 s, which would drop the elephants or the rush. Left out for length: the thirty-three gods going home (1.40.4–5), the thunder-like sound of the digging (1.40.6), the earthquake when the elephant shakes its head (1.40.15) and the princes' exact words to Kapila (1.40.28–29)."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 41,
+      "finding": "F12",
+      "how": "Applied on screen. Scene 7, the wonder beat (the elephants of the quarters), carries the share prompt 'ધરતી કેટલા દિગ્ગજ ધરે છે?' as its title card; the answer, four (Virupaksha in scene 6 and three more in scene 7, 1.40.13–23), is spoken in the video. It is not spoken as a line (no seconds to spare) and is suggested as the pinned comment, so shares/reach can be compared with Ep14."
+    }
+  ],
+  "estimated_seconds": 51
+}
