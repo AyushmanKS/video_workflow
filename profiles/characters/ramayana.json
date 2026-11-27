@@ -276,6 +276,11 @@
       "prompt": "low rounded heaps of soft warm pale ash-grey ash with a faint ochre tint lying on the dark ground of a deep hollow, thin warm grey-white smoke wisps curling up from their tops, a few dropped wooden spades and a plough lying half-buried beside them, the last tiny orange embers fading at their edges",
       "source_episode": "C0017",
       "notes": "Sagara's sons made heaps of ash by Kapila (भस्मराशीकृताः सर्वे… सगरात्मजाः, VR 1.40.30). Drawn as the text states: heaps of ash with the dropped tools, no bodies or remains beyond the ash. The smoke and embers move as elements. C0017 review V3: warm ash and smoke colours stated explicitly so the palette does not drift green."
+    },
+    "garuda": {
+      "prompt": "a colossal majestic eagle-like bird, a bird's head, a bird's body and a bird's legs throughout, drawn in clean side view, rich warm golden-brown and russet feathers with bright gold edges on the long wing feathers, a warm cream-gold breast, a strong hooked golden beak, one keen bright amber eye, a small crest of golden feathers on the head, two great wings with every long flight feather clear, strong golden talons, a broad fanned tail",
+      "source_episode": "C0018",
+      "notes": "Garuda (the name stays in these notes only; the prompt says 'eagle-like bird' so the image model draws no human-bodied Garuda, C0018 review V1) as sarga 41 names him: the lord of birds (खगाधिपम्), Suparna (सुपर्णम्, fair-winged), swift as the wind (अनिलोपमम्), mighty Vainateya (वैनतेयो महाबलः), maternal uncle of Sagara's sons (पितॄणां मातुलम्), VR 1.41.16–17; Sumati is Suparna's sister (1.38.4). The text gives him no human form here, so he is drawn wholly as a great bird: no human torso, arms, crown, jewellery or Vishnu-vehicle trappings. Warm golds and browns only (no silver or cool blue). Side view with both wings clear of the body so the rig can lift each wing at the shoulder; talons pinned; wingtips below the top third of the frame. C0018 review V2: in scene 7 the wings are raised up and back above the body, the far wing visible above the near wing, talons gripping the rock."
     }
   },
   "rules": [

@@ -1,0 +1,303 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 11
+    },
+    "audio": {
+      "score": 75,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "speech_rate"
+      ],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.07,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.077,
+            "length_ratio": 1.08,
+            "heard": "అమ్సు మంతునికి దరికింది బూడిదే"
+          },
+          {
+            "scene": 2,
+            "cer": 0.04,
+            "length_ratio": 1.0,
+            "heard": "సాగరుడు కోడుకుల కోసం మనవడిని విల్లు ఖట్గంతో పంపేడు"
+          },
+          {
+            "scene": 3,
+            "cer": 0.077,
+            "length_ratio": 0.96,
+            "heard": "తా విన సోరంగామ్ లో అతనికి దికుల దిగ్గ జాలు కాని పించాయి."
+          },
+          {
+            "scene": 4,
+            "cer": 0.061,
+            "length_ratio": 1.0,
+            "heard": "ప్రతిదానికి ప్రదక్షన చేసాడు అశ్వంతు తిరిగోస్తావని అన్ని చెప్పాయి"
+          },
+          {
+            "scene": 5,
+            "cer": 0.125,
+            "length_ratio": 1.0,
+            "heard": "బూడిదవద్ధ ఆతడు రోధించాడు. దగ్గరే అశ్వం మేస్తోంది."
+          },
+          {
+            "scene": 6,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "తర్పణానికి నీరు వేతికినా దొర్కలేదు."
+          },
+          {
+            "scene": 7,
+            "cer": 0.0,
+            "length_ratio": 1.1,
+            "heard": "అప్పుడు పక్షి రాజు గరుడుడుడు కన్నిపించాడు సగర పుత్రుల మేనమామాండు."
+          },
+          {
+            "scene": 8,
+            "cer": 0.038,
+            "length_ratio": 1.0,
+            "heard": "సోకించకు కపిలుడు దహించిన వారికి లోకిక జలం తగదన్నాడు."
+          },
+          {
+            "scene": 9,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "గంగలో తర్పణం చేయి. ఆ జలం అరవే వేల మందిని స్వర్గానికి చేరుస్తుంది."
+          },
+          {
+            "scene": 10,
+            "cer": 0.08,
+            "length_ratio": 1.0,
+            "heard": "అమ్సుమంతుడు అశ్వంతో తిరిగు చడు. సగరుడు యాగం ముగిం చడు."
+          },
+          {
+            "scene": 11,
+            "cer": 0.056,
+            "length_ratio": 1.0,
+            "heard": "కాని గంగన తేచ్చే దారి తోచలేదు ముప్పై వేలయేల్ళు ఏలి సగరుడు స్వర్గాని కేగాడు"
+          }
+        ],
+        "transcripts": [
+          "QA cache (wav hash)",
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 4: speech rate +27% vs te reference"
+      ],
+      "data": {
+        "reference_letters_per_s": 5.928,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.16,
+            "letters_per_s": 6.02,
+            "deviation": 0.016
+          },
+          {
+            "scene": 2,
+            "seconds": 4.08,
+            "letters_per_s": 6.13,
+            "deviation": 0.034
+          },
+          {
+            "scene": 3,
+            "seconds": 3.76,
+            "letters_per_s": 6.91,
+            "deviation": 0.166
+          },
+          {
+            "scene": 4,
+            "seconds": 4.4,
+            "letters_per_s": 7.5,
+            "deviation": 0.265
+          },
+          {
+            "scene": 5,
+            "seconds": 4.0,
+            "letters_per_s": 6.0,
+            "deviation": 0.012
+          },
+          {
+            "scene": 6,
+            "seconds": 2.64,
+            "letters_per_s": 6.44,
+            "deviation": 0.086
+          },
+          {
+            "scene": 7,
+            "seconds": 4.4,
+            "letters_per_s": 6.59,
+            "deviation": 0.112
+          },
+          {
+            "scene": 8,
+            "seconds": 4.32,
+            "letters_per_s": 6.02,
+            "deviation": 0.016
+          },
+          {
+            "scene": 9,
+            "seconds": 5.12,
+            "letters_per_s": 6.05,
+            "deviation": 0.021
+          },
+          {
+            "scene": 10,
+            "seconds": 4.4,
+            "letters_per_s": 5.68,
+            "deviation": -0.042
+          },
+          {
+            "scene": 11,
+            "seconds": 6.32,
+            "letters_per_s": 5.7,
+            "deviation": -0.038
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 22,
+        "window_median": 0.773,
+        "window_min": 0.551,
+        "scene_min": 0.738,
+        "median_f0": 167,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-26T16:51:15+0530",
+  "id": 230
+}

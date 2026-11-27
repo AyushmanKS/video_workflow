@@ -1,0 +1,135 @@
+[
+  {
+    "text": "Anshuman found his uncles as heaps of ash.",
+    "type": "in medias res (pays off the Ep15 card)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 5,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The hook opens the episode's question: what can be done for uncles who are only ash? The elephants' promise (scene 4) and the failed search for water (scene 6) keep it open; Garuda (scenes 7–8) says worldly water is not fit for them, and the main loop closes in scene 9: offered in Ganga, her waters on this ash will lead all sixty thousand to heaven (1.41.19–20). Scenes 10–11 (the return, the sacrifice, and Sagara finding no way to bring Ganga before he goes to heaven) are the sarga's end, and the Next card opens the next question.",
+    "reasoning": "Selected: highest total. It pays off the Ep15 card ('Anshuman's Search') in its first word and states the stake at once: the grandson's search ends at his uncles' ashes (भस्मराशीकृता यत्र पितरस्तस्य, 1.41.12). Returning viewers know the ash from Ep15; new viewers get the image cold. It keeps the episode's question unspent (what can be done for them?), which Garuda answers in scenes 8–9. Frame 0 (the prince with bow and sword before the heaps, the horse grazing at the edge) reads muted as 'a prince mourning at ash'. hookscore.py (English-only second opinion, run 2026-11-26): all seven WEAK, 30–34/100; highest 'Sixty thousand uncles, and no water for their rites' (34, over 3.0 s); selected hook 32; weakest property STAKES for every line, as in Ep06–15. Not used to override the rubric.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "His uncles were heaps of ash.",
+    "type": "bold claim (1.41.12)",
+    "spoken_s": 1.91,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 5,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (1.41.12) and fastest, but drops the name that pays off the card.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "No earthly water was fit for them.",
+    "type": "forbidden or unknown detail (1.41.18)",
+    "spoken_s": 2.24,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (सलिलं नार्हसि… लौकिकम्, 1.41.18) and a strong gap, but abstract without the ash on screen first.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "Only one river could raise them to heaven.",
+    "type": "number / payoff tease (1.41.19–20)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 4
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Strong gap, but it spends the payoff (Ganga, 1.41.19–20); 'only' is implied by 1.41.18–19 rather than stated (accuracy 4).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "The elephants promised he would return.",
+    "type": "request with a twist (1.41.9–11)",
+    "spoken_s": 2.74,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 2,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (1.41.9–11) but low stake; the promise is fulfilled without a twist.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "Sixty thousand uncles, and no water for their rites.",
+    "type": "number / contrast (1.41.12, 15)",
+    "spoken_s": 3.49,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Concrete and true (1.41.12, 15), but longer and the text does not number the uncles in this line of grief.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "One grandson went where sixty thousand vanished.",
+    "type": "contrast (1.41.1–6)",
+    "spoken_s": 3.41,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Concrete contrast (one grandson against sixty thousand), but over 3.0 s and 'vanished' is looser than the text.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

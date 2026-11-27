@@ -1,0 +1,36 @@
+{
+  "language": "te",
+  "verdict": "warn",
+  "estimate": {
+    "rate": 1.563,
+    "letter_rate": 5.928,
+    "basis": "letters",
+    "scene_seconds": [
+      2.19,
+      4.22,
+      4.39,
+      5.57,
+      4.05,
+      2.87,
+      4.89,
+      4.39,
+      5.23,
+      4.22,
+      6.07
+    ],
+    "pauses": 2.84,
+    "total": 52.07,
+    "words": 74
+  },
+  "rate_source": "calibrated 2026-11-16 from 6 renders",
+  "findings": [
+    {
+      "rule": "engagement_question",
+      "level": "warn",
+      "message": "last spoken line (scene 11) is not a question: end on a spoken one-line question the episode answers (2026-11-26 performance rule)",
+      "scene": 11
+    }
+  ],
+  "at": "2026-11-27T12:34:17+0530",
+  "script_sha256": "863394bb8550ad56cbefe64663c1f7cca29e90fbf89df0c3c5e0cf7e824a6261"
+}

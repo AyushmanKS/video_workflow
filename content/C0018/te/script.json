@@ -1,0 +1,447 @@
+{
+  "title": "అంశుమంతుని అన్వేషణ | రామాయణం భాగం 16",
+  "topic": "Sagara, knowing his sons long gone, sends his grandson Anshuman with bow and sword; Anshuman follows the path his uncles dug, circles the elephants of the quarters, asks after his uncles and the horse-thief, and each tells him he will return with the horse; he reaches the heaps of ash, cries out in grief and sees the horse grazing nearby; seeking water for the funeral offering he finds none; he sees Garuda, king of birds, swift as the wind, the princes' maternal uncle, who tells him not to grieve: Kapila burned them and worldly water is not fit for them; he must offer it in Ganga, Himavat's eldest daughter, whose waters on the ash will lead the sixty thousand to heaven, and take the horse to finish the sacrifice; Anshuman returns with the horse; Sagara completes the sacrifice but finds no way to bring Ganga and, after ruling thirty thousand years, goes to heaven (Valmiki Ramayana 1.41.1–26; Next card 1.42.1)",
+  "style": "chalk",
+  "language": "te",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "అంశుమంతునికి దొరికింది బూడిదే.",
+      "keywords": [
+        "అంశుమంతునికి",
+        "బూడిదే."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a wide hollow deep beneath the earth lit by warm amber light, layered warm brown rock walls rising on both sides, a few low ochre boulders, on the right {anshuman} drawn large as a hand-drawn chalk illustration, standing in three-quarter side view facing left, his head bowed in grief, his right arm, the far arm, held a little out from his body with the palm open toward the heaps, the bow upright in his left hand, a sword in a plain brown scabbard at his left hip, in the middle ground on the left {ash_heaps}, the ash long cold and still, its embers long dead, the air above the heaps clear and still, at the far left edge {yajna_ashva} drawn smaller as a hand-drawn chalk illustration in clean side view facing left, grazing calmly with its head lowered to a small patch of warm golden grass, its four legs clear and apart, its head and neck bare with only the marigold garland, a wide band of open dark board between the prince and the heaps and between the heaps and the horse, open dark board around the prince's head and bow and around the horse's head and ears, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 18101
+    },
+    {
+      "narration": "సగరుడు కొడుకుల కోసం మనవడిని విల్లు, ఖడ్గంతో పంపాడు.",
+      "keywords": [
+        "కొడుకుల",
+        "ఖడ్గంతో"
+      ],
+      "emphasis": "అంశుమంతుని అన్వేషణ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the sacrificial ground at dusk, a square red-brick fire altar with a low steady fire far behind in the centre, {sagara} drawn as a hand-drawn chalk illustration, standing on the right in three-quarter side view facing left, grave and resolute, his left arm, the near arm, extended forward with the palm open, sending the prince on, held clear of his body, his right arm at his side held a little away from the body, {anshuman} drawn as a hand-drawn chalk illustration, standing on the left in three-quarter side view facing right, his head bowed a little in farewell, the bow upright in his left hand held clear of his body, a sword in a plain brown scabbard at his left hip, a wide gap of open board between the king and the prince, open dark board around both heads, the crown and the bow, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "static",
+      "transition": "erase",
+      "accent": "ayodhya",
+      "seed": 18002
+    },
+    {
+      "narration": "తవ్విన సొరంగంలో అతనికి దిక్కుల దిగ్గజాలు కనిపించాయి.",
+      "keywords": [
+        "సొరంగంలో",
+        "దిగ్గజాలు"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a vast tunnel deep beneath the earth lit by warm amber light, rough walls of layered warm brown rock, {diggaja} drawn very large as a hand-drawn chalk illustration in clean side view facing left, in warm stone-grey and ochre chalk, standing calm and still, the slab of earth on its head staying below the top third of the frame, {anshuman} drawn as a hand-drawn chalk illustration at least a third of the frame height, standing on the ground line on the right in side view facing left, looking up at the elephant, his legs clear and apart, the bow upright in his left hand, a sword in a plain brown scabbard at his left hip, a wide band of open dark board around the elephant's trunk, ears and legs and around the prince, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "dust",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 18103
+    },
+    {
+      "narration": "ప్రతి దానికీ ప్రదక్షిణ చేశాడు, అశ్వంతో తిరిగొస్తావని అన్నీ చెప్పాయి.",
+      "keywords": [
+        "ప్రదక్షిణ",
+        "అశ్వంతో"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the deep underworld lit by warm amber light, layered warm brown rock walls rising on both sides, {diggaja} drawn large as a hand-drawn chalk illustration in clean side view facing right, in warm ivory-white chalk, standing calm, its trunk lifted gently toward the prince as if speaking, the slab of earth on its head staying below the top third of the frame, {anshuman} drawn as a hand-drawn chalk illustration, standing on the right a short step in front of the elephant's head in side view facing left, both palms joined before his chest with the forearms held clear of his body, the bow slung over his left shoulder, a sword in a plain brown scabbard at his left hip, a clear band of open dark board between the prince and the trunk, open dark board around the prince's head and around the elephant's trunk and ears, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "cut",
+      "accent": "ayodhya",
+      "seed": 18104
+    },
+    {
+      "narration": "బూడిద వద్ద అతడు రోదించాడు, దగ్గరే అశ్వం మేస్తోంది.",
+      "keywords": [
+        "రోదించాడు,",
+        "అశ్వం"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "cry"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the wide hollow deep beneath the earth lit by warm amber light, layered warm brown rock walls rising on both sides, {anshuman} drawn large as a hand-drawn chalk illustration, kneeling on one knee on the left in side view facing right, his head bowed low in grief, his right hand pressed to his chest, his left hand resting on the bow laid on the ground beside him, a sword in a plain brown scabbard at his left hip, before him in the middle ground {ash_heaps}, the ash long cold and still, its embers long dead, the air above the heaps clear and still, at the far right edge {yajna_ashva} drawn smaller as a hand-drawn chalk illustration in clean side view facing left, grazing calmly with its head lowered, its four legs clear and apart, its head and neck bare with only the marigold garland, a wide band of open dark board between the prince and the heaps and between the heaps and the horse, open dark board around the prince's head, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "black",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 18105
+    },
+    {
+      "narration": "తర్పణానికి నీరు వెతికినా దొరకలేదు.",
+      "keywords": [
+        "తర్పణానికి",
+        "నీరు"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, a wide dry hollow deep beneath the earth, cracked warm brown ground and low ochre rocks stretching far away to dark rock walls, warm amber light, {anshuman} drawn large as a hand-drawn chalk illustration, standing on the left in three-quarter side view facing right, his right hand, the near arm, raised to shade his eyes, held clear of his body, gazing far across the dry ground, the bow upright in his left hand, a sword in a plain brown scabbard at his left hip, a wide band of open dark board in front of him to the right, open dark board around his head, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 18006
+    },
+    {
+      "narration": "అప్పుడు పక్షిరాజు గరుడుడు కనిపించాడు, సగరపుత్రుల మేనమామ.",
+      "keywords": [
+        "గరుడుడు",
+        "మేనమామ."
+      ],
+      "emphasis": "ఏ నది వారిని స్వర్గానికి చేరుస్తుంది?",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "whoosh"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the deep hollow lit by warm golden light, layered warm brown rock walls rising on both sides, {garuda} drawn very large as a hand-drawn chalk illustration in clean side view facing left, alighting on a low flat rock on the right, both great wings raised up and back above its body, the far wing visible above the near wing, talons gripping the rock, the wingtips staying below the top third of the frame, {anshuman} drawn as a hand-drawn chalk illustration, standing on the left in three-quarter side view facing right, looking up at the great bird, both palms joined before his chest with the forearms held clear of his body, the bow slung over his left shoulder, a sword in a plain brown scabbard at his left hip, a wide band of open dark board between the bird and the prince, open dark board around the bird's head, beak and wingtips and around the prince's head, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "EWS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 18107
+    },
+    {
+      "narration": "శోకించకు, కపిలుడు దహించినవారికి లౌకిక జలం తగదన్నాడు.",
+      "keywords": [
+        "కపిలుడు",
+        "లౌకిక"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "quote_src": "VR 1.41.17–18 (vulgate)",
+      "sfx": [],
+      "visual": "the verse written in chalk",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "कपिलेनाप्रमेयेण",
+        "दग्धा हीमे महाबलाः।",
+        "सलिलं नार्हसि प्राज्ञ",
+        "दातुमेषां हि लौकिकम्॥"
+      ],
+      "source": "Valmiki Ramayana 1.41.18 (vulgate)",
+      "edition": "vulgate (sa.wikisource)"
+    },
+    {
+      "narration": "గంగలో తర్పణం చేయి, ఆ జలం అరవై వేల మందినీ స్వర్గానికి చేరుస్తుంది.",
+      "keywords": [
+        "గంగలో",
+        "స్వర్గానికి"
+      ],
+      "emphasis": "గంగ",
+      "pause": 0.18,
+      "quote_src": "VR 1.41.19–20 (vulgate)",
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, symbolic scene, a vision of Garuda's promise, the deep hollow lit by warm amber light, layered warm brown rock walls rising on both sides, {ash_heaps} across the lower middle of the frame, the ash long cold and still, its embers long dead, the air above the heaps clear and still, a broad ribbon of warm golden-white river water drawn in faint dashed chalk strokes like a vision, curving in from the left and just touching the near edge of the heaps, a few warm golden points of light beginning to rise from the heaps toward a soft warm golden glow in the middle of the frame, the glow staying below the top third of the frame, open dark board around each rising light, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "push",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 18109
+    },
+    {
+      "narration": "అంశుమంతుడు అశ్వంతో తిరిగొచ్చాడు, సగరుడు యాగం ముగించాడు.",
+      "keywords": [
+        "అశ్వంతో",
+        "యాగం"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "conch"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, the sacrificial ground at dusk, a square red-brick fire altar with a bright steady fire in the centre, {sagara} drawn as a hand-drawn chalk illustration, standing on the right in three-quarter side view facing left, his left arm, the near arm, extended forward over the altar holding a long wooden ladle, pouring an offering into the fire, held clear of his body, {yajna_ashva} drawn as a hand-drawn chalk illustration standing calmly on the left in clean side view facing right, its head held high, its four legs clear and apart, its head and neck bare with only the marigold garland, a wide gap of open board between the horse, the altar and the king, open dark board around the king's head and crown and around the horse's head and ears, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "MS",
+      "move": "static",
+      "transition": "cut",
+      "accent": "ayodhya",
+      "seed": 18010
+    },
+    {
+      "narration": "కానీ గంగను తెచ్చే దారి తోచలేదు, ముప్పై వేల ఏళ్ళు ఏలి సగరుడు స్వర్గానికేగాడు.",
+      "keywords": [
+        "గంగను",
+        "స్వర్గానికేగాడు."
+      ],
+      "emphasis": "తర్వాత: రాజు అంశుమంతుడు",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "the whole top third of the frame left as plain empty dark chalkboard, an ancient Indian palace terrace of carved warm sandstone at dusk, square carved sandstone pillars with lotus motifs and a flat stone roofline behind, a low carved sandstone parapet, {sagara} drawn large as a hand-drawn chalk illustration, standing on the right in three-quarter side view facing left, his hands resting together before him, gazing far to the left toward a distant range of tall snowy mountain peaks drawn in warm ivory and pale gold chalk along the horizon, a soft warm golden glow above the peaks, a plain dark board sky, a wide band of open dark board between the king and the mountains, open dark board around his head and crown, vertical composition, subject in the center of the frame, open dark chalkboard space at the top, lower quarter of the frame plain dark chalkboard",
+      "shot": "WS",
+      "move": "pull",
+      "transition": "black",
+      "accent": "ayodhya",
+      "seed": 18111
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 6,
+    "devanagari": "",
+    "title": "పక్షిరాజు సందేశం",
+    "series": "The Epic in Chalk",
+    "episode": "భాగం 16",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.41.1–2",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Sagara, knowing his sons long gone, speaks to his radiant grandson: you are brave, learned and equal to your forebears; seek your fathers' path and the one who took the horse"
+    },
+    {
+      "ref": "VR 1.41.3–4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the beings beneath the earth are mighty: take a bow with a sword; salute those worthy of salutation, slay those who obstruct, and return with your purpose done (salutation and slaying not narrated, length)"
+    },
+    {
+      "ref": "VR 1.41.5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "so told, Anshuman took bow and sword (धनुरादाय खड्गं च) and went swiftly"
+    },
+    {
+      "ref": "VR 1.41.6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "urged by the king, he entered the path his great-souled fathers had dug beneath the earth (खातं पितृभिर्मार्गमन्तर्भौमम्)"
+    },
+    {
+      "ref": "VR 1.41.7–8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "he saw the elephant of the quarter, worshipped by gods, danavas, rakshasas, pishachas, birds and serpents; he circled it, asked after its well-being and asked about his fathers and the horse-thief"
+    },
+    {
+      "ref": "VR 1.41.9",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the wise elephant replied: son of Asamanja, your purpose achieved, you will soon come back with the horse"
+    },
+    {
+      "ref": "VR 1.41.10–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "he began to ask all the elephants of the quarters in turn and in due form; honoured by all of them, he was told: you will go back with the horse"
+    },
+    {
+      "ref": "VR 1.41.12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "he went swiftly to where his fathers, the sons of Sagara, lay made heaps of ash (भस्मराशीकृता)"
+    },
+    {
+      "ref": "VR 1.41.13",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "overcome by sorrow, the son of Asamanja cried out (चुक्रोश), deeply grieved at their death"
+    },
+    {
+      "ref": "VR 1.41.14",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "full of grief and sorrow he saw the sacrificial horse grazing not far off (चरन्तमविदूरतः)"
+    },
+    {
+      "ref": "VR 1.41.15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "wishing to make the water offering for the princes, seeking water, he saw no body of water (न चापश्यज्जलाशयम्)"
+    },
+    {
+      "ref": "VR 1.41.16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "casting his keen gaze, he saw the lord of birds (खगाधिपम्), Suparna, swift as the wind (अनिलोपमम्), the maternal uncle of his fathers (पितॄणां मातुलम्)"
+    },
+    {
+      "ref": "VR 1.41.17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "mighty Vainateya said: do not grieve, tiger among men; this death is sanctioned by the world (वधोऽयं लोकसम्मतः) (second half not narrated, length)"
+    },
+    {
+      "ref": "VR 1.41.18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "these mighty ones were burned by the immeasurable Kapila; you ought not to give them worldly water (सलिलं नार्हसि… लौकिकम्) (verse card)"
+    },
+    {
+      "ref": "VR 1.41.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Ganga is the eldest daughter of Himavat; make your fathers' water offering in her"
+    },
+    {
+      "ref": "VR 1.41.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the world-purifier will flood these heaps of ash; when this ash is wetted by Ganga, the sixty thousand sons will go to heaven (sa.wikisource three lines; valmikiramayan.net prints the same three lines)"
+    },
+    {
+      "ref": "VR 1.41.21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "go, take the horse, and complete your grandfather's sacrifice"
+    },
+    {
+      "ref": "VR 1.41.22–23",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing Suparna, Anshuman quickly took the horse and came back; reaching the consecrated king, he told him all that had happened and Suparna's words"
+    },
+    {
+      "ref": "VR 1.41.24",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing Anshuman's dreadful report, the king completed the sacrifice as ordained"
+    },
+    {
+      "ref": "VR 1.41.25–26",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the king returned to his city but reached no decision about Ganga's coming; after a long time, having ruled thirty thousand years, he went to heaven (दिवं गतः); the sarga ends"
+    },
+    {
+      "ref": "VR 1.42.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "when Sagara had died, the people chose the righteous Anshuman as king (Next-card label only, not narrated)"
+    },
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४१ (raw wikitext, accessed 2026-11-26)",
+    "https://www.valmikiramayan.net/utf8/baala/sarga41/balasans41.htm (live site returned HTTP 500 on 2026-11-26; read via https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga41/balasans41.htm, accessed 2026-11-26)",
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४२ (Next-card label only, 1.42.1, accessed 2026-11-26)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+    "caption_font_index": 1,
+    "caption_size": 80,
+    "caption_max_chars": 20
+  },
+  "loop": "composition",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 41,
+      "finding": "F1",
+      "how": "Partly applied. The stake is in the first sentence (అంశుమంతునికి దొరికింది బూడిదే. 1.41.12) and the first turn (the grief at the ashes, scene 5) starts at about 17.9 s, just before A1's 18–25 s window; the second turn (Garuda, scene 7) starts at about 25.2 s. The 55 s eleven-scene shape is kept because sarga 41 has nine events (the sending, the tunnel, the elephants' promise, the ash and the grief, the search for water, Garuda, his counsel on Ganga, the return and the sacrifice, Sagara's end); 52.07 s by lint."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. The hook (అంశుమంతునికి దొరికింది బూడిదే.) is 2.19 s, under the 3.0 s limit and the 2.9 s aim, written natively short in Telugu with a finite verb and the stake (the uncles found as ash) in the first sentence. Frame 0 is Anshuman with bow and sword before the heaps of ash, the horse grazing at the edge, drawn at least 70% at frame 0 (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 41,
+      "finding": "F11",
+      "how": "Partly applied. 52.07 s by lint, under the owner's ceiling for te (52.5 s) but not in the lower half of 35–55 s, which would drop Garuda's counsel or Sagara's end. Left out for length: Sagara's charge to salute the worthy and slay obstructors (1.41.3–4), the beings who worship the elephant (1.41.7), 'this death is sanctioned by the world' (1.41.17b), the report to Sagara (1.41.23) and Garuda's 'take the horse' (1.41.21, shown as the return)."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 41,
+      "finding": "F12",
+      "how": "Applied on screen. Scene 7, the wonder beat (Garuda), carries the share prompt 'ఏ నది వారిని స్వర్గానికి చేరుస్తుంది?' as its title card; the answer, Ganga, is spoken in scene 9 (1.41.19–20). It is not spoken as a line (no seconds to spare) and is suggested as the pinned comment, so shares/reach can be compared with Ep15."
+    }
+  ],
+  "estimated_seconds": 52
+}

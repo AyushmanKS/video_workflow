@@ -1,0 +1,116 @@
+[
+  {
+    "text": "અંશુમાનને કાકાઓની રાખ મળી.",
+    "type": "in medias res (pays off the Ep15 card)",
+    "spoken_s": 2.24,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 5,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The hook opens the episode's question: what can be done for uncles who are only ash? The elephants' promise (scene 4) and the failed search for water (scene 6) keep it open; Garuda (scenes 7–8) says worldly water is not fit for them, and the main loop closes in scene 9: offered in Ganga, her waters on this ash will lead all sixty thousand to heaven (1.41.19–20). Scenes 10–11 (the return, the sacrifice, and Sagara finding no way to bring Ganga before he goes to heaven) are the sarga's end, and the Next card opens the next question.",
+    "reasoning": "Selected: highest total. It pays off the Ep15 card ('Anshuman's Search') in its first word and states the stake at once: the grandson's search ends at his uncles' ashes (भस्मराशीकृता यत्र पितरस्तस्य, 1.41.12). Returning viewers know the ash from Ep15; new viewers get the image cold. It keeps the episode's question unspent (what can be done for them?), which Garuda answers in scenes 8–9. Frame 0 (the prince with bow and sword before the heaps, the horse grazing at the edge) reads muted as 'a prince mourning at ash'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "કાકા નહીં, અંશુમાનને રાખ મળી.",
+    "type": "contrast (1.41.12)",
+    "spoken_s": 2.24,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 5,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True to 1.41.12 and fast; 'ash' alone is less concrete than 'heaps of ash' (भस्मराशी).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "એક જ નદી તેમને સ્વર્ગે લઈ જાય.",
+    "type": "number / payoff tease (1.41.19–20)",
+    "spoken_s": 2.75,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 4
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Strong gap, but it spends the payoff (Ganga, 1.41.19–20); 'only' is implied by 1.41.18–19 rather than stated (accuracy 4).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "લૌકિક જળ તેમને ન ચાલે.",
+    "type": "forbidden or unknown detail (1.41.18)",
+    "spoken_s": 1.89,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (सलिलं नार्हसि… लौकिकम्, 1.41.18) and a strong gap, but abstract without the ash on screen first.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "સાઠ હજાર કાકા, ને તર્પણ માટે જળ નહીં.",
+    "type": "number / contrast (1.41.12, 15)",
+    "spoken_s": 3.1,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Concrete and true (1.41.12, 15), but longer and the text does not number the uncles in this line of grief.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "દિગ્ગજોએ કહ્યું, તું અશ્વ લઈ પાછો ફરીશ.",
+    "type": "request with a twist (1.41.9–11)",
+    "spoken_s": 3.27,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 2,
+      "specificity": 3,
+      "speed": 1,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 17,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True (1.41.9–11) but low stake; the promise is fulfilled without a twist.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]
