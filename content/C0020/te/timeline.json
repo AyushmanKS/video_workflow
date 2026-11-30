@@ -1,0 +1,207 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 55.05,
+  "frames": 1651,
+  "first_word": 0.15,
+  "hook_end": 3.27,
+  "verses": [
+    {
+      "index": 7,
+      "start": 34.45,
+      "end": 40.13
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.9,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.27,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 2.9,
+      "cut": 3.45,
+      "end": 9.07,
+      "draw_end": 4.25,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.45,
+      "narration_end": 8.89,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine",
+      "emphasis": "శివుని వాగ్దానం"
+    },
+    {
+      "start": 9.07,
+      "cut": 9.07,
+      "end": 14.05,
+      "draw_end": 9.87,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 9.07,
+      "narration_end": 13.87,
+      "kind": "story",
+      "image": 2,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 14.05,
+      "cut": 14.05,
+      "end": 17.83,
+      "draw_end": 14.806,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 14.05,
+      "narration_end": 17.65,
+      "kind": "story",
+      "image": 3,
+      "shot": "CU",
+      "move": "pull",
+      "accent": "divine"
+    },
+    {
+      "start": 17.83,
+      "cut": 17.83,
+      "end": 23.16,
+      "draw_end": 18.63,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 17.83,
+      "narration_end": 23.11,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 23.16,
+      "cut": 23.29,
+      "end": 28.7,
+      "draw_end": 24.09,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 23.29,
+      "narration_end": 28.65,
+      "kind": "story",
+      "image": 5,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine"
+    },
+    {
+      "start": 28.7,
+      "cut": 29.15,
+      "end": 33.9,
+      "draw_end": 29.95,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 29.15,
+      "narration_end": 34.27,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "shake",
+      "accent": "ashram",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 33.9,
+      "cut": 34.45,
+      "end": 40.13,
+      "draw_end": 38.426,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 34.45,
+      "narration_end": 39.73,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 40.13,
+      "cut": 40.13,
+      "end": 45.12,
+      "draw_end": 40.93,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 40.13,
+      "narration_end": 45.17,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 45.12,
+      "cut": 45.67,
+      "end": 55.05,
+      "draw_end": 46.47,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 45.67,
+      "narration_end": 54.07,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "జాహ్నవి పేరెందుకో మీ మిత్రులకు తెలుసా?"
+    }
+  ]
+}

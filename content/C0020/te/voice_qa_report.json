@@ -1,0 +1,295 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 75,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "narration_asr"
+      ],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 51.72,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.7 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 5: CER 0.152 length ratio 0.94 (warn) — listen and regenerate if mispronounced",
+        "scene 6: CER 0.28 length ratio 1.2 (warn) — Whisper wrote digits where the script has number words; likely a false positive"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.062,
+            "length_ratio": 1.0,
+            "heard": "గంగా శివుని పాతాలానికి లాగాలను కుంది."
+          },
+          {
+            "scene": 2,
+            "cer": 0.094,
+            "length_ratio": 0.97,
+            "heard": "భగీరదుడు ఏడాది బోటనవేలిపై నిలువగా సివుడు గంగను ధరిస్తాన నాడు."
+          },
+          {
+            "scene": 3,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "దూకిన గంగా గర్వానికి కోపించి శివుడు ఆమను మాయం చేయాలను కున్నాడు."
+          },
+          {
+            "scene": 4,
+            "cer": 0.12,
+            "length_ratio": 1.08,
+            "heard": "జటల్లో 7 తరబడి తిరిగిన ఆమికు దారి దొరక లేదు."
+          },
+          {
+            "scene": 5,
+            "cer": 0.152,
+            "length_ratio": 0.94,
+            "heard": "భగీరదుని మల్డి తపసుకు మెచ్చి శివుడు గంగను బిందు సరసుకు వదిలేడు"
+          },
+          {
+            "scene": 6,
+            "cer": 0.28,
+            "length_ratio": 1.2,
+            "heard": "గంగా 7 పాయలైంది. 7 పాయా భగిరతుని రధం వెంటా సాగింది."
+          },
+          {
+            "scene": 7,
+            "cer": 0.111,
+            "length_ratio": 1.0,
+            "heard": "యగ్యంముంచిన గంగా గర్వానికి కోపించి జహనువు ఆమేను తాగే సాడు."
+          },
+          {
+            "scene": 8,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "దేవతలు పూజించగా జహనువు చెవులనుంచి గంగను విడిచాడు అందుకే జాహనవి"
+          },
+          {
+            "scene": 9,
+            "cer": 0.038,
+            "length_ratio": 1.04,
+            "heard": "రధం వెంట సముద్రం చేరి రసాతలన్లో పితరుల బూడిదకు దిగింది."
+          },
+          {
+            "scene": 10,
+            "cer": 0.025,
+            "length_ratio": 1.0,
+            "heard": "బూడిద తడిసి పాపం తొలగిన పితరులు స్వర్గం చేరారు జాహ్ణవి పేరేందుకో మిమిత్రులకు తెలుసా?"
+          }
+        ],
+        "transcripts": [
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 5.928,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.12,
+            "letters_per_s": 5.13,
+            "deviation": -0.135
+          },
+          {
+            "scene": 2,
+            "seconds": 5.44,
+            "letters_per_s": 5.88,
+            "deviation": -0.008
+          },
+          {
+            "scene": 3,
+            "seconds": 4.8,
+            "letters_per_s": 6.04,
+            "deviation": 0.019
+          },
+          {
+            "scene": 4,
+            "seconds": 3.6,
+            "letters_per_s": 6.94,
+            "deviation": 0.171
+          },
+          {
+            "scene": 5,
+            "seconds": 5.28,
+            "letters_per_s": 6.25,
+            "deviation": 0.054
+          },
+          {
+            "scene": 6,
+            "seconds": 5.36,
+            "letters_per_s": 4.66,
+            "deviation": -0.214
+          },
+          {
+            "scene": 7,
+            "seconds": 5.12,
+            "letters_per_s": 5.27,
+            "deviation": -0.111
+          },
+          {
+            "scene": 8,
+            "seconds": 5.28,
+            "letters_per_s": 5.87,
+            "deviation": -0.01
+          },
+          {
+            "scene": 9,
+            "seconds": 5.04,
+            "letters_per_s": 5.16,
+            "deviation": -0.13
+          },
+          {
+            "scene": 10,
+            "seconds": 8.4,
+            "letters_per_s": 4.76,
+            "deviation": -0.197
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 27,
+        "window_median": 0.72,
+        "window_min": 0.512,
+        "scene_min": 0.615,
+        "median_f0": 169,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-30T23:13:10+0530",
+  "id": 265
+}

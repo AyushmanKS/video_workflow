@@ -1,0 +1,117 @@
+[
+  {
+    "text": "గంగ శివుని పాతాళానికి లాగాలనుకుంది.",
+    "type": "forbidden detail / contradiction (1.43.5–6)",
+    "spoken_s": 2.7,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 29,
+    "selected": true,
+    "visual_hook": true,
+    "reasoning": "Selected. Native Telugu sentence with a finite verb; పాతాళం is the text's own word (1.43.6). Pays off Ep17's question and opens what Shiva will do.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "hook_to_payoff": "Opens the main loop (what happens when Ganga turns on the god who agreed to hold her?). Scene 2 pays off Ep17's question; scene 3 is the first reveal by 8–10 s; the locks, release and Jahnu escalate; the loop closes in scene 10 when she does reach the underworld, but to wash the forefathers' ash into heaven, at about 85–88% of runtime. 'Next episode' is not the payoff."
+  },
+  {
+    "text": "జహ్నువు గంగనంతా తాగేశాడు.",
+    "type": "bold claim (1.43.35)",
+    "spoken_s": 2.02,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "True (1.43.35); Jahnu less familiar; payoff late.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "ఆకాశగంగను ఎవరు ధరించగలరు?",
+    "type": "question (1.43.2–5)",
+    "spoken_s": 2.53,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Repeats Ep17's question.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "గంగ జహ్నువు చెవుల నుంచి బయటికొచ్చింది.",
+    "type": "forbidden detail (1.43.38)",
+    "spoken_s": 3.04,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Accurate; kept for the verse-card reveal.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "ఓ రాజు ఏడాది బొటనవేలిపై నిలిచాడు.",
+    "type": "in medias res (1.43.1)",
+    "spoken_s": 2.7,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Set-up beat.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "శివుడు గంగను ఏళ్ళ తరబడి జటల్లో దాచాడు.",
+    "type": "contrast (1.43.6–9)",
+    "spoken_s": 3.37,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 4
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "'దాచాడు' (hid) compresses the text; spends the first reveal.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  }
+]

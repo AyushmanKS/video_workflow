@@ -1,0 +1,117 @@
+[
+  {
+    "text": "Ganga meant to sweep Shiva underground.",
+    "type": "forbidden detail / contradiction (1.43.5–6)",
+    "spoken_s": 2.74,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 29,
+    "selected": true,
+    "visual_hook": true,
+    "reasoning": "Selected. Ganga's own thought in the text: 'I will enter Patala, seizing Shankara with my current' (विशाम्यहं हि पातालं स्रोतसा गृह्य शङ्करम्, VR 1.43.6). A goddess aiming at the god who agreed to hold her is a relationship reversal; it pays off Ep17's question (Shiva holds her) and opens the loop of what Shiva does. Frame 0 (a cascade striking the seated Rudra silhouette) reads muted. English-only hookscore.py (2026-11-30): 30/100, WEAK, weakest STAKES; its winner was the question hook (34), which repeats Ep17's closing question; advisory only, it does not override the accuracy-led rubric. The main loop closes ironically when she does reach the underworld, but to free Sagara's sons (scenes 9–10).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "hook_to_payoff": "Opens the main loop (what happens when Ganga turns on the god who agreed to hold her?). Scene 2 pays off Ep17's question; scene 3 is the first reveal by 8–10 s; the locks, release and Jahnu escalate; the loop closes in scene 10 when she does reach the underworld, but to wash the forefathers' ash into heaven, at about 85–88% of runtime. 'Next episode' is not the payoff."
+  },
+  {
+    "text": "One man drank the whole Ganga dry.",
+    "type": "bold claim (1.43.35)",
+    "spoken_s": 2.24,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "True (अपिबत् तु जलं सर्वं गङ्गायाः, VR 1.43.35) but the payoff sits at ~30 s and Jahnu is unknown to most viewers; resonance lower than a Shiva hook. Kept for the pinned comment.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "Who could hold a river falling from heaven?",
+    "type": "question (1.43.2–5)",
+    "spoken_s": 2.91,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Repeats Ep17's closing question instead of advancing it; weak curiosity for returning viewers.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "Ganga flowed out of a man's ears.",
+    "type": "forbidden detail (1.43.38)",
+    "spoken_s": 2.08,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Accurate (श्रोत्राभ्यामसृजत्, VR 1.43.38) but risks reading as a joke without context; better as the verse-card reveal.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "A king stood one whole year on one toe.",
+    "type": "in medias res (1.43.1)",
+    "spoken_s": 2.49,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Strong image but a set-up beat; the 2026-11-26 report found set-up hooks weakest.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "Shiva hid Ganga in his hair for years.",
+    "type": "contrast (1.43.6–9)",
+    "spoken_s": 2.49,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 4
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "'Hid' compresses 'resolved to make her vanish' (तिरोभावयितुं बुद्धिं चक्रे) and she was trapped rather than hidden; slightly loose. Spends the first reveal.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  }
+]

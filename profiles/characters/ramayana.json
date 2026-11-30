@@ -291,6 +291,11 @@
       "prompt": "a colossal majestic eagle-like bird, a bird's head, a bird's body and a bird's legs throughout, drawn in clean side view, rich warm golden-brown and russet feathers with bright gold edges on the long wing feathers, a warm cream-gold breast, a strong hooked golden beak, one keen bright amber eye, a small crest of golden feathers on the head, two great wings with every long flight feather clear, strong golden talons, a broad fanned tail",
       "source_episode": "C0018",
       "notes": "Garuda (the name stays in these notes only; the prompt says 'eagle-like bird' so the image model draws no human-bodied Garuda, C0018 review V1) as sarga 41 names him: the lord of birds (खगाधिपम्), Suparna (सुपर्णम्, fair-winged), swift as the wind (अनिलोपमम्), mighty Vainateya (वैनतेयो महाबलः), maternal uncle of Sagara's sons (पितॄणां मातुलम्), VR 1.41.16–17; Sumati is Suparna's sister (1.38.4). The text gives him no human form here, so he is drawn wholly as a great bird: no human torso, arms, crown, jewellery or Vishnu-vehicle trappings. Warm golds and browns only (no silver or cool blue). Side view with both wings clear of the body so the rig can lift each wing at the shoulder; talons pinned; wingtips below the top third of the frame. C0018 review V2: in scene 7 the wings are raised up and back above the body, the far wing visible above the near wing, talons gripping the rock."
+    },
+    "jahnu": {
+      "prompt": "sage Jahnu, a majestic Indian sacrificer with warm brown skin, a calm stern face with clear chalk-drawn eyes, brows and nose, a short neat dark beard, long dark hair in a high topknot, a plain cream dhoti and upper cloth with a sacred thread, exactly two arms",
+      "source_episode": "C0020",
+      "notes": "Jahnu drinks the Ganga that floods his sacrificial enclosure (VR 1.43.34-36). Solo figure in the scene; keep both cupped hands raised clear of the body and altar on open board; the river shown as water, never a woman."
     }
   },
   "rules": [

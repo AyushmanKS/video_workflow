@@ -1,0 +1,207 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 51.37,
+  "frames": 1541,
+  "first_word": 0.15,
+  "hook_end": 2.87,
+  "verses": [
+    {
+      "index": 7,
+      "start": 32.77,
+      "end": 39.33
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.5,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.87,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 2.5,
+      "cut": 3.05,
+      "end": 7.95,
+      "draw_end": 3.85,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.05,
+      "narration_end": 7.77,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine",
+      "emphasis": "शिवाचे वचन"
+    },
+    {
+      "start": 7.95,
+      "cut": 7.95,
+      "end": 12.37,
+      "draw_end": 8.75,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.95,
+      "narration_end": 12.19,
+      "kind": "story",
+      "image": 2,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ]
+    },
+    {
+      "start": 12.37,
+      "cut": 12.37,
+      "end": 16.79,
+      "draw_end": 13.17,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 12.37,
+      "narration_end": 16.61,
+      "kind": "story",
+      "image": 3,
+      "shot": "CU",
+      "move": "pull",
+      "accent": "divine"
+    },
+    {
+      "start": 16.79,
+      "cut": 16.79,
+      "end": 20.44,
+      "draw_end": 17.52,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 16.79,
+      "narration_end": 20.39,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 20.44,
+      "cut": 20.57,
+      "end": 25.34,
+      "draw_end": 21.37,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 20.57,
+      "narration_end": 25.29,
+      "kind": "story",
+      "image": 5,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine"
+    },
+    {
+      "start": 25.34,
+      "cut": 25.79,
+      "end": 32.22,
+      "draw_end": 26.59,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 25.79,
+      "narration_end": 32.59,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "shake",
+      "accent": "ashram",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 32.22,
+      "cut": 32.77,
+      "end": 39.33,
+      "draw_end": 37.362,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 32.77,
+      "narration_end": 38.93,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 39.33,
+      "cut": 39.33,
+      "end": 44.48,
+      "draw_end": 40.13,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 39.33,
+      "narration_end": 44.53,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 44.48,
+      "cut": 45.03,
+      "end": 51.37,
+      "draw_end": 45.83,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 45.03,
+      "narration_end": 50.39,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "गंगेला जाह्नवी का म्हणतात?"
+    }
+  ]
+}

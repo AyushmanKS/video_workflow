@@ -1,0 +1,290 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 51.07,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.7 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Ganga meant to sweep Shiva underground."
+          },
+          {
+            "scene": 2,
+            "cer": 0.059,
+            "length_ratio": 1.02,
+            "heard": "Badgerathus stood a year on one toe till Shiva vowed to bear her."
+          },
+          {
+            "scene": 3,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "She fell, knowing her pride, angry Shiva resolved to make her vanish."
+          },
+          {
+            "scene": 4,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Lost in his matted locks, she wandered for years with no way out."
+          },
+          {
+            "scene": 5,
+            "cer": 0.102,
+            "length_ratio": 1.0,
+            "heard": "Bajoratha did tupus again. Pleased, Shiva freed her toward Bindusaurus."
+          },
+          {
+            "scene": 6,
+            "cer": 0.05,
+            "length_ratio": 0.98,
+            "heard": "She burst into seven streams, the seventh followed by Jiratha's chariot."
+          },
+          {
+            "scene": 7,
+            "cer": 0.029,
+            "length_ratio": 1.0,
+            "heard": "Then she flooded great Jhanu's sacrifice, knowing her pride, angry Jhanu drank her dry."
+          },
+          {
+            "scene": 8,
+            "cer": 0.037,
+            "length_ratio": 1.02,
+            "heard": "Praised by the gods, he freed her through his ears, so she is Johnnavy."
+          },
+          {
+            "scene": 9,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "She followed him to the sea, then down to the underworld, to his forefather's ash."
+          },
+          {
+            "scene": 10,
+            "cer": 0.056,
+            "length_ratio": 1.0,
+            "heard": "Cleansed by her waters, Sagura's sons rose to heaven. Which friend knows why she's Johnivy?"
+          }
+        ],
+        "transcripts": [
+          "whisper small"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 12.04,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.65,
+            "letters_per_s": 12.45,
+            "deviation": 0.034
+          },
+          {
+            "scene": 2,
+            "seconds": 4.12,
+            "letters_per_s": 12.36,
+            "deviation": 0.027
+          },
+          {
+            "scene": 3,
+            "seconds": 4.5,
+            "letters_per_s": 12.22,
+            "deviation": 0.015
+          },
+          {
+            "scene": 4,
+            "seconds": 4.33,
+            "letters_per_s": 11.79,
+            "deviation": -0.021
+          },
+          {
+            "scene": 5,
+            "seconds": 5.03,
+            "letters_per_s": 11.74,
+            "deviation": -0.025
+          },
+          {
+            "scene": 6,
+            "seconds": 4.75,
+            "letters_per_s": 12.63,
+            "deviation": 0.049
+          },
+          {
+            "scene": 7,
+            "seconds": 5.85,
+            "letters_per_s": 11.97,
+            "deviation": -0.006
+          },
+          {
+            "scene": 8,
+            "seconds": 4.3,
+            "letters_per_s": 12.56,
+            "deviation": 0.043
+          },
+          {
+            "scene": 9,
+            "seconds": 4.92,
+            "letters_per_s": 12.99,
+            "deviation": 0.079
+          },
+          {
+            "scene": 10,
+            "seconds": 5.95,
+            "letters_per_s": 12.1,
+            "deviation": 0.005
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 22,
+        "window_median": 0.746,
+        "window_min": 0.64,
+        "scene_min": 0.756,
+        "median_f0": 197,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-30T23:10:34+0530",
+  "id": 263
+}

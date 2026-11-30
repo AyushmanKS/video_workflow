@@ -1,0 +1,409 @@
+{
+  "title": "गंगावतरण | रामायण भाग 18",
+  "topic": "After Brahma leaves, Bhagiratha worships for a year on the tip of his big toe; Shiva promises to bear Ganga on his head; Ganga falls with unbearable force, thinking to carry Shiva into Patala; angered by her pride, Shiva resolves to make her vanish and she wanders for many years in his Himalaya-like locks; Bhagiratha does tapas again and Shiva releases her toward Bindusaras; seven streams arise and the seventh follows Bhagiratha's chariot; she floods Jahnu's sacrifice and, angered by her pride, Jahnu drinks all her water; the gods worship him and he releases her through his ears, so she is Jahnavi; she follows the chariot to the ocean and down to Rasatala, where her water floods the ash of Sagara's sons and they reach heaven (Valmiki Ramayana 1.43.1–41; Next card 1.44.1–7)",
+  "style": "chalk",
+  "language": "mr",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "गंगेला शिवालाच पाताळी न्यायचे होते.",
+      "keywords": [
+        "शिवालाच",
+        "पाताळी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "visual": "A towering Himalayan snow peak in ivory chalk fills the middle band. On a flat snowy ledge at center sits {rudra_symbol}, upright and calm, facing the viewer in three-quarter view. From the very top of the frame a single broad vertical cascade, {ganga_light}, plunges straight down onto his high topknot, splashing into bright white spray around the crown of his head. One small {bhagiratha} stands at lower right on a rock, palms joined at chest, face lifted toward the cascade. One deity silhouette, one river, one small king; open dark board on both sides. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 20001
+    },
+    {
+      "narration": "वर्षभर अंगठ्यावर उभ्या भगीरथाला शिवांनी गंगा धरण्याचे वचन दिले.",
+      "keywords": [
+        "अंगठ्यावर",
+        "वचन"
+      ],
+      "emphasis": "शिवाचे वचन",
+      "pause": 0.18,
+      "quote_src": "VR 1.43.3 (vulgate)",
+      "sfx": [
+        {
+          "name": "wind"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "visual": "A bare Himalayan rock slope under a pale crescent moon. {bhagiratha}, lean from long tapas, stands at center-right in clean side view facing left, balanced on the tip of one big toe on a flat stone, the other foot lifted against his calf, both arms raised straight overhead with palms joined. At center-left, a little higher on a snowy rock, sits {rudra_symbol} with a soft round golden glow behind his head, turned toward the king. A clear gap of open board separates the two figures. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "move": "static",
+      "transition": "erase",
+      "accent": "divine",
+      "seed": 20002
+    },
+    {
+      "narration": "गंगेचा गर्व पाहून, क्रुद्ध शिवांनी तिला लुप्त करायचे ठरवले.",
+      "keywords": [
+        "गर्व",
+        "लुप्त"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise",
+      "visual": "High in a cloudless dark sky, {ganga_light} thunders down as a vast foaming torrent in a wide diagonal from upper left, its white spray filling the upper half. One torrent and one figure only. Below at center-right, {rudra_symbol} sits unmoved on a snowy peak, his tall trident upright beside him, head tilted up to meet the falling water. Small bright spray flecks and rolling white foam swirl around the torrent's edge. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 20003
+    },
+    {
+      "narration": "जटांत ती वर्षानुवर्षे फिरली; बाहेरची वाट सापडेना.",
+      "keywords": [
+        "जटांत",
+        "वाट"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "A close view of a vast mass of coiled, matted ascetic locks drawn huge like the folds and caverns of a snowy mountain range, filling the middle band edge to edge, with no face, body or figure anywhere in the frame, only hair coils. A thin glowing ribbon of {ganga_light} circles round and round deep inside the coils, looping back on itself, with a few tiny sparkles along its path. A pale crescent moon rests at the top of the coils. Dark grey chalk shadow coils, silver-white river ribbon. One matted-locks mass and one river ribbon only. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "CU",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "divine",
+      "seed": 20104
+    },
+    {
+      "narration": "नव्या तपाने प्रसन्न शिवांनी तिला बिंदुसराकडे सोडले.",
+      "keywords": [
+        "तपाने",
+        "बिंदुसराकडे"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "conch"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "{bhagiratha} stands at lower left in three-quarter side view facing right, palms joined at chest, eyes closed in tapas, in plain ascetic cloth. At upper right sits {rudra_symbol} on a snowy rock; from his topknot a single narrow ribbon of {ganga_light} flows down and away to the right toward a small round mountain lake of still silver water at lower right, Bindusaras. Open dark board between the king, the deity silhouette and the lake. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 20005
+    },
+    {
+      "narration": "ती सात प्रवाहांत फुटली; सातवा भगीरथाच्या रथामागे निघाला.",
+      "keywords": [
+        "सात",
+        "रथामागे"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "whoosh"
+        }
+      ],
+      "melody": "rise",
+      "visual": "Seven thin separate silver rivers of {ganga_light} fan out downward from one small round silver lake at the top center, spreading like the seven ribs of an open hand fan across the full width of the middle band, exactly seven evenly spaced bright bands of rippling water with wide dark open board between every pair: three on the left, three on the right, one in the middle. At the bottom center, small beneath the middle river, {bhagiratha} drives a small gilded one-seat chariot alone, holding the reins himself, drawn by two pale horses, in side view facing right, open board behind him. The seven rivers are the largest, brightest shapes in the frame. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "whip",
+      "accent": "divine",
+      "seed": 20206
+    },
+    {
+      "narration": "गंगेने यज्ञ बुडवताच, तिच्या गर्वावर क्रुद्ध महात्मा जह्नू सारे पाणी प्यायले.",
+      "keywords": [
+        "यज्ञ",
+        "पाणी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise",
+      "visual": "A square brick sacrificial fire altar in an open sacrificial enclosure, its ritual ladles and grass mats awash with rising silver-white water of {ganga_light} rolling in from the left. At center-right, one solitary {jahnu}, sits cross-legged in three-quarter side view facing left, both palms cupped and raised to his lips as the whole river streams into his cupped hands and shrinks to a thin ribbon. One figure only, one altar, one river. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "move": "shake",
+      "transition": "black",
+      "accent": "ashram",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 20007
+    },
+    {
+      "narration": "देवांनी पूजा केली; जह्नूंनी कानांतून गंगेला सोडले, म्हणून ती जाह्नवी.",
+      "keywords": [
+        "कानांतून",
+        "जाह्नवी."
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "sfx": [],
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari chalk lettering centered in the middle band; keep each line fully legible and balanced. Place the existing source credit in a smaller clear line beneath the verse. Leave generous plain dark board margins above and below the text block, with open spacing around every line. Vertical 9:16, restrained warm chalk, simple centered layout.",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "ततस्तुष्टो महातेजाः",
+        "श्रोत्राभ्यामसृजत् प्रभुः।",
+        "तस्माज्जह्नुसुता गङ्गा",
+        "प्रोच्यते जाह्नवीति च॥"
+      ],
+      "source": "Valmiki Ramayana 1.43.38 (vulgate)",
+      "edition": "vulgate (sa.wikisource)"
+    },
+    {
+      "narration": "रथामागून ती सागर, मग रसातळ गाठून पितरांच्या राखेपाशी आली.",
+      "keywords": [
+        "रसातळ",
+        "राखेपाशी"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "sea"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "A wide coastline at night: exactly one {bhagiratha} stands alone in his small one-seat gilded chariot at the edge of a dark sea at upper left, holding the reins himself and looking down, the single rider with open board behind him. In front of him a broad ribbon of {ganga_light} pours over the shore and down into a deep dark chasm in the earth at center, its walls drawn as steep layered rock. At the bottom of the chasm lie {ash_heaps}, small and grey in the deep hollow. Open board around the chariot, the falling water and the heaps. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "dust",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 20109
+    },
+    {
+      "narration": "राख भिजताच पितर पापमुक्त होऊन स्वर्गी गेले. गंगेला जाह्नवी का म्हणतात?",
+      "keywords": [
+        "स्वर्गी",
+        "जाह्नवी"
+      ],
+      "emphasis": "गंगेला जाह्नवी का म्हणतात?",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true,
+      "visual": "Return to the opening framing: from the very top of the frame a single broad vertical cascade, {ganga_light}, plunges straight down onto the {ash_heaps} at center, washing them in bright white spray. Out of the washed ash rise {sagara_sons_lights}, streaming upward in gentle curving rows on both sides of the cascade toward the top of the middle band. One small {bhagiratha} stands at lower right on a rock, palms joined at chest, face lifted toward the rising lights, exactly as in the opening frame. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "pull",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 20010
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 0,
+    "devanagari": "",
+    "title": "शिवाच्या जटांत गंगा",
+    "series": "The Epic in Chalk",
+    "episode": "भाग 18",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.43.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "after Brahma left, Bhagiratha worshipped for a year, pressing the earth with the tip of his big toe (अङ्गुष्ठाग्रनिपीडिताम्… वत्सरं समुपासत)"
+    },
+    {
+      "ref": "VR 1.43.2–3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "when the year was full, Umapati Pashupati said: pleased with you, I will do what you wish; I will bear the mountain king's daughter on my head (शिरसा धारयिष्यामि); pays off the Ep17 question"
+    },
+    {
+      "ref": "VR 1.43.4–5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Himavat's eldest daughter took a vast form and unbearable speed and fell from the sky onto Shiva's head"
+    },
+    {
+      "ref": "VR 1.43.5–6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Ganga thought: I will enter Patala, seizing Shankara with my current (विशाम्यहं हि पातालं स्रोतसा गृह्य शङ्करम्); knowing her pride (अवलेपनम्), angry Hara"
+    },
+    {
+      "ref": "VR 1.43.7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the three-eyed one resolved to make her vanish (तिरोभावयितुं बुद्धिं चक्रे); she fell onto Rudra's holy head"
+    },
+    {
+      "ref": "VR 1.43.8–9",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in the cavern of his coiled locks, like the Himalaya (हिमवत्प्रतिमे… जटामण्डलगह्वरे), she strove but could not reach the earth, found no way out, and wandered there for many groups of years"
+    },
+    {
+      "ref": "VR 1.43.10–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "not seeing her, Bhagiratha again took up supreme tapas; greatly pleased, Hara released Ganga toward Bindusaras (बिन्दुसरः प्रति)"
+    },
+    {
+      "ref": "VR 1.43.11–14",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "as she was released seven streams arose: Hladini, Pavani, Nalini east; Suchakshu, Sita, Sindhu west; the seventh followed Bhagiratha's chariot"
+    },
+    {
+      "ref": "VR 1.43.14–15, 30–33",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Bhagiratha went ahead on a divine chariot and Ganga followed; wherever the king went, Ganga went"
+    },
+    {
+      "ref": "VR 1.43.16–29",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the descent seen by gods, sages, gandharvas; fish, dolphins and serpents flashing; beings cursed to earth bathed and regained their worlds (not narrated, length)"
+    },
+    {
+      "ref": "VR 1.43.34–35",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Ganga flooded the sacrificial ground of Jahnu, who was performing a sacrifice; knowing her pride, angry Jahnu drank all of Ganga's water (अपिबत् तु जलं सर्वम्)"
+    },
+    {
+      "ref": "VR 1.43.36–37",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the gods, gandharvas and sages, amazed, worshipped Jahnu and brought Ganga into his daughterhood"
+    },
+    {
+      "ref": "VR 1.43.38",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "pleased, he released her through his two ears (श्रोत्राभ्यामसृजत्); so Ganga is called Jahnu's daughter, Jahnavi; verse card"
+    },
+    {
+      "ref": "VR 1.43.39–40",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "following Bhagiratha's chariot she reached the ocean and went to Rasatala to accomplish his task; Bhagiratha saw his grandfathers made ash and was stricken"
+    },
+    {
+      "ref": "VR 1.43.41",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Ganga's water flooded the heap of ash; cleansed of sin (पूतपाप्मानः), they reached heaven; last verse of sarga 43"
+    },
+    {
+      "ref": "VR 1.44.1–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Next card only, not narrated: Brahma declares the sons saved and names Ganga Bhagirathi and Tripathaga"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४३&action=raw (fetched 2026-11-30)",
+    "https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga43/balasans43.htm (fetched 2026-11-30)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+    "caption_font_index": 2,
+    "caption_size": 80,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "गंगेला जाह्नवी का म्हणतात?",
+  "next_card": "पुढे: भागीरथी",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 49,
+      "finding": "F1",
+      "how": "Partly applied. The stake is in the first sentence (गंगेला शिवालाच पाताळी न्यायचे होते.) and the first reveal (Shiva, angered by her pride, resolves to make her vanish, scene 3) starts at about 8.9 s, inside the 8–10 s rule; the turn (Jahnu drinks her, scene 7) starts at about 27.4 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default, and sarga 43 runs from Shiva's promise through the locks, the release, the seven streams and Jahnu to the ash. Conflict noted: A1 prefers the 35 s shape; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. The hook (गंगेला शिवालाच पाताळी न्यायचे होते.) is 2.65 s by lint, under the 3.0 s limit (above the 2.2 s advisory, a warning only), written natively in this language as one sentence with a finite verb, with the stake (Ganga against the god who agreed to hold her) in the first sentence. Frame 0 is the cascade striking the seated Rudra silhouette, readable muted and at least 70% drawn at frame 0 (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 49,
+      "finding": "F12",
+      "how": "Partly applied. 51.52 s by lint, inside 35–55 s and in the lower part of the approved 45–55 s window (about 2 s shorter than Ep17), but not below 45 s. Cut for length: the east and west stream names (1.43.12–13), the spectacle of gods, fish and dolphins and the cleansed beings (1.43.16–29), Bhagiratha's grief at the ash (1.43.40). Conflict noted: A3 says the lower half of 35–55; the approved 2026-11-26 rule (45–55 s by default) wins."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 49,
+      "finding": "F13",
+      "how": "Applied. The last spoken line is a question (\"गंगेला जाह्नवी का म्हणतात?\") whose answer (released through Jahnu's ears, hence Jahnavi) is spoken in scene 8 and shown on the 1.43.38 verse card; it is also the scene-10 on-screen title. Shortened to a direct question after Story QA 2026-11-30 (≤6 words); the share prompt moves to the caption/pinned comment."
+    }
+  ],
+  "estimated_seconds": 51.52
+}

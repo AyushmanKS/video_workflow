@@ -1,0 +1,294 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 75,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "narration_asr"
+      ],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 51.73,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.8 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 6: CER 0.154 length ratio 1.0 (warn) — listen and regenerate if mispronounced"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "गंगा शिव को पाताल बहा ले जाना चाहती थी।"
+          },
+          {
+            "scene": 2,
+            "cer": 0.032,
+            "length_ratio": 1.0,
+            "heard": "बरस भर अंगुठे पर खड़े भगीरत को शिव ने गंगा धारने का वचन दिया."
+          },
+          {
+            "scene": 3,
+            "cer": 0.065,
+            "length_ratio": 0.97,
+            "heard": "गिर्ती गंगा के अहंकार पर कुरुध शिव ने उन्हें ओजल करने की ठानी."
+          },
+          {
+            "scene": 4,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "जटाओं में वे बरसों भटकी, पर निकलने की राह न मिली।"
+          },
+          {
+            "scene": 5,
+            "cer": 0.067,
+            "length_ratio": 0.97,
+            "heard": "भगीरत फिर तपे, तो प्रसन्न शिव ने उन्हें बिंदूसर की ओर छोड़ा."
+          },
+          {
+            "scene": 6,
+            "cer": 0.154,
+            "length_ratio": 1.0,
+            "heard": "वे साथ धाराओं में फूटी और साथवी भगीरत के रत के पीछे चली."
+          },
+          {
+            "scene": 7,
+            "cer": 0.026,
+            "length_ratio": 0.97,
+            "heard": "फिर गंगा ने महात्मा जहनू का यग्य डुबोया, अहंकार पर कुरुध जहनू, सारा जल पी गए."
+          },
+          {
+            "scene": 8,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "देवों ने पूजा तो जहनों ने कानों से गंगा को निकाला, सुवी जहनवी कहलाई."
+          },
+          {
+            "scene": 9,
+            "cer": 0.033,
+            "length_ratio": 1.0,
+            "heard": "रत के पीछे वे सागर, फिर रसातल पहुँचकर पुर्खों की राख तक आई."
+          },
+          {
+            "scene": 10,
+            "cer": 0.054,
+            "length_ratio": 0.97,
+            "heard": "जल ने राख थोई और पापमुक्त पुर्खे स्वर्ग चले गए। गंगा जानवी क्यों कहलाईं।"
+          }
+        ],
+        "transcripts": [
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 6.114,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.88,
+            "letters_per_s": 5.9,
+            "deviation": -0.035
+          },
+          {
+            "scene": 2,
+            "seconds": 5.12,
+            "letters_per_s": 6.05,
+            "deviation": -0.01
+          },
+          {
+            "scene": 3,
+            "seconds": 4.8,
+            "letters_per_s": 6.46,
+            "deviation": 0.057
+          },
+          {
+            "scene": 4,
+            "seconds": 4.4,
+            "letters_per_s": 5.23,
+            "deviation": -0.145
+          },
+          {
+            "scene": 5,
+            "seconds": 4.96,
+            "letters_per_s": 6.05,
+            "deviation": -0.01
+          },
+          {
+            "scene": 6,
+            "seconds": 4.48,
+            "letters_per_s": 5.8,
+            "deviation": -0.051
+          },
+          {
+            "scene": 7,
+            "seconds": 6.96,
+            "letters_per_s": 5.6,
+            "deviation": -0.084
+          },
+          {
+            "scene": 8,
+            "seconds": 5.68,
+            "letters_per_s": 5.11,
+            "deviation": -0.164
+          },
+          {
+            "scene": 9,
+            "seconds": 5.12,
+            "letters_per_s": 5.86,
+            "deviation": -0.042
+          },
+          {
+            "scene": 10,
+            "seconds": 6.48,
+            "letters_per_s": 5.71,
+            "deviation": -0.066
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 26,
+        "window_median": 0.69,
+        "window_min": 0.569,
+        "scene_min": 0.654,
+        "median_f0": 169,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-30T23:11:48+0530",
+  "id": 264
+}

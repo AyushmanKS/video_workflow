@@ -227,6 +227,11 @@ shorts-studio/
 - **Network:** occasional timeouts to googleapis/wikipedia; research uses retries.
 
 ## 22. Current status (update every session)
+- **Current status 2026-11-30 IST — C0020 (Episode 18, The Descent of Ganga, VR 1.43.1–41) ready for G1:**
+  - Created C0020 (en, hi, te, mr; engine v3). Insights run (snapshot 1.5 h old); carry-forward actions A1–A4 applied (all anecdote).
+  - Research `content/C0020/research/report.md` (vulgate sarga 43; no CE/Goldman check). Scripts en/hi/te/mr: lint WARN only (hook 2.6–2.8 s > 2.2 s advisory), est en 51.07, hi 51.73, te 51.72, mr 51.52 s. Story QA `content/C0020/review.md` (en 90, hi 85, te 82, mr 84); fixes 1–8 applied. New character token `jahnu` in `profiles/characters/ramayana.json`. te/mr unreviewed-language.
+  - G1 recorded by the owner from their shell (chat approval) for en/hi/te/mr; hashes en 51956f25…, hi f79b6f30…, te f56fdd9b…, mr 70bdb5fb…. 
+  - 2026-12-01 production: extra charioteer in stills 05/08 and a no-figure 03 led to visual/seed edits in all four script.json files and two owner G1 re-approvals (final hashes en ea01a4a2…, hi 821d45c5…, te 064f5e14…, mr 78dfbb50…). Shiva faces in 01/02/04 and still 05 fixed with FLUX.2 klein edits (01/04 masked composites; originals in `content/C0020/img/orig/`), edited raws copied to hi/te/mr. rig.json 9 shots, rig-qa pass. Renders en 50.0, hi 54.47, te 55.03 (duration_target warn), mr 51.37 s; QA WARN #267–270 (lint_hook, music_under_speech, safe_zones, narration_asr). Known still flaws: 05 horses on opposite sides of the cart, faint wrist lines on Shiva in 04, no crescent in 03, 00 cascade lands on the peak. G2 recorded by the owner 2026-12-01 with all warnings waived (review `content/C0020/review_g2.md`). Next: packaging → G3. C0019 (Ep17) still needs scene 1 regeneration, image sync, rig QA, rerender and QA before G2 (voices were redone 2026-11-30 after its G1).
 - **Current status 2026-11-28 12:30 IST — opening still rejected; replacement prompt awaits fresh G1:**
   - Owner recorded G1 for en/hi/te/mr at 12:23 IST for the prior prompt hashes. The English image run then regenerated scenes 1, 7–9 and 11, completing at about 12:30.
   - Visual inspection rejects scene 1: the image has three human figures and three bowls, rather than one Bhagiratha and five bowls. Do not use this opening still. The other regenerated English stills have not been synchronized to other languages or rendered.
@@ -419,6 +424,7 @@ shorts-studio/
 - **Brand (2026-11-17):** Chalk Tales package built locally (§27); new episodes run `pipeline promo <ID> --apply` before G3.
 
 ## 23. Exact next steps
+**C0020 immediate:** G2 approved 2026-12-01; G3 approved 2026-12-01 for both platforms; next /publish (owner-run) for Dec 2 (YT en/hi 18:30, te 20:30, mr 12:30; IG hi 20:00, en 20:15, te 20:30, mr 20:45 IST).
 **C0019 immediate:** The latest opening image failed review (three people and three bowls instead of one person and five bowls). A clearer scene-1 prompt is prepared; lint and four-language visual parity pass. The previous G1 is stale. Obtain owner G1 for the current hashes before retrying only scene 1. Inspect it before cache sync; if it passes, refresh the shared raw/mask/depth assets, run rig QA, render and re-QA all languages. Preserve Marathi scene 9 until native listening. Only then prepare the G2 packet; the owner handles any waivers and final approval. G3 begins only after G2.
 0. **Standing decisions (owner, 2026-11-18):**
    - **YouTube long-form strategy (owner, 2026-11-18, after the analytics review).** YouTube Shorts barely reached anyone (about 175 views for Ep01–03; only Ep01 Hindi entered the Shorts feed), while the same Reels drew about 14,000 views on Instagram (`data/reports/insights-2026-11-18.md`).

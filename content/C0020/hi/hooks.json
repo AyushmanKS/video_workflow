@@ -1,0 +1,117 @@
+[
+  {
+    "text": "गंगा शिव को पाताल बहा ले जाना चाहती थीं।",
+    "type": "निषिद्ध विवरण / विरोधाभास (1.43.5–6)",
+    "spoken_s": 2.78,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 29,
+    "selected": true,
+    "visual_hook": true,
+    "reasoning": "Selected. Native Hindi sentence with a finite verb; पाताल is the text's own word (विशाम्यहं हि पातालं, VR 1.43.6). Pays off Ep17's question and opens what Shiva will do.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "hook_to_payoff": "Opens the main loop (what happens when Ganga turns on the god who agreed to hold her?). Scene 2 pays off Ep17's question; scene 3 is the first reveal by 8–10 s; the locks, release and Jahnu escalate; the loop closes in scene 10 when she does reach the underworld, but to wash the forefathers' ash into heaven, at about 85–88% of runtime. 'Next episode' is not the payoff."
+  },
+  {
+    "text": "जह्नु पूरी गंगा पी गए।",
+    "type": "bold claim (1.43.35)",
+    "spoken_s": 1.64,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "True (1.43.35); Jahnu less familiar than Shiva; payoff late.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "आकाश से गिरती गंगा को कौन थामता?",
+    "type": "question (1.43.2–5)",
+    "spoken_s": 2.45,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Repeats Ep17's question.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "गंगा जह्नु के कानों से बाहर आईं।",
+    "type": "forbidden detail (1.43.38)",
+    "spoken_s": 2.29,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Accurate; better kept for the verse-card reveal.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "एक राजा बरस भर अँगूठे पर खड़ा रहा।",
+    "type": "in medias res (1.43.1)",
+    "spoken_s": 2.94,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Set-up beat; weaker by the 2026-11-26 report.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "शिव ने गंगा को बरसों जटाओं में रोके रखा।",
+    "type": "contrast (1.43.6–9)",
+    "spoken_s": 2.78,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 4
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Spends the first reveal in the hook; 'रोके रखा' slightly compresses the text.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  }
+]
