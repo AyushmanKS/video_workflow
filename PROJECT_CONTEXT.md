@@ -181,7 +181,7 @@ shorts-studio/
 **Git:**
 - Repository: https://github.com/AyushmanKS/video_workflow (public, branch `main`).
 - Commit author for this repo only: `AyushmanKS <AyushmanKS@users.noreply.github.com>`.
-- Push auth uses a repo-local credential helper (`!gh auth git-credential`, GitHub CLI logged in as AyushmanKS). The Keychain helper is blanked for this repo only, because the Mac's Keychain holds a different GitHub account.
+- Push auth uses a repo-local credential helper pinned to the AyushmanKS login (`!f() { GH_TOKEN="$(gh auth token --user AyushmanKS)" gh auth git-credential "$@"; }; f`, set 2026-11-30 after the GitHub CLI's active account switched to another account and pushes failed with 403). The Keychain helper is blanked for this repo only, because the Mac's Keychain holds a different GitHub account.
 - Before every commit, scan staged files for secrets (`git diff --cached`) and confirm no media or DB files are staged.
 
 **Storage strategy:** videos, audio and images stay out of git (content/** media and out/ are gitignored). Back them up to a cloud drive or external disk, or use Git LFS later if needed. Scripts, manifests and reports are small and versioned.
