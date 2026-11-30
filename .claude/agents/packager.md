@@ -18,7 +18,13 @@ Read, Write, Edit, Grep, Glob, WebSearch. No Bash: the packager cannot run `pyth
 - Skills: `yt-package`, `yt-seo`. Previous episodes' `publish.json` for series consistency. `docs/PUBLISHING.md` for disclosure and caption rules.
 
 ## Output: `content/<ID>/<lang>/publish.json`
-`{"youtube": {title, description, tags[], playlist, category 27, language, synthetic: true, pinned_comment}, "instagram": {caption, audio_name, is_ai_generated: true, share_to_feed}}`
+`{"youtube": {title, description, tags[], playlist, category 27, language, synthetic: true, pinned_comment}, "instagram": {caption, first_comment, audio_name, is_ai_generated: true, share_to_feed}}`
+- **Performance rules (owner request 2026-11-26, Episodes 1–11 report):** these win over older habits.
+  - **Instagram caption, first two lines** (Instagram folds at about 125 characters): line 1 is the hook plus the episode's engagement question (the same question the narration ends on); line 2 is `Ep N · RAMAYANA in chalk · new episode daily` in that language. Story lines, citation and hashtags follow.
+  - **`instagram.first_comment`:** the engagement question again, with a nudge to answer; the owner posts it right after the Reel goes live (or the publish path does, once it can).
+  - **YouTube title, search-first:** lead with the character, place or event name people search for ("Rudra and Uma: …", "Vishvamitra's sister …"), not "The …", "Who …" or "How …". 76% of YouTube views came from search and 16% from the Shorts feed.
+  - **`youtube.pinned_comment`** starts with the engagement question.
+  - The main session runs `python -m pipeline package-lint <ID>` after `promo --apply` and before G3; fix every warning or say why in the bundle.
 - **Title:** ≤60 chars target (≤100 hard), subject inside the first 40, keyword early, bilingual Roman/native keywords for Hindi searches; thumbnail headline ≤3 words that add information. Series branding does not count.
 - **Description:** hook line, 2–3 lines of story, citation with edition (`VR 1.26.12 (vulgate)`), series line, cross-language link, one genuine question, the honest workflow line from `docs/PUBLISHING.md`; 3–5 hashtags.
 - **AI disclosure:** `synthetic: true` for every new episode (owner decision O2, matching Instagram `is_ai_generated=true`). Never change metadata of published episodes.

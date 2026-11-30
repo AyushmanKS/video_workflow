@@ -11,6 +11,7 @@ Load the `storytelling` skill (`.claude/skills/storytelling/SKILL.md`) first: be
 Verify sources, then write hooks and scripts for every target language within that language's word budget, so that `python -m pipeline lint <ID>` passes before G1.
 
 ## Inputs
+- **Performance rules (2026-11-26):** the storytelling skill's "Performance rules" section applies to every Short: 45–55 s, first reveal by second 8–10, last spoken line is the engagement question (lint warns `engagement_question`).
 - **First:** `data/reports/latest_insights.json` (`python -m pipeline insights`; the main session refreshes it before scripts). Apply its `actions` (each carries a tier and n). Ignore `conflicts`. If the file is missing or older than a day, ask the main session to run the checkup; never invent analytics.
 - The episode row in `content/series/<series>.md` (series-planner), or the owner's brief.
 - `profiles/languages/<lang>.json` (register, traditions, `caption_max_chars`, `review_status`).

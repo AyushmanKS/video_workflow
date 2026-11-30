@@ -172,6 +172,26 @@ def already_on_youtube(r):
         return f"check failed: {type(ex).__name__}"
 
 
+NETWORK_RETRIES = 4
+
+
+def network_failure(out):
+    from .doctor import NETWORK
+
+    return next((k for k in NETWORK if k in (out or "")), None)
+
+
+def heal():
+    try:
+        from . import doctor
+
+        if doctor.due(10):
+            doctor.run(fix=True, notify=True, quiet=True)
+            say("doctor pass done (data/reports/doctor-latest.txt)")
+    except Exception as ex:
+        say(f"doctor pass failed: {type(ex).__name__}: {str(ex)[:160]}")
+
+
 def next_pacific_midnight(now):
     pt = now.astimezone(timezone(timedelta(hours=-8)))
     return (pt + timedelta(days=1)).replace(hour=0, minute=5, second=0, microsecond=0).astimezone(timezone.utc)
@@ -209,7 +229,7 @@ def run(cap=DEFAULT_CAP, dry_run=False, once=False):
             say(f"uploading {variant} publishAt {when}")
             ev("info", r, f"queue starting upload (attempt {r['attempts'] + 1}) with publishAt {when}", detail={"publish_at": when, "attempt": r["attempts"] + 1})
             flush()
-            if (r.get("last_error") or "").startswith("upload stalled"):
+            if (r.get("last_error") or "").startswith(("upload stalled", "network error")):
                 found = already_on_youtube(r)
                 if found:
                     with db.connect() as con:
@@ -242,6 +262,12 @@ def run(cap=DEFAULT_CAP, dry_run=False, once=False):
                     say(f"quota {variant}: API quota used up; next try {nt}")
                     ev("queued", r, f"API quota used up; queue retries at {nt}", detail={"next_try_at": nt}, log_ref=log_ref)
                     break
+                elif network_failure(out) and r["attempts"] < NETWORK_RETRIES:
+                    nt = (utcnow() + timedelta(minutes=10 * (r["attempts"] + 1))).isoformat()
+                    set_status(con, r, "backoff", f"network error during upload ({network_failure(out)}); YouTube is checked before the retry", nt, attempt=True)
+                    say(f"network {variant}: {network_failure(out)}; checks YouTube and retries at {nt}")
+                    ev("warning", r, f"network error during upload ({network_failure(out)}); the queue checks YouTube for a partial upload and retries at {nt}", error="network_error", log_ref=log_ref)
+                    break
                 else:
                     tail = out.strip().splitlines()[-1][:200] if out.strip() else f"exit {code}"
                     set_status(con, r, "failed", tail, attempt=True)
@@ -250,6 +276,8 @@ def run(cap=DEFAULT_CAP, dry_run=False, once=False):
         flush()
         with db.connect() as con:
             pending = items(con, ("queued", "waiting", "backoff"))
+        if not dry_run:
+            heal()
         if once or not pending:
             say("queue idle" if not pending else "queue pass done (--once)")
             return decisions

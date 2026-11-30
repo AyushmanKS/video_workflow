@@ -79,7 +79,7 @@ def cmd_new(a):
         cid = db.next_content_id(con)
         folder = CONTENT / cid
         folder.mkdir(parents=True)
-        langs = a.langs.split(",")
+        langs = (a.langs or ",".join(active_languages())).split(",")
         db.upsert(con, "contents", {"id": cid, "series": a.series, "episode": a.episode, "topic": a.topic, "category": a.category, "style": a.style, "status": "research", "folder": str(folder.relative_to(ROOT)), "notes": None, "created_at": db.now(), "updated_at": db.now()})
         for lang in langs:
             db.upsert(con, "variants", {"id": f"{cid}-{lang}", "content_id": cid, "language": lang, "voice": None, "script_path": f"content/{cid}/{lang}/script.json", "video_path": None, "thumbnail_path": None, "duration_s": None, "status": "planned", "cohort": db.cohort_for(lang), "created_at": db.now(), "updated_at": db.now()})
@@ -462,11 +462,30 @@ def studio(args, m=None):
     subprocess.run(cmd, check=True, cwd=ROOT, env=format_env(m or {}))
 
 
+def active_languages():
+    p = PROFILES / "languages_active.json"
+    return json.loads(p.read_text())["active"] if p.exists() else ["en", "hi"]
+
+
+def dropped_language(m, lang):
+    p = PROFILES / "languages_active.json"
+    if not p.exists() or m.get("format") == "long":
+        return None
+    ep = m.get("episode")
+    for d in json.loads(p.read_text()).get("dropped", []):
+        if d["lang"] == lang and ep is not None and ep >= d["from_episode"]:
+            return d
+    return None
+
+
 def cmd_produce(a):
     from . import cleanup
 
     cleanup.guard()
     m = load(a.id)
+    dropped = dropped_language(m, a.lang)
+    if dropped:
+        sys.exit(f"Blocked: {a.lang} was dropped from episode {dropped['from_episode']} onwards ({dropped['date']}, profiles/languages_active.json); {a.id} is episode {m.get('episode')}.")
     require(m, "script", a.lang)
     from . import lint
 
@@ -561,6 +580,10 @@ def cmd_qa(a):
 def cmd_schedule(a):
     from . import schedule
 
+    if getattr(a, "ig_rotation", None):
+        rot = schedule.ig_rotation(a.ig_rotation)
+        print(json.dumps({"episode": a.ig_rotation, "instagram_slots_ist": rot, "basis": "profiles/ig_rotation.json"}, indent=2))
+        return
     rec = schedule.recommend(a.lang)
     print(json.dumps(rec, indent=2, ensure_ascii=False))
     if a.id:
@@ -585,6 +608,9 @@ def resolve_when(a, m, platform):
 
 def cmd_publish(a):
     m = load(a.id)
+    dropped = dropped_language(m, a.lang)
+    if dropped:
+        sys.exit(f"Blocked: {a.lang} was dropped from episode {dropped['from_episode']} onwards ({dropped['date']}, profiles/languages_active.json).")
     variant = f"{a.id}-{a.lang}"
     if a.platform == "instagram" and a.cancel:
         from . import igschedule
@@ -788,6 +814,29 @@ def cmd_analytics(a):
         print("no snapshots due")
     if a.insights:
         cmd_insights(argparse.Namespace(days=None, quiet=True))
+
+
+def cmd_performance(a):
+    from . import perfreport
+
+    perfreport.run(do_refresh=not a.no_refresh, force=a.force, notes_file=a.notes, open_finder=not a.no_open, summary_only=a.summary)
+
+
+def cmd_package_lint(a):
+    from . import pkglint
+
+    res = pkglint.run(a.id, a.langs.split(",") if a.langs else None)
+    for lang, fs in res.items():
+        print(f"{a.id}-{lang}: {'pass' if not fs else ('FAIL' if any(x['level'] == 'fail' for x in fs) else 'warn')}")
+        for x in fs:
+            print(f"  {'✗' if x['level'] == 'fail' else '!'} [{x['rule']}] {x['msg']}")
+    sys.exit(1 if any(x["level"] == "fail" for fs in res.values() for x in fs) else 0)
+
+
+def cmd_doctor(a):
+    from . import doctor
+
+    doctor.run(fix=a.fix, notify=a.notify)
 
 
 def cmd_insights(a):
@@ -1072,7 +1121,7 @@ def cmd_service(a):
 def main():
     ap = argparse.ArgumentParser(prog="python -m pipeline", description="shorts-studio orchestration: research → script → production → QA → publish → analytics")
     sp = ap.add_subparsers(dest="cmd", required=True)
-    p = sp.add_parser("new"); p.add_argument("--topic", required=True); p.add_argument("--series"); p.add_argument("--episode", type=int); p.add_argument("--category", default="mythology"); p.add_argument("--style", default="chalk"); p.add_argument("--langs", default="en,hi"); p.add_argument("--format", default="short", choices=["short", "long"], help="short = 9:16 Short/Reel (35–55 s); long = 16:9 YouTube video (8–12 min)"); p.add_argument("--kanda", help="long only, e.g. 'Bala Kanda'"); p.add_argument("--part", type=int, help="long only: 1 or 2"); p.set_defaults(fn=cmd_new)
+    p = sp.add_parser("new"); p.add_argument("--topic", required=True); p.add_argument("--series"); p.add_argument("--episode", type=int); p.add_argument("--category", default="mythology"); p.add_argument("--style", default="chalk"); p.add_argument("--langs", help="default: the active languages in profiles/languages_active.json"); p.add_argument("--format", default="short", choices=["short", "long"], help="short = 9:16 Short/Reel (35–55 s); long = 16:9 YouTube video (8–12 min)"); p.add_argument("--kanda", help="long only, e.g. 'Bala Kanda'"); p.add_argument("--part", type=int, help="long only: 1 or 2"); p.set_defaults(fn=cmd_new)
     p = sp.add_parser("status"); p.add_argument("id", nargs="?"); p.set_defaults(fn=cmd_status)
     p = sp.add_parser("trending"); p.add_argument("--region", default="IN"); p.set_defaults(fn=cmd_trending)
     p = sp.add_parser("research"); p.add_argument("id"); p.add_argument("--query", required=True, help='string, or JSON {"en": "...", "hi": "..."}'); p.add_argument("--wiki", required=True, help="English Wikipedia title"); p.add_argument("--langs", default="en,hi"); p.set_defaults(fn=cmd_research)
@@ -1089,7 +1138,7 @@ def main():
     p = sp.add_parser("produce"); p.add_argument("id"); p.add_argument("--lang", required=True); p.add_argument("--steps", default="voice,images,render"); p.set_defaults(fn=cmd_produce)
     p = sp.add_parser("rig-qa", help="engine v3 (chalk puppet): run the motion QA gate on content/<ID>/rig.json for one language (needs voice + images)"); p.add_argument("id"); p.add_argument("--lang", required=True); p.set_defaults(fn=cmd_rig_qa)
     p = sp.add_parser("qa"); p.add_argument("id"); p.add_argument("--lang", required=True); p.add_argument("--audio-only", action="store_true", help="voice QA on the scene WAVs before render (marks voice_qa)"); p.set_defaults(fn=cmd_qa)
-    p = sp.add_parser("schedule"); p.add_argument("--id"); p.add_argument("--lang", required=True); p.set_defaults(fn=cmd_schedule)
+    p = sp.add_parser("schedule"); p.add_argument("--id"); p.add_argument("--lang", required=True); p.add_argument("--ig-rotation", type=int, metavar="EPISODE", help="print the rotated Instagram slot per language for an episode (profiles/ig_rotation.json)"); p.set_defaults(fn=cmd_schedule)
     p = sp.add_parser("publish"); p.add_argument("id"); p.add_argument("--lang", required=True); p.add_argument("--at"); p.add_argument("--slot"); p.add_argument("--yes", action="store_true", help="owner already approved in chat; skip the interactive prompt"); p.add_argument("--platform", default="youtube", choices=["youtube", "instagram"]); p.add_argument("--now", action="store_true", help="instagram: post immediately instead of scheduling"); p.add_argument("--dry-run", action="store_true", help="instagram: check token, tunnel and limits without posting"); p.add_argument("--cancel", action="store_true", help="instagram: remove a scheduled post"); p.add_argument("--check-gates-only", action="store_true", help="verify the G2/G3 records, times and hashes; no tunnel, no upload"); p.set_defaults(fn=cmd_publish)
     p = sp.add_parser("ig-jobs"); p.set_defaults(fn=cmd_ig_jobs)
     p = sp.add_parser("promo", help="insert the brand cross-promotion lines (profiles/brand.json) into publish.json; dry run unless --apply; refuses G3-approved sections; --audit writes data/reports/promo-audit-<date>.md"); p.add_argument("id", nargs="?"); p.add_argument("--lang", help="one language or a comma list"); g = p.add_mutually_exclusive_group(); g.add_argument("--dry-run", action="store_true"); g.add_argument("--apply", action="store_true"); p.add_argument("--platform", choices=["youtube", "instagram"]); p.add_argument("--force-reapproval-needed", action="store_true", help="also change G3-approved sections; the owner must then re-approve G3"); p.add_argument("--audit", action="store_true", help="read-only report of every variant and platform"); p.set_defaults(fn=cmd_promo)
@@ -1100,6 +1149,9 @@ def main():
     p = sp.add_parser("voicepack", help="render the same lines with several voices for an A/B listening test"); p.add_argument("--lines", required=True); p.add_argument("--voices", required=True, help="e.g. veena:kavya,maya2:Malini,svara:'Hindi (Female)'"); p.add_argument("--lang", default="hi"); p.add_argument("--out", required=True); p.set_defaults(fn=cmd_voicepack)
     p = sp.add_parser("link"); p.add_argument("--variant", required=True); p.add_argument("--video-id", required=True); p.add_argument("--published-at", required=True); p.add_argument("--slot"); p.set_defaults(fn=cmd_link)
     p = sp.add_parser("analytics", help="read-only YouTube + Instagram snapshots at 24h/48h/7d/14d/30d (±12 h), else age_<n>h"); p.add_argument("--force", action="store_true", help="snapshot every publication now"); p.add_argument("--label", help="override the computed label (avoid; labels come from age_h)"); p.add_argument("--platform", choices=["youtube", "instagram"]); p.add_argument("--dry-run", action="store_true", help="list what is due / preview --relabel"); p.add_argument("--relabel", action="store_true", help="recompute labels of existing snapshots from age_h"); p.add_argument("--install-daily", action="store_true", help="install the daily read-only LaunchAgent"); p.add_argument("--print-daily", action="store_true", help="show the LaunchAgent without installing"); p.add_argument("--uninstall-daily", action="store_true"); p.add_argument("--insights", action="store_true", help="also run `insights` after the snapshots (used by the daily job)"); p.set_defaults(fn=cmd_analytics)
+    p = sp.add_parser("performance", help="performance report PDF for every published episode (Instagram + YouTube): refresh snapshots if older than 1 h, write data/reports/perf-summary-<date>.json, render data/reports/performance-<span>-<date>.pdf with the analyst notes in perf-notes-<date>.json, open it in Finder"); p.add_argument("--summary", action="store_true", help="refresh and write the summary JSON only (step 1, before writing the notes)"); p.add_argument("--notes", help="analyst notes JSON (default data/reports/perf-notes-<today>.json)"); p.add_argument("--no-refresh", action="store_true", help="use the snapshots already in the database"); p.add_argument("--force", action="store_true", help="refresh snapshots even if they are fresh"); p.add_argument("--no-open", action="store_true"); p.set_defaults(fn=cmd_performance)
+    p = sp.add_parser("package-lint", help="check publish.json against the 2026-11-26 performance rules before G3: question and episode number in the first Instagram caption lines, first comments, search-first YouTube title"); p.add_argument("id"); p.add_argument("--langs"); p.set_defaults(fn=cmd_package_lint)
+    p = sp.add_parser("doctor", help="publishing health: every approved post of the last 4 days and upcoming, approved vs live, with plain fixes; --fix applies only fixes inside existing approvals (Instagram jobs at approved times, late Reels inside 24 h, re-queue after network errors, confirm stalled YouTube uploads)"); p.add_argument("--fix", action="store_true"); p.add_argument("--notify", action="store_true", help="also send the report to Telegram when something changed"); p.set_defaults(fn=cmd_doctor)
     p = sp.add_parser("insights", help="analytics checkup → findings with evidence tiers → carry-forward script actions (data/reports/insights-<date>.md, latest_insights.json)"); p.add_argument("--days", type=int, help="only publications from the last N days"); p.set_defaults(fn=cmd_insights)
     p = sp.add_parser("report", help="per-variant performance report, or --weekly → data/reports/weekly-<date>.md"); p.add_argument("variant", nargs="?"); p.add_argument("--weekly", action="store_true"); p.set_defaults(fn=cmd_report)
     p = sp.add_parser("experiment", help="pre-registered experiments: add | list | start | close (one active at a time; ≥6 per arm per language)"); p.add_argument("action", choices=["add", "list", "start", "close"]); p.add_argument("exp_id", nargs="?", type=int); p.add_argument("--exp1", action="store_true", help="register experiment 1 (duration, observational before/after)"); p.add_argument("--name"); p.add_argument("--hypothesis"); p.add_argument("--variable"); p.add_argument("--arms", help="two arm names A,B; odd episodes get A, even get B"); p.add_argument("--metric", help="e.g. '7d views / language rolling median'"); p.add_argument("--min-n", type=int, default=6); p.add_argument("--stop-rule"); p.add_argument("--start", action="store_true", help="activate immediately (fails if another is active)"); p.add_argument("--result"); p.set_defaults(fn=cmd_experiment)

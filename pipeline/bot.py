@@ -12,9 +12,9 @@ LOG = DATA / "logs" / "bot.log"
 OFFLINE_NOTICE_S = 600
 DRAIN_S = 5
 IDLE_S = 60
-HELP = ("<b>shorts-studio bot</b> (read-only)\n/status — health and what is running\n/overview — workspace counts\n/issues — open problems\n"
+HELP = ("<b>shorts-studio bot</b>\n/doctor — publishing health: approved vs live, what is broken\n/fix — repair inside existing approvals (Instagram jobs, late Reels within 24 h, upload retries)\n/status — health and what is running\n/overview — workspace counts\n/issues — open problems\n"
         "/queue — videos in production\n/uploads — YouTube queue, Instagram jobs, recent posts\n/timeline [C0006-hi] — recent events\n"
-        "/link — dashboard sign-in link\n/app — setup code for the phone app\n/ack &lt;issue id&gt; — acknowledge an issue\nApprovals stay in the Claude chat.")
+        "/link — dashboard sign-in link\n/app — setup code for the phone app\n/ack &lt;issue id&gt; — acknowledge an issue\nNew approvals (times, scripts, videos) stay with the owner; /fix never invents a time.")
 
 
 def log(msg):
@@ -197,7 +197,22 @@ def cmd_ack(args):
     return f"👍 Issue #{iid} acknowledged: {esc(r['title'])}\nIt stays listed until a later success resolves it."
 
 
-COMMANDS = {"/status": cmd_status, "/overview": cmd_overview, "/issues": cmd_issues, "/queue": cmd_queue, "/uploads": cmd_uploads, "/timeline": cmd_timeline,
+def cmd_doctor(_args):
+    from . import doctor
+
+    _, _, text = doctor.run(fix=False, quiet=True)
+    return clip("<pre>" + esc(text) + "</pre>")
+
+
+def cmd_fix(_args):
+    from . import doctor
+
+    _, fixes, text = doctor.run(fix=True, quiet=True)
+    head = f"Applied {len(fixes)} fix(es) inside existing approvals.\n\n" if fixes else "Nothing to fix automatically.\n\n"
+    return clip("<pre>" + esc(head + text) + "</pre>")
+
+
+COMMANDS = {"/doctor": cmd_doctor, "/fix": cmd_fix, "/status": cmd_status, "/overview": cmd_overview, "/issues": cmd_issues, "/queue": cmd_queue, "/uploads": cmd_uploads, "/timeline": cmd_timeline,
             "/link": cmd_link, "/app": cmd_app, "/ack": cmd_ack}
 
 

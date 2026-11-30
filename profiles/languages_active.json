@@ -1,0 +1,7 @@
+{
+ "active": ["en", "hi", "te", "mr"],
+ "dropped": [
+  {"lang": "gu", "from_episode": 16, "date": "2026-11-26", "reason": "Owner decision after the Episodes 1-11 performance report: Gujarati Instagram median 217 views and 16% watched against 1,389 and 28% for English; YouTube Gujarati median 6 views. Removed from all future episodes on both platforms; effort moves to the working languages."}
+ ],
+ "policy": "Owner rule (2026-11-26): drop a language that is not performing and focus on the working ones. The performance report flags a language as a drop candidate when, over at least 6 episodes, its Instagram median views are below 35% of the best language's median and its YouTube median is also the lowest or under 10 views. Tell the owner, add it to 'dropped' from the next unproduced episode, and remove it from 'active'."
+}

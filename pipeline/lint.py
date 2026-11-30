@@ -245,6 +245,10 @@ def lint_script(script, lang, primary=None, rates=None):
             f.append(finding("hook", "fail", f"hook scene spoken {hook:.1f} s > {HOOK_FAIL} s", 1))
         elif hook > HOOK_WARN:
             f.append(finding("hook", "warn", f"hook scene spoken {hook:.1f} s > {HOOK_WARN} s", 1))
+    if not long_form:
+        spoken = [i for i, sc in enumerate(scenes) if sc.get("kind") not in VERSE_KINDS and (sc.get("narration") or "").strip()]
+        if spoken and not re.search(r"[?？]\W*$", scenes[spoken[-1]]["narration"].strip()):
+            f.append(finding("engagement_question", "warn", f"last spoken line (scene {spoken[-1] + 1}) is not a question: end on a spoken one-line question the episode answers (2026-11-26 performance rule)", spoken[-1] + 1))
     if not SCENES[0] <= len(scenes) <= SCENES[1]:
         f.append(finding("scene_count", "warn", f"{len(scenes)} scenes (target {SCENES[0]}–{SCENES[1]})"))
     for i, s in enumerate(est["scene_seconds"]):

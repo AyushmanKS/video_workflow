@@ -17,6 +17,14 @@ Target 35–55 s per language, hard limit under 60 s (owner decision O1, 2026-11
 7. **Accuracy is part of quality:** "the text says" / "by tradition" / "historians think".
 8. **Cut words, never speed up the voice.** English already sits at the brisk end of audiobook pace.
 
+## Performance rules (owner request 2026-11-26, from the Episodes 1–11 report)
+Evidence: `data/reports/performance-ep01-11-2026-11-26.pdf` (`python -m pipeline performance`). These sit on top of the beats below.
+1. **Length 45–55 s by default.** Reels of 50–56 s were watched to a median 28% against 16% for 75–112 s cuts (30 vs 20 Reels), with higher median views. Use the 35 s shape only for genuinely thin material.
+2. **First reveal by second 8–10.** Half the audience is gone by 12–15 s, and the average viewer stays about 14 s. Answer one small question, or turn the stake, inside the first 2–3 scenes; push background and names after it.
+3. **End on a spoken question.** The last spoken line is a one-line question (en ≤6 words; natural length in other languages) whose answer is in the episode. It is spoken *and* shown on screen; it counts toward the word budget (cut a context line to fit). A silent title card alone drew 12 comments across 50 Reels. Lint warns `engagement_question` when the last spoken line is not a question.
+4. **Keep the chalk-puppet look** (Episodes 10–11 had the best share watched, 33% and 30%; directional).
+5. **Contradiction or forbidden-detail hooks** under 3 s, about a relationship or reversal; set-up episodes (births, arrivals) did worst.
+
 ## Beats
 | Beat | Job | Rule |
 |---|---|---|
@@ -129,7 +137,9 @@ Check in the text before using: the squirrel at the setu, Hanuman's gada, "Kodan
 - [ ] `python -m pipeline lint <ID>` passes for every language (estimate ≤57 s; target 35–55 s)
 - [ ] 8–11 scenes of 2.5–7 s; same scene count and `visual` across languages
 - [ ] Hook spoken ≤3.0 s, frame 0 readable muted, first word by 0.3 s; alternatives recorded in hooks.json
-- [ ] Beats present; main loop closes by 85–90%; one loop type; "Next:" ≤3 words; engagement line ≤6 words with a real answer
+- [ ] Beats present; main loop closes by 85–90%; one loop type; "Next:" ≤3 words
+- [ ] First reveal (a small question answered or the stake turning) by second 8–10
+- [ ] Last spoken line is the engagement question (≤6 en words, answered in the episode), also on screen; no `engagement_question` lint warning
 - [ ] 2–3 planned silences via `pause`
 - [ ] Every factual line has a locator with edition; every quote has `quote_src`; later traditions labelled or excluded
 - [ ] Reads aloud naturally in each language (no translated structure); no digits in gu/te

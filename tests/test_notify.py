@@ -287,7 +287,7 @@ def test_pair_allowlist(tmpdb):
     assert bot.handle(private(8, "/help"), saved) is None
     assert bot.handle(private(7, "/help", ctype="group"), saved) is None
     assert bot.handle(private(7, "/help", user_id=9), saved) is None
-    assert "read-only" in bot.handle(private(7, "/help"), saved)
+    assert "/doctor" in bot.handle(private(7, "/help"), saved)
 
 
 def test_bot_commands_read_only(tmpdb):

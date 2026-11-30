@@ -69,3 +69,10 @@ def recommend(lang, not_before_hours=3, now=None, rows=None, experiment=None):
     return {"language": lang, "slot": slot, "publish_at": t.isoformat(), "reason": why, "frozen": bool(exp),
             "samples": {s: len(v) for s, v in stats.items()},
             "note": "Ranks on the per-language outlier ratio, never raw views across languages. YouTube's API has no hour-of-day audience data; check YouTube Studio > Analytics > Audience > 'When your viewers are on YouTube' and update candidate_slots_ist in the profile."}
+
+
+def ig_rotation(episode):
+    cfg = json.loads((PROFILES / "ig_rotation.json").read_text())
+    slots, langs = cfg["slots_ist"], cfg["languages"]
+    shift = max(0, episode - cfg["start_episode"])
+    return {lang: slots[(i + shift) % len(slots)] for i, lang in enumerate(langs)}

@@ -1,0 +1,6 @@
+{
+ "slots_ist": ["20:00", "20:15", "20:30", "20:45", "21:00"],
+ "languages": ["te", "mr", "gu", "hi", "en"],
+ "start_episode": 16,
+ "basis": "Owner request 2026-11-26 (Episodes 1-11 performance report): every language always posted at one time, so time and language could not be separated. Each episode shifts every language one slot later (wrapping), inside the owner's 20:00+ Instagram window. Compare per-language outlier ratios by slot after 10 episodes, then fix the winners in the language profiles."
+}
