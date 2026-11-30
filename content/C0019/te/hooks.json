@@ -1,0 +1,198 @@
+[
+  {
+    "text": "కొడుకు లేకున్నా ముందు పితరులకై కోరాడు.",
+    "type": "contradiction (relationship/order; 1.42.11, 17–20)",
+    "spoken_s": 2.87,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The sentence opens the main loop: why would a king with no son spend his first boon on the dead, and does he ever ask for a son? Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (Anshuman gives up the throne and wins heaven by tapas) inside 8–10 s; Dilipa fails (4); Bhagiratha is named childless in scene 5. The forefathers request (8), then the son request and 'so be it' (9) close the main loop at about 78% of runtime by lint. Scene 10 (verse card 1.42.24) names Shiva, answering the spoken closing question. Frame 0 stays Bhagiratha among five fires.",
+    "reasoning": "Selected 2026-11-30. One sentence with a finite verb (కోరాడు): 'Though he had no son, he asked first for his forefathers.' కొడుకు లేకున్నా renders అనపత్యః (VR 1.42.11) in everyday Telugu and matches scene 9's కొడుకు; పితరులకై matches scene 8's పితరుల. First request VR 1.42.17–19, son VR 1.42.20. 2.87 s by lint, under the 2.9 s aim; te total 50.38 s ≤ 52.5. No digits. Ties పుత్రహీనుడు… (27) and wins on resonance (colloquial, not bookish). Telugu is unreviewed; needs a native check.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "పుత్రహీనుడు ముందు పితరులకై కోరాడు.",
+    "type": "contradiction (1.42.11, 17–20)",
+    "spoken_s": 2.7,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Faster, but పుత్రహీనుడు is bookish for a spoken opening; tie on total, loses on resonance.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "సంతానహీనుడు తాతలకు స్వర్గం కోరాడు.",
+    "type": "contradiction (1.42.11, 17–19)",
+    "spoken_s": 2.87,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Drops 'first'; తాతలు (grandfathers) is looser than the text's forefathers (Sagara's sons).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "కొడుకు లేకున్నా, తొలి వరం పితరులకే.",
+    "type": "contradiction (1.42.11, 17–20)",
+    "spoken_s": 2.7,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Rejected: the second clause has no finite verb (a headline fragment, against the narration-style rule).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "disqualified": "No finite verb in the second clause (headline fragment; narration-style rule)."
+  },
+  {
+    "text": "పుత్రుడు లేడు; పితరులకై వరం.",
+    "type": "contradiction (relationship; 1.42.11, 18–19)",
+    "spoken_s": 2.19,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "The shortened hook keeps the childlessness and ancestors-first reversal. Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (he gives up the throne and wins heaven by tapas, but Ganga still does not come), Dilipa also fails (scene 4), and Bhagiratha is named in scene 5. The tapas (6) and Brahma arrival (7) turn the story; the forefathers request (8), then the son request (9), answered by so be it, close the main loop in scene 9 at about 78% of runtime by lint. Brahma warning (10, verse card 1.42.24) names Shiva, answering the spoken closing question.",
+    "reasoning": "A compressed Telugu phrase retains the sonless state and the boon for the forefathers, and meets the 2.2 s advisory. It omits heaven in the hook for brevity; later scenes retain that detail. Telugu remains unreviewed and this wording still needs a native check.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "disqualified": "Disqualified 2026-11-30: a headline fragment with no finite verb, which breaks the owner's narration-style rule (no headline fragments; Ep08 G2 rejection) and the hook rule (one full sentence with a finite verb). Replaced by the selected sentence."
+  },
+  {
+    "text": "భగీరథుడు ముందు పితరులకే వరం కోరాడు.",
+    "type": "contradiction with the name (1.42.18–20)",
+    "spoken_s": 2.87,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True and resonant, but the childlessness, the real contradiction, is missing.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "గంగ పతనాన్ని భూమి భరించజాలదు.",
+    "type": "forbidden detail (1.42.24)",
+    "spoken_s": 2.53,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Spends the turn and points at the closing question's answer.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "అంశుమంతుడు సింహాసనం వదిలి తపించాడు.",
+    "type": "reversal (Ep16 card; 1.42.3)",
+    "spoken_s": 2.7,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Pays off the card, but a set-up line.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "పంచాగ్నుల మధ్య వేల ఏళ్ళు తపించాడు.",
+    "type": "sensory / number (1.42.13–14)",
+    "spoken_s": 2.87,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "A set-up line with no question in it.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "కొడుకు కన్నా ముందు తాతల స్వర్గం కోరాడు.",
+    "type": "contradiction (1.42.18–20)",
+    "spoken_s": 3.04,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.04 s fails the limit.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

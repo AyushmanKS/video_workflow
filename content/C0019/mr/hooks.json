@@ -1,0 +1,199 @@
+[
+  {
+    "text": "अपुत्राने आधी पितरांसाठी मागितले.",
+    "type": "contradiction (relationship/order; 1.42.11, 17–20)",
+    "spoken_s": 2.65,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The sentence opens the main loop: why would a king with no son spend his first boon on the dead, and does he ever ask for a son? Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (Anshuman gives up the throne and wins heaven by tapas) inside 8–10 s; Dilipa fails (4); Bhagiratha is named childless in scene 5. The forefathers request (8), then the son request and 'so be it' (9) close the main loop at about 78% of runtime by lint. Scene 10 (verse card 1.42.24) names Shiva, answering the spoken closing question. Frame 0 stays Bhagiratha among five fires.",
+    "reasoning": "Selected 2026-11-30. One sentence with a finite verb (मागितले): 'The sonless one asked first for his forefathers.' अपुत्र renders अनपत्यः (VR 1.42.11) in the mythic register; पितरांसाठी matches scene 8. First request VR 1.42.17–19, son VR 1.42.20. 2.65 s by lint (16 letters); mr total 53.35 s ≤ 53.5. Marathi is unreviewed; a native listener should confirm अपुत्राने is clear when heard.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "मूल नसूनही आधी पितरांसाठी मागितले.",
+    "type": "contradiction (1.42.11, 17–20)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "The most natural Marathi and the best resonance, but 2.82 s takes mr to 53.52 s, over the 53.5 s ceiling. Use it if scene time elsewhere is freed later.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "disqualified": "Over the mr owner ceiling: 53.52 s > 53.5 s with this hook."
+  },
+  {
+    "text": "मुलगा नाही; आधी पितरांसाठी मागितले.",
+    "type": "contradiction (1.42.11, 17–20)",
+    "spoken_s": 2.65,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Present नाही against past मागितले reads as a mixed-tense headline.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "पुत्र नसूनही पितरांसाठी वर मागितला.",
+    "type": "contradiction (1.42.11, 17–19)",
+    "spoken_s": 2.98,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "2.98 s, over the 2.9 s aim and the mr ceiling; drops 'first'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "disqualified": "2.98 s, over the 2.9 s aim; 53.68 s, over the mr owner ceiling."
+  },
+  {
+    "text": "पुत्राआधी पितरांसाठी वर.",
+    "type": "contradiction (relationship; 1.42.18–20)",
+    "spoken_s": 1.99,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "The shortened hook keeps the childlessness and ancestors-first reversal. Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (he gives up the throne and wins heaven by tapas, but Ganga still does not come), Dilipa also fails (scene 4), and Bhagiratha is named in scene 5. The tapas (6) and Brahma arrival (7) turn the story; the forefathers request (8), then the son request (9), answered by so be it, close the main loop in scene 9 at about 78% of runtime by lint. Brahma warning (10, verse card 1.42.24) names Shiva, answering the spoken closing question.",
+    "reasoning": "Shortened to 1.99 s while retaining the ancestors-before-son reversal. This is script text only; Marathi native listening is still required, especially scene 9, whose narration and TTS remain unchanged.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "disqualified": "Disqualified 2026-11-30: a headline fragment with no finite verb, which breaks the owner's narration-style rule (no headline fragments; Ep08 G2 rejection) and the hook rule (one full sentence with a finite verb). Replaced by the selected sentence."
+  },
+  {
+    "text": "निपुत्रिक राजाने पितरांसाठी स्वर्ग मागितला.",
+    "type": "contradiction (1.42.11, 18–19)",
+    "spoken_s": 3.48,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "The closest to en/hi, but 3.48 s fails the limit.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "गंगेचे कोसळणे पृथ्वी सोसू शकत नव्हती.",
+    "type": "forbidden detail (1.42.24)",
+    "spoken_s": 3.15,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.15 s, and it spends the turn.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "राजा अंशुमानने सिंहासन सोडून तप केले.",
+    "type": "reversal (Ep16 card; 1.42.3)",
+    "spoken_s": 2.98,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Pays off the card, but a set-up line at 2.98 s.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "पंचाग्नीत भगीरथाने हजारो वर्षे तप केले.",
+    "type": "sensory / number (1.42.13–14)",
+    "spoken_s": 3.31,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.31 s fails the limit.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "भगीरथाने आधी पितर, मग पुत्र मागितला.",
+    "type": "contradiction with the name (1.42.18–20)",
+    "spoken_s": 3.15,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.15 s fails the limit.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

@@ -1,0 +1,430 @@
+{
+  "title": "भगीरथाचे तप | रामायण भाग 17",
+  "topic": "When Sagara dies the people choose Anshuman as king; he entrusts the kingdom to his son Dilipa and wins heaven by fierce tapas on a Himalayan peak; Dilipa, grieving, finds no way to bring Ganga down for his grandfathers' water rites and dies of illness; his son Bhagiratha, childless, leaves the kingdom to his ministers and, set on Ganga's descent, does tapas at Gokarna, arms raised among five fires, eating once a month, for thousands of years; Brahma comes with the gods and offers a boon; palms joined, Bhagiratha asks that Ganga's water wet the ash of Sagara's sons and lift them to heaven, and second, a son so the Ikshvaku line does not fail; Brahma grants it but warns that the earth cannot bear Ganga's fall and only Shiva can hold her, then returns to heaven (Valmiki Ramayana 1.42.1–25; Next card 1.43.1–3)",
+  "style": "chalk",
+  "language": "mr",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "अपुत्राने आधी पितरांसाठी मागितले.",
+      "keywords": [
+        "अपुत्राने",
+        "पितरांसाठी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "visual": "At Gokarna, a solitary full-length ascetic, {bhagiratha}, stands centered on a raised rock in side profile, with long matted locks. This is a solo portrait with one human figure. His two arms rise symmetrically, palms joined overhead. Across the wide rocky shelf directly in front of his feet, five clearly separated fire bowls form one straight, evenly spaced row: far left, left-inner, center, right-inner, far right. Every bowl is fully visible with one flame. Keep the figure and all five bowls in the middle band, with open dark board at both sides. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. Sparse warm chalk-puppet art, vertical 9:16.",
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 19017
+    },
+    {
+      "narration": "सगरांनंतर लोकांनी अंशुमानला राजा केले.",
+      "keywords": [
+        "सगरांनंतर",
+        "अंशुमानला"
+      ],
+      "emphasis": "राजा अंशुमान",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "conch"
+        }
+      ],
+      "melody": "calm",
+      "visual": "A finished, highly legible chalk-puppet illustration of an ancient Indian royal hall with carved warm sandstone square pillars, lotus motifs, a flat stone roofline and a warm red cloth canopy. {anshuman} appears as the same grown royal man, now enthroned, seated upright on a low carved sandstone throne with a warm red cushion, in three-quarter side view facing left. Show a simple gold crown over his topknot, a deep red-ochre dhoti and cream sash, a sword in a plain brown scabbard standing separately beside the throne, and a wooden bow upright on the far side of the throne. His near right hand is raised at chest height, palm open in blessing, with the forearm clearly outlined against open board; his feet rest on a low footstool. Keep crown, hair, hand, bow and scabbard separated from pillars and canopy; the throne supports only the seated contact points. Leave the top third plain dark board for titles and the lower quarter plain dark board for captions. At the opening frame, the key pose and at least 70% of the essential chalk drawing are already visible and readable. Vertical 9:16, centered figure, warm chalkboard palette, clear side/three-quarter puppet view, complete readable pose and distinct movable silhouette.",
+      "shot": "MS",
+      "move": "static",
+      "transition": "erase",
+      "accent": "ayodhya",
+      "seed": 19002
+    },
+    {
+      "narration": "अंशुमान पुत्र दिलीपला राज्य देऊन, हिमालयात तप करून स्वर्गी गेले.",
+      "keywords": [
+        "दिलीपला",
+        "स्वर्गी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "A finished chalk-puppet illustration of a high Himalayan peak in warm ivory and pale-gold chalk, with rugged ochre rocks beneath the snow and a plain dark board sky. {anshuman}, the same grown royal man with short neat dark beard and topknot, now shown in the Himalayan tapas pose, sits cross-legged in deep meditation on a flat ochre rock at centre-right in three-quarter side view facing left. His eyes are closed, both hands rest open on his knees with clear forearms, and his deep red-ochre dhoti and cream sash form a simple ascetic arrangement. His wooden bow lies flat on the rock beside him with space around it; a plain brown scabbard rests separately beside the rock. A soft warm golden glow gathers above and to his left, wholly within the middle band. Keep the full seated figure, hands, hair and objects separated from the mountain outline. Leave the top third plain dark board for titles and lower quarter plain dark board for captions. At the opening frame, the key pose and at least 70% of the essential chalk drawing are already visible and readable. Vertical 9:16, warm chalk on blackboard, clear three-quarter puppet silhouette and open board around all movable parts.",
+      "shot": "WS",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 19003
+    },
+    {
+      "narration": "दिलीपांना गंगेचा मार्ग सुचेना; रोगाने गेले, भगीरथ राजा झाले.",
+      "keywords": [
+        "गंगेचा",
+        "भगीरथ"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "visual": "A finished chalk-puppet illustration of an ancient Indian sandstone royal hall at evening, with square lotus-carved pillars and a low sandstone throne on the right. A single small brass oil lamp burns on a separate low stand on the left, its flame and halo surrounded by open board. {dilipa}, a mature Indian king wearing a simple gold crown, saffron-ochre dhoti and cream shoulder sash, sits on the throne in three-quarter side view facing left, head bowed in troubled thought and gaze toward the lamp. His right elbow rests on his right knee and his right hand touches his brow; show the forearm as a clear distinct shape, with the elbow contact and hand-to-brow contact readable. His left hand rests open on his left knee. Keep Dilipa, crown, lamp, throne and pillars visually distinct, with a clear board gap between the king and lamp and open board around his head. Leave the top third plain dark board for titles and lower quarter plain dark board for captions. At the opening frame, the key pose and at least 70% of the essential chalk drawing are already visible and readable. Vertical 9:16, warm white, ochre and gold chalk, centered key pose, clear three-quarter puppet silhouette.",
+      "shot": "MS",
+      "move": "push",
+      "transition": "cut",
+      "accent": "ayodhya",
+      "seed": 19004
+    },
+    {
+      "narration": "निपुत्रिक भगीरथाने राज्य मंत्र्यांकडे देऊन, गंगेसाठी गोकर्ण गाठले.",
+      "keywords": [
+        "निपुत्रिक",
+        "गोकर्ण"
+      ],
+      "emphasis": "भगीरथ",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "A finished chalk-puppet illustration of a carved warm-sandstone palace terrace with square lotus-carved pillars and a low parapet; a distant row of snowy Himalayan peaks sits beyond the terrace. {bhagiratha}, the same tall lean Indian king with long dark matted locks, stands at centre-left in three-quarter side view facing right. He holds a simple gold crown in both hands before his chest, forearms held clearly away from his torso, in the key pose just before laying the crown on an empty sandstone throne with a warm red cushion on the right. Keep a visible open-board gap between his hands and the throne; his gaze passes the throne toward the far peaks. Separate the figure, crown, throne, parapet and pillars with open board around the movable silhouette. Leave the top third plain dark board for titles and lower quarter plain dark board for captions. At the opening frame, the key pose and at least 70% of the essential chalk drawing are already visible and readable. Vertical 9:16, warm chalkboard palette, centered visual focus, clear three-quarter puppet view with distinct limbs and held crown.",
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "dust",
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "seed": 19005
+    },
+    {
+      "narration": "हात उंचावून, मासातून एकदा खाऊन, पंचाग्नीत हजारो वर्षे तप केले.",
+      "keywords": [
+        "पंचाग्नीत",
+        "हजारो"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "rise",
+      "visual": "A finished chalk-puppet illustration of a bare rocky mountainside at Gokarna at night beneath a plain dark chalkboard sky. {bhagiratha}, tall and lean with long dark matted locks falling clear down his back, stands firmly on both feet in clean side view facing right, both arms raised straight overhead, palms open, exactly two arms and two empty hands, his body lean from long fasting. Five small separate orange-and-gold chalk fires are spaced in a wide ring around him, each flame isolated by open board and clear of his limbs. A thin warm golden crescent moon sits low on the right, below the title area. Keep the moon, hands, hair and every flame distinct from the body and rocky scenery. Leave the top third plain dark board for titles and lower quarter plain dark board for captions. At the opening frame, the key pose and at least 70% of the essential chalk drawing are already visible and readable. Vertical 9:16, warm chalkboard palette, clear side puppet silhouette, planted feet and open board around every movable element.",
+      "shot": "MS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "black",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 19006
+    },
+    {
+      "narration": "प्रसन्न ब्रह्मदेव देवांसह आले, वर माग म्हणाले.",
+      "keywords": [
+        "ब्रह्मदेव",
+        "वर"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "quote_src": "VR 1.42.15–16 (vulgate)",
+      "sfx": [
+        {
+          "name": "whoosh"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "At center, a small golden lotus emblem with a tight halo symbolizes Brahma arriving to offer a boon. {devas_light} appear as five tiny gold orbs beside it. {bhagiratha} stands at center-right, looking up, palms joined at chest. Five tiny ground embers form a short low arc. Keep the lotus smaller than Bhagiratha’s head and every detail within y=12–75%. Top 12% and bottom 25% are plain empty dark board for title and captions. Sparse warm chalk-puppet art, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 19007
+    },
+    {
+      "narration": "हात जोडून मागितले: गंगाजलाने पितरांची राख भिजो; स्वर्गी जावोत.",
+      "keywords": [
+        "राख",
+        "स्वर्गी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "quote_src": "VR 1.42.17–19 (vulgate)",
+      "sfx": [
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise",
+      "visual": "{bhagiratha} kneels at center-right, palms joined at chest. At center-left, a small golden lotus emblem with a tight halo symbolizes Brahma. A tiny dashed vision shows forefathers’ pale ash touched by a narrow ribbon of Ganga’s golden-white water, with a few small sparks rising heavenward. Keep the lotus smaller than Bhagiratha’s head and all details within y=12–75%. Top 12% and bottom 25% are plain empty dark board for title and captions. Sparse warm chalk-puppet art, vertical 9:16.",
+      "shot": "MS",
+      "move": "push",
+      "transition": "dust",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 19008
+    },
+    {
+      "narration": "वंशासाठी पुत्र मागितला; ब्रह्मदेव म्हणाले, तथास्तु.",
+      "keywords": [
+        "पुत्र",
+        "तथास्तु."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "quote_src": "VR 1.42.20–22 (vulgate)",
+      "sfx": [
+        {
+          "name": "bell"
+        },
+        {
+          "name": "conch"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "visual": "At center-left, a small golden lotus emblem with a tight halo symbolizes Brahma’s assent to {bhagiratha}’s request for a son and continuation of his line. {bhagiratha} stands center-right, head bowed, palms joined at chest. Five tiny ember points sit in a low ground arc. Keep the lotus smaller than his head and all details within y=12–75%. Top 12% and bottom 25% are plain empty dark board for title and captions. Sparse warm chalk-puppet art, vertical 9:16.",
+      "shot": "WS",
+      "move": "static",
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 19009
+    },
+    {
+      "narration": "पण गंगेचे कोसळणे पृथ्वी सोसणार नाही, शिवच तिला धरू शकतील.",
+      "keywords": [
+        "पृथ्वी",
+        "शिवच"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "quote_src": "VR 1.42.23–24 (vulgate)",
+      "sfx": [],
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari chalk lettering centered in the middle band; keep each line fully legible and balanced. Place the existing source credit in a smaller clear line beneath the verse. Leave generous plain dark board margins above and below the text block, with open spacing around every line. Vertical 9:16, restrained warm chalk, simple centered layout.",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "गङ्गायाः पतनं राजन्",
+        "पृथिवी न सहिष्यते।",
+        "तां वै धारयितुं राजन्",
+        "नान्यं पश्यामि शूलिनः॥"
+      ],
+      "source": "Valmiki Ramayana 1.42.24 (vulgate)",
+      "edition": "vulgate (sa.wikisource)"
+    },
+    {
+      "narration": "देवांसह ब्रह्मदेव स्वर्गी गेले. गंगेला धरू शकणारा एकमेव देव कोण?",
+      "keywords": [
+        "एकमेव",
+        "कोण?"
+      ],
+      "emphasis": "गंगेला धरू शकणारा एकमेव देव कोण?",
+      "pause": 0.18,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "visual": "Return to opening Gokarna framing: {bhagiratha} centered full-length on the raised rock, palms joined at chest, face lifted. A golden lotus symbol, smaller than his head, rises at center-left with a tight halo. {devas_light} are five tiny gold orbs beside it, symbolizing Brahma’s departure. Five separate ember points form the opening’s low shelf arc at y=58–66%. Keep the lotus, figure and orbs within y=12–75%; embers above the caption lane. Top 12% and bottom 25% plain empty dark title/caption board. Sparse warm chalk-puppet art, vertical 9:16.",
+      "shot": "WS",
+      "move": "pull",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 19011
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 0,
+    "devanagari": "",
+    "title": "पंचाग्नीतला राजा",
+    "series": "The Epic in Chalk",
+    "episode": "भाग 17",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.42.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "when Sagara had died (कालधर्मं गते), the people (प्रकृतीजनाः) chose the righteous Anshuman as king; pays off the Ep16 card"
+    },
+    {
+      "ref": "VR 1.42.2",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Anshuman was a very great king; his son was the renowned Dilipa"
+    },
+    {
+      "ref": "VR 1.42.3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "entrusting the kingdom to Dilipa (तस्मै राज्यं समादिश्य), he performed very fierce tapas (तपस्तेपे सुदारुणम्) on a lovely Himalayan peak; the verse gives no purpose for it"
+    },
+    {
+      "ref": "VR 1.42.4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "after his years of tapas in the ascetics' forest he attained heaven (स्वर्गं लेभे); the number varies: द्वात्रिंशच्छतसाहस्रं (sa.wikisource) / द्वात्रिंशच्च सहस्राणि (valmikiramayan.net); not narrated"
+    },
+    {
+      "ref": "VR 1.42.5–6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Dilipa, hearing of his grandfathers' killing, his mind struck by grief, reached no decision: how the descent of Ganga, how their water rite, how to deliver them"
+    },
+    {
+      "ref": "VR 1.42.7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "to him was born the most righteous son named Bhagiratha"
+    },
+    {
+      "ref": "VR 1.42.8–10",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Dilipa performed many sacrifices and ruled thirty thousand years; without reaching a decision about raising them, he died of illness (व्याधिना… कालधर्ममुपेयिवान्), went to Indra's world, having anointed Bhagiratha king (thirty thousand years and Indra's world not narrated, length)"
+    },
+    {
+      "ref": "VR 1.42.11–12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Bhagiratha, a righteous royal sage, was childless (अनपत्यः) and wished for offspring; entrusting the kingdom to his ministers, devoted to the descent of Ganga (गङ्गावतरणे रतः), he undertook long tapas at Gokarna"
+    },
+    {
+      "ref": "VR 1.42.13–14a",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "arms raised (ऊर्ध्वबाहुः), among five fires (पञ्चतपाः), eating once a month (मासाहारः), senses conquered; thousands of years passed in that fierce tapas"
+    },
+    {
+      "ref": "VR 1.42.14b–16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Brahma, well pleased, came with the hosts of gods and said: I am pleased with your tapas; choose a boon"
+    },
+    {
+      "ref": "VR 1.42.17–19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Bhagiratha, palms joined, said: if you are pleased, let all of Sagara's sons receive water from me; their ash wetted by Ganga's water, may all my great-grandfathers go to heaven for ever"
+    },
+    {
+      "ref": "VR 1.42.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "and I ask for offspring, so that our line, the line of the Ikshvakus, does not sink: let this be my other boon (एष मेऽस्तु वरः परः)"
+    },
+    {
+      "ref": "VR 1.42.21–22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Brahma replied: a great wish; so be it (एवं भवतु), blessings on you, furtherer of the Ikshvaku line"
+    },
+    {
+      "ref": "VR 1.42.23",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "this is Ganga, Himavat's eldest daughter; let Hara be engaged to hold her (not narrated as a separate line; Shiva named from 1.42.24)"
+    },
+    {
+      "ref": "VR 1.42.24",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the earth will not bear Ganga's fall; to hold her I see none but the trident-bearer (शूलिनः) (verse card)"
+    },
+    {
+      "ref": "VR 1.42.25",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "having spoken so to the king and addressed Ganga, the maker of worlds went to heaven with all the gods and the Maruts; the sarga ends"
+    },
+    {
+      "ref": "VR 1.43.1–3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Next-card label only: Bhagiratha worships for a year on the tip of his toe; Shiva, Uma's lord, promises to bear the mountain-king's daughter on his head (not narrated)"
+    },
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४२ (raw wikitext, accessed 2026-11-27)",
+    "https://www.valmikiramayan.net/utf8/baala/sarga42/balasans42.htm (live site returned HTTP 500 on 2026-11-27; read via https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga42/balasans42.htm, accessed 2026-11-27)",
+    "https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_४३ (Next-card label only, 1.43.1–3, accessed 2026-11-27)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+    "caption_font_index": 2,
+    "caption_size": 80,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "गंगेला धरू शकणारा एकमेव देव कोण?",
+  "next_card": "पुढे: शिवाचे वचन",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 46,
+      "finding": "F1",
+      "how": "Partly applied. The stake is in the first sentence (अपुत्राने आधी पितरांसाठी मागितले.) and the first reveal (Anshuman gives up the throne and wins heaven by tapas, scene 3) starts at about 6.6 s, inside the 8–10 s rule; the turn (Brahma's arrival, scene 7) starts at about 28.0 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default, and sarga 42 runs through three kings (Anshuman, Dilipa, Bhagiratha) to Brahma's boon and warning. Conflict noted: A1 prefers the 35 s shape; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. The hook (अपुत्राने आधी पितरांसाठी मागितले.) is 2.65 s by lint, under the 3.0 s limit and the 2.9 s aim (above the 2.2 s lint advisory, a warning only), written natively in Marathi as one full sentence with a finite verb (rewritten 2026-11-30; the earlier headline fragment broke the narration-style rule), with the stake (a childless king's first boon goes to the dead) in the first sentence. Frame 0 is Bhagiratha with arms raised among five fires, readable muted and at least 70% drawn at frame 0 (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 46,
+      "finding": "F12",
+      "how": "Partly applied. 53.35 s by lint, inside 35–55 s and under the owner's ceiling for mr (53.5 s), but not in the lower half. Conflict noted: A3 says aim for the lower half; the approved 2026-11-26 rule (45–55 s by default, from the Episodes 1–11 report) wins. Left out for length: Anshuman's years of tapas (1.42.4, numbers differ between the two sources), Dilipa's sacrifices, thirty thousand years and Indra's world (1.42.8, 10), Bhagiratha's conquered senses (1.42.13), Ganga as Himavat's eldest daughter (1.42.23), Brahma's address to Ganga and departure with the Maruts (1.42.25); scene 11 narrates his departure for heaven with the gods."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 46,
+      "finding": "F13",
+      "how": "Applied. The engagement question (गंगेला धरू शकणारा एकमेव देव कोण?) is the last spoken line and the on-screen title of scene 11; its answer, Shiva, is spoken in scene 10 (1.42.24, also on the verse card). The same question is offered for the pinned comment and the Instagram first comment, so shares/reach can be compared with Ep16."
+    }
+  ],
+  "estimated_seconds": 53.35
+}

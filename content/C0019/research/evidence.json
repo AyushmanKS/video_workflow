@@ -1,0 +1,818 @@
+{
+  "topic": "Bhagiratha's Tapas (Bala Kanda 1.42.1–25)",
+  "generated_at": "2026-11-27T15:27:35+0530",
+  "wikipedia_interest": {
+    "source": "Wikimedia REST pageviews (user agents, monthly)",
+    "en_title": "Bhagiratha",
+    "captured_at": "2026-11-27T15:27:38+0530",
+    "languages": {
+      "en": {
+        "title": "Bhagiratha",
+        "monthly": [
+          [
+            "202604",
+            3628
+          ],
+          [
+            "202605",
+            2924
+          ],
+          [
+            "202606",
+            2669
+          ],
+          [
+            "202607",
+            2436
+          ],
+          [
+            "202608",
+            2730
+          ],
+          [
+            "202609",
+            2607
+          ],
+          [
+            "202610",
+            2278
+          ]
+        ],
+        "last_month": 2278,
+        "change_vs_prior_avg": -0.2
+      },
+      "hi": {
+        "title": "भगीरथ",
+        "monthly": [
+          [
+            "202604",
+            75
+          ],
+          [
+            "202605",
+            65
+          ],
+          [
+            "202606",
+            56
+          ],
+          [
+            "202607",
+            91
+          ],
+          [
+            "202608",
+            98
+          ],
+          [
+            "202609",
+            88
+          ],
+          [
+            "202610",
+            56
+          ]
+        ],
+        "last_month": 56,
+        "change_vs_prior_avg": -0.29
+      },
+      "te": {
+        "title": "భగీరథుడు",
+        "monthly": [
+          [
+            "202604",
+            551
+          ],
+          [
+            "202605",
+            146
+          ],
+          [
+            "202606",
+            203
+          ],
+          [
+            "202607",
+            478
+          ],
+          [
+            "202608",
+            231
+          ],
+          [
+            "202609",
+            168
+          ],
+          [
+            "202610",
+            177
+          ]
+        ],
+        "last_month": 177,
+        "change_vs_prior_avg": -0.4
+      },
+      "mr": {
+        "title": null,
+        "note": "no article in this language Wikipedia"
+      }
+    }
+  },
+  "youtube_competition": {
+    "en": {
+      "source": "YouTube Data API search.list + videos.list",
+      "query": "Valmiki Ramayana Bala Kanda sarga 42 Bhagiratha tapas Ganga",
+      "region": "IN",
+      "language": "en",
+      "captured_at": "2026-11-27T15:27:32+0530",
+      "approx_total_results": 7,
+      "top_by_views": [
+        {
+          "id": "KuaTzwGY0A8",
+          "title": "Valmiki Ramayana – Bala Kanda – Sarga 42 – Brahma’s boon to Bhageeratha for Ganga’s descent.",
+          "channel": "Ramayana Parayana",
+          "published": "2022-07-05T05:14:55Z",
+          "language": "en",
+          "category": "People & Blogs",
+          "seconds": 524,
+          "views": 219,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "id": "KGmDn7p6318",
+          "title": "Bala Kanda — Sarga 43 | Shiva Catches Ganga in His Hair: How the River Came to Earth",
+          "channel": "Citakasa",
+          "published": "2026-11-25T03:37:16Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 369,
+          "views": 58,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "3bi4EKkL6sI",
+          "title": "Bala Kanda — Sarga 42 | Bhagiratha's 1000-Year Tapas: Why Only Shiva Can Hold Ganga",
+          "channel": "Citakasa",
+          "published": "2026-11-24T06:08:22Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 361,
+          "views": 26,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "-Q5TNQJNuaU",
+          "title": "Valmiki Ramayana Bala kanda - Saga 42",
+          "channel": "Spiritual Knowledge",
+          "published": "2026-11-18T22:30:31Z",
+          "language": "en",
+          "category": "Education",
+          "seconds": 586,
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "recent_30d": [
+        {
+          "id": "KGmDn7p6318",
+          "title": "Bala Kanda — Sarga 43 | Shiva Catches Ganga in His Hair: How the River Came to Earth",
+          "channel": "Citakasa",
+          "published": "2026-11-25T03:37:16Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 369,
+          "views": 58,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "3bi4EKkL6sI",
+          "title": "Bala Kanda — Sarga 42 | Bhagiratha's 1000-Year Tapas: Why Only Shiva Can Hold Ganga",
+          "channel": "Citakasa",
+          "published": "2026-11-24T06:08:22Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 361,
+          "views": 26,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "-Q5TNQJNuaU",
+          "title": "Valmiki Ramayana Bala kanda - Saga 42",
+          "channel": "Spiritual Knowledge",
+          "published": "2026-11-18T22:30:31Z",
+          "language": "en",
+          "category": "Education",
+          "seconds": 586,
+          "views": 2,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "summary": {
+        "top_median_views": 42,
+        "top_max_views": 219,
+        "share_shorts_in_top": 0.0,
+        "recent_30d_uploads_sampled": 3,
+        "recent_30d_median_views": 26,
+        "distinct_channels_top": 3
+      },
+      "quota_units": 202
+    },
+    "hi": {
+      "source": "YouTube Data API search.list + videos.list",
+      "query": "वाल्मीकि रामायण बालकाण्ड सर्ग 42 भगीरथ तपस्या गंगा",
+      "region": "IN",
+      "language": "hi",
+      "captured_at": "2026-11-27T15:27:33+0530",
+      "approx_total_results": 86,
+      "top_by_views": [
+        {
+          "id": "tafr91xU8Kk",
+          "title": "भागीरथ ने कैसे लाईं गंगा को धरती पर | हज़ार साल का संकल्प 🙏",
+          "channel": "Ancient Dharma",
+          "published": "2026-06-23T04:37:43Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 153,
+          "views": 5698,
+          "likes": 191,
+          "comments": 4
+        },
+        {
+          "id": "vymuvzzh9Xk",
+          "title": "रामायण। बालकांड। सर्ग 42। अंशुमान और भगीरथ की गंगा अवतरण के लिए तपस्या।",
+          "channel": "सनातन धर्म ज्ञान",
+          "published": "2024-12-14T22:30:05Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 314,
+          "views": 731,
+          "likes": null,
+          "comments": 4
+        },
+        {
+          "id": "z-OL95GnR24",
+          "title": "गंगा जी शिव जी की जटा में कैसे आईं?",
+          "channel": "MysteryDecodedHQ",
+          "published": "2026-08-07T06:30:27Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 161,
+          "views": 706,
+          "likes": 29,
+          "comments": 0
+        },
+        {
+          "id": "dOLjP_lLmj4",
+          "title": "Ganga seedhe girti to dharti toot jaati! Bhagirath aur Shiv ki kahani",
+          "channel": "The Sanatan Dharma",
+          "published": "2026-11-21T13:32:58Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 51,
+          "views": 866,
+          "likes": null,
+          "comments": 0
+        },
+        {
+          "id": "M1H0XwFxv5E",
+          "title": "महादेव ने गंगा के भयंकर वेग को जटाओं में रोक दिया! 😱 | गंगाधर महादेव का रहस्य 🔱 #shorts",
+          "channel": "Mythic Yatra ",
+          "published": "2026-11-24T11:40:15Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 71,
+          "views": 509,
+          "likes": 9,
+          "comments": 1
+        },
+        {
+          "id": "OcU1zuspyLI",
+          "title": "सावन कथा - जब माँ गंगा को अपनी जटाओं में रोक लिया महादेव ने! 😱 | गंगा अवतरण की अद्भुत कथा",
+          "channel": "Bhakti Varta",
+          "published": "2026-08-01T01:30:35Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 150,
+          "views": 332,
+          "likes": 19,
+          "comments": 1
+        },
+        {
+          "id": "WK5hP0Y4VnI",
+          "title": "गंगा को शिव ने जटाओं में रोक लिया! 🙏 भगीरथ की तपस्या",
+          "channel": "Viral AI Hub",
+          "published": "2026-09-29T13:47:50Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 55,
+          "views": 323,
+          "likes": 15,
+          "comments": 0
+        },
+        {
+          "id": "p8hMkcbnHFE",
+          "title": "भगवान शिव ने गंगा जी को अपनी जटाओं में क्यों रोका था? 😱 #Shorts #youtubeshorts #devotional",
+          "channel": "Mantra Mahima",
+          "published": "2026-10-26T14:54:28Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 51,
+          "views": 253,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "FrFEX3_sBIM",
+          "title": "महालया अमावस्या की पावन कथा |🙏 माँ गंगा का अवतरण | राजा भगीरथ | और पितरों का महत्व | Pitru Paksha | ",
+          "channel": "EPS 360",
+          "published": "2026-10-12T07:14:58Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 538,
+          "views": 78,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "id": "a-P8aApgt5o",
+          "title": "श्रीमद्वाल्मीकीय रामायण: बालकाण्ड:सर्ग 38 से 44 # गंगावतरण के उपाख्यान की महिमा# आवाज़: मंजु",
+          "channel": "Ishwar Aradhana",
+          "published": "2022-09-21T01:30:12Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 2408,
+          "views": 57,
+          "likes": 13,
+          "comments": 1
+        },
+        {
+          "id": "VWnLs2rydpc",
+          "title": "भगीरथ की तपस्या से धरती पर कैसे आईं माँ गंगा? | भगवान शिव ने जटाओं में रोकी गंगा | रामायण कथा",
+          "channel": "VC Digital Labs",
+          "published": "2026-11-24T01:08:57Z",
+          "language": "hi",
+          "category": "Film & Animation",
+          "seconds": 146,
+          "views": 92,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "id": "gnNsX3R8hko",
+          "title": "गंगा को लाने भगीरथ ने कौन से स्थान पर तपस्या किये थे? Balkaand Sarg 42 // बालकाण्ड सर्ग42",
+          "channel": "HinduSanatanDharam01",
+          "published": "2025-03-10T03:07:13Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 394,
+          "views": 47,
+          "likes": 2,
+          "comments": 2
+        },
+        {
+          "id": "rfIJwc4GG-I",
+          "title": "गंगा (GANGA) को शिव(SHIV) ने जटाओं में क्यों रोका? | वाल्मीकि रामायण की कथा का गहरा अर्थ",
+          "channel": "GENEE BRAIN",
+          "published": "2026-08-30T00:30:37Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 346,
+          "views": 46,
+          "likes": 3,
+          "comments": 1
+        },
+        {
+          "id": "jY-CQZA-DV0",
+          "title": "तप और संकल्प से माँ गंगा धरती पर कैसे आईं? | महादेव की जटाओं में माँ गंगा",
+          "channel": "Great Learnings",
+          "published": "2026-11-13T02:06:31Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 295,
+          "views": 61,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "HbLZ6ikLqU8",
+          "title": "शिव की जटाओं में गंगा क्यों? 🔱",
+          "channel": "yes-sir",
+          "published": "2026-09-25T18:50:50Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 79,
+          "views": 96,
+          "likes": 5,
+          "comments": 0
+        },
+        {
+          "id": "FVshZlKQRq8",
+          "title": "श्रीमद् वाल्मीकि रामायण बालकाण्ड सर्ग 42 | भगीरथ की तपस्या और गंगा अवतरण की शुरुआत | सम्पूर्ण कथा",
+          "channel": "Life lessons from bhagawad Geeta{भगवद् गीता}",
+          "published": "2026-09-19T15:42:40Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 619,
+          "views": 70,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "id": "hj0-F2yRFw8",
+          "title": "वाल्मीकि रामायण, बालकांड, 42 और 43 सर्ग",
+          "channel": "SitaRam Hanuman",
+          "published": "2022-02-18T18:44:22Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 1257,
+          "views": 27,
+          "likes": 7,
+          "comments": 1
+        },
+        {
+          "id": "iWOlOGLCh80",
+          "title": "🙏महालया अमावस्या की पावन कथा  | माँ गंगा का अवतरण,| राजा भगीरथ और पितरों का महत्व | Pitru Paksha |",
+          "channel": "AstroTech Market Prediction ",
+          "published": "2026-10-12T07:29:20Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 538,
+          "views": 18,
+          "likes": 2,
+          "comments": 1
+        },
+        {
+          "id": "D8j4op5d2ws",
+          "title": "वाल्मीकि रामायण - बालकांड, सर्ग - 42",
+          "channel": "Mavagastya",
+          "published": "2026-09-11T01:50:04Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 281,
+          "views": 14,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "IzSX5PVfNfM",
+          "title": "Ganga Dharti Par Kaise Aayi? | Bhagirath Ki Tapasya Ka Rahasya | Day 5",
+          "channel": "Antim Rahasya",
+          "published": "2026-11-03T13:30:20Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 90,
+          "views": 18,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "QoRSccc53-c",
+          "title": "गंगा महादेव की जटाओं में कैसे आईं? 🔱 | भगीरथ की अद्भुत कथा | Har Har Mahadev #Shorts #spiritualindia",
+          "channel": "Sahas live ",
+          "published": "2026-08-09T13:30:06Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 88,
+          "views": 15,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "kI8_czXk584",
+          "title": "स्वर्गातून गंगा उतरली — शिवाच्या जटांमध्ये सामावली! भगीरथाची तपस्या! #Shorts",
+          "channel": "Viral AI Hub",
+          "published": "2026-11-08T04:03:58Z",
+          "language": "mr",
+          "category": "People & Blogs",
+          "seconds": 66,
+          "views": 9,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "id": "kw0GeYEi1zM",
+          "title": "स्वर्ग से गंगा उतरी — शिव की जटाओं में समा गई! भगीरथ की तपस्या! #Shorts",
+          "channel": "Viral AI Hub",
+          "published": "2026-11-08T04:01:16Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 66,
+          "views": 13,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "id": "8FruVlMu71w",
+          "title": "भगीरथ और गंगा अवतरण की कहानी | गंगा धरती पर कैसे आई | Bhagirath Ganga Story for Kids #Shorts",
+          "channel": "Shahi Sugandhalay",
+          "published": "2026-11-24T15:30:39Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 86,
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "recent_30d": [
+        {
+          "id": "8FruVlMu71w",
+          "title": "भगीरथ और गंगा अवतरण की कहानी | गंगा धरती पर कैसे आई | Bhagirath Ganga Story for Kids #Shorts",
+          "channel": "Shahi Sugandhalay",
+          "published": "2026-11-24T15:30:39Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 86,
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "M1H0XwFxv5E",
+          "title": "महादेव ने गंगा के भयंकर वेग को जटाओं में रोक दिया! 😱 | गंगाधर महादेव का रहस्य 🔱 #shorts",
+          "channel": "Mythic Yatra ",
+          "published": "2026-11-24T11:40:15Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 71,
+          "views": 509,
+          "likes": 9,
+          "comments": 1
+        },
+        {
+          "id": "VWnLs2rydpc",
+          "title": "भगीरथ की तपस्या से धरती पर कैसे आईं माँ गंगा? | भगवान शिव ने जटाओं में रोकी गंगा | रामायण कथा",
+          "channel": "VC Digital Labs",
+          "published": "2026-11-24T01:08:57Z",
+          "language": "hi",
+          "category": "Film & Animation",
+          "seconds": 146,
+          "views": 92,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "id": "dOLjP_lLmj4",
+          "title": "Ganga seedhe girti to dharti toot jaati! Bhagirath aur Shiv ki kahani",
+          "channel": "The Sanatan Dharma",
+          "published": "2026-11-21T13:32:58Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 51,
+          "views": 866,
+          "likes": null,
+          "comments": 0
+        },
+        {
+          "id": "jY-CQZA-DV0",
+          "title": "तप और संकल्प से माँ गंगा धरती पर कैसे आईं? | महादेव की जटाओं में माँ गंगा",
+          "channel": "Great Learnings",
+          "published": "2026-11-13T02:06:31Z",
+          "language": "hi",
+          "category": "Entertainment",
+          "seconds": 295,
+          "views": 61,
+          "likes": 1,
+          "comments": 1
+        },
+        {
+          "id": "kI8_czXk584",
+          "title": "स्वर्गातून गंगा उतरली — शिवाच्या जटांमध्ये सामावली! भगीरथाची तपस्या! #Shorts",
+          "channel": "Viral AI Hub",
+          "published": "2026-11-08T04:03:58Z",
+          "language": "mr",
+          "category": "People & Blogs",
+          "seconds": 66,
+          "views": 9,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "id": "kw0GeYEi1zM",
+          "title": "स्वर्ग से गंगा उतरी — शिव की जटाओं में समा गई! भगीरथ की तपस्या! #Shorts",
+          "channel": "Viral AI Hub",
+          "published": "2026-11-08T04:01:16Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 66,
+          "views": 13,
+          "likes": 0,
+          "comments": 1
+        },
+        {
+          "id": "IzSX5PVfNfM",
+          "title": "Ganga Dharti Par Kaise Aayi? | Bhagirath Ki Tapasya Ka Rahasya | Day 5",
+          "channel": "Antim Rahasya",
+          "published": "2026-11-03T13:30:20Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 90,
+          "views": 18,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "summary": {
+        "top_median_views": 65,
+        "top_max_views": 5698,
+        "share_shorts_in_top": 0.58,
+        "recent_30d_uploads_sampled": 8,
+        "recent_30d_median_views": 39,
+        "distinct_channels_top": 22
+      },
+      "quota_units": 202
+    },
+    "te": {
+      "source": "YouTube Data API search.list + videos.list",
+      "query": "వాల్మీకి రామాయణం బాలకాండ సర్గ 42 భగీరథ తపస్సు గంగ",
+      "region": "IN",
+      "language": "te",
+      "captured_at": "2026-11-27T15:27:34+0530",
+      "approx_total_results": 3,
+      "top_by_views": [],
+      "recent_30d": [],
+      "summary": {
+        "top_median_views": 0,
+        "top_max_views": 0,
+        "share_shorts_in_top": 0,
+        "recent_30d_uploads_sampled": 0,
+        "recent_30d_median_views": 0,
+        "distinct_channels_top": 0
+      },
+      "quota_units": 202
+    },
+    "mr": {
+      "source": "YouTube Data API search.list + videos.list",
+      "query": "वाल्मीकि रामायण बालकांड सर्ग ४२ भगीरथ तपस्या गंगा",
+      "region": "IN",
+      "language": "mr",
+      "captured_at": "2026-11-27T15:27:35+0530",
+      "approx_total_results": 111,
+      "top_by_views": [
+        {
+          "id": "vymuvzzh9Xk",
+          "title": "रामायण। बालकांड। सर्ग 42। अंशुमान और भगीरथ की गंगा अवतरण के लिए तपस्या।",
+          "channel": "सनातन धर्म ज्ञान",
+          "published": "2024-12-14T22:30:05Z",
+          "language": "hi",
+          "category": "Education",
+          "seconds": 314,
+          "views": 731,
+          "likes": null,
+          "comments": 4
+        },
+        {
+          "id": "M1H0XwFxv5E",
+          "title": "महादेव ने गंगा के भयंकर वेग को जटाओं में रोक दिया! 😱 | गंगाधर महादेव का रहस्य 🔱 #shorts",
+          "channel": "Mythic Yatra ",
+          "published": "2026-11-24T11:40:15Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 71,
+          "views": 509,
+          "likes": 9,
+          "comments": 1
+        },
+        {
+          "id": "TZCmK3kYm6I",
+          "title": "अंशुमान और भगीरथ की गंगा को पृथ्वी पर लाने  के लिए तपस्या  |Sarg:41-42| Valmiki Ramayan | Balkand",
+          "channel": "Rashtravadi Sanatan Bharat Kathayein",
+          "published": "2024-10-27T12:30:06Z",
+          "language": "en-US",
+          "category": "Entertainment",
+          "seconds": 858,
+          "views": 237,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "id": "gnNsX3R8hko",
+          "title": "गंगा को लाने भगीरथ ने कौन से स्थान पर तपस्या किये थे? Balkaand Sarg 42 // बालकाण्ड सर्ग42",
+          "channel": "HinduSanatanDharam01",
+          "published": "2025-03-10T03:07:13Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 394,
+          "views": 47,
+          "likes": 2,
+          "comments": 2
+        },
+        {
+          "id": "FVshZlKQRq8",
+          "title": "श्रीमद् वाल्मीकि रामायण बालकाण्ड सर्ग 42 | भगीरथ की तपस्या और गंगा अवतरण की शुरुआत | सम्पूर्ण कथा",
+          "channel": "Life lessons from bhagawad Geeta{भगवद् गीता}",
+          "published": "2026-09-19T15:42:40Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 619,
+          "views": 70,
+          "likes": 2,
+          "comments": 0
+        },
+        {
+          "id": "hj0-F2yRFw8",
+          "title": "वाल्मीकि रामायण, बालकांड, 42 और 43 सर्ग",
+          "channel": "SitaRam Hanuman",
+          "published": "2022-02-18T18:44:22Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 1257,
+          "views": 27,
+          "likes": 7,
+          "comments": 1
+        },
+        {
+          "id": "D8j4op5d2ws",
+          "title": "वाल्मीकि रामायण - बालकांड, सर्ग - 42",
+          "channel": "Mavagastya",
+          "published": "2026-09-11T01:50:04Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 281,
+          "views": 14,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "id": "skicCmtREN4",
+          "title": "गंगा स्वर्ग से पृथ्वी पर कैसे उतरीं? | #Anushthan",
+          "channel": "अनुष्ठान",
+          "published": "2026-11-01T07:39:30Z",
+          "language": "hi",
+          "category": "19",
+          "seconds": 61,
+          "views": 9,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "recent_30d": [
+        {
+          "id": "M1H0XwFxv5E",
+          "title": "महादेव ने गंगा के भयंकर वेग को जटाओं में रोक दिया! 😱 | गंगाधर महादेव का रहस्य 🔱 #shorts",
+          "channel": "Mythic Yatra ",
+          "published": "2026-11-24T11:40:15Z",
+          "language": "hi",
+          "category": "People & Blogs",
+          "seconds": 71,
+          "views": 509,
+          "likes": 9,
+          "comments": 1
+        },
+        {
+          "id": "skicCmtREN4",
+          "title": "गंगा स्वर्ग से पृथ्वी पर कैसे उतरीं? | #Anushthan",
+          "channel": "अनुष्ठान",
+          "published": "2026-11-01T07:39:30Z",
+          "language": "hi",
+          "category": "19",
+          "seconds": 61,
+          "views": 9,
+          "likes": 0,
+          "comments": 0
+        }
+      ],
+      "summary": {
+        "top_median_views": 58,
+        "top_max_views": 731,
+        "share_shorts_in_top": 0.25,
+        "recent_30d_uploads_sampled": 2,
+        "recent_30d_median_views": 259,
+        "distinct_channels_top": 8
+      },
+      "quota_units": 202
+    }
+  },
+  "search_suggestions": {
+    "en": {
+      "source": "Google autocomplete (YouTube, unofficial endpoint; may change)",
+      "query": "Valmiki Ramayana Bala Kanda sarga 42 Bhagiratha tapas Ganga",
+      "lang": "en",
+      "suggestions": []
+    },
+    "hi": {
+      "source": "Google autocomplete (YouTube, unofficial endpoint; may change)",
+      "query": "वाल्मीकि रामायण बालकाण्ड सर्ग 42 भगीरथ तपस्या गंगा",
+      "lang": "hi",
+      "suggestions": []
+    },
+    "te": {
+      "source": "Google autocomplete (YouTube, unofficial endpoint; may change)",
+      "query": "వాల్మీకి రామాయణం బాలకాండ సర్గ 42 భగీరథ తపస్సు గంగ",
+      "lang": "te",
+      "suggestions": []
+    },
+    "mr": {
+      "source": "Google autocomplete (YouTube, unofficial endpoint; may change)",
+      "query": "वाल्मीकि रामायण बालकांड सर्ग ४२ भगीरथ तपस्या गंगा",
+      "lang": "mr",
+      "suggestions": []
+    }
+  }
+}

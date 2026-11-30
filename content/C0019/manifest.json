@@ -1,0 +1,865 @@
+{
+  "id": "C0019",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 17,
+  "topic": "Bhagiratha's Tapas (Bala Kanda 1.42.1–25)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "research": {
+      "status": "done",
+      "at": "2026-11-27T15:27:39+0530"
+    },
+    "strategy": {
+      "status": "done",
+      "at": "2026-11-27T15:28:54+0530",
+      "note": "Episode strategy reconciled with existing scripts and evidence"
+    },
+    "script:en": {
+      "status": "done",
+      "at": "2026-11-27T15:48:46+0530",
+      "note": "Story QA 96/100; lint warn only; G1 ready"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-11-27T15:48:47+0530",
+      "note": "Story QA 95/100; lint warn only; G1 ready"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-11-27T15:48:47+0530",
+      "note": "Scene 11 fix applied; lint warn only; native review pending"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-11-27T15:48:47+0530",
+      "note": "Scene 11 fix applied; lint warn only; native review pending"
+    },
+    "gate:script": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-11-30T20:54:28+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep17 scripts in chat",
+          "sha256": "90809bf2c574e0970fbf05a917c31eb1543058cafb5a0d13ef21813a9caabf3a",
+          "file": "content/C0019/en/script.json"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-30T20:54:28+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep17 scripts in chat",
+          "sha256": "e3379ee444ee906fac3b60ae1ac82f14e1452a8e9d966196da0478bf9676ffe7",
+          "file": "content/C0019/hi/script.json"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-11-30T20:54:28+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep17 scripts in chat",
+          "sha256": "cb50341e0354a51678989f7ba5c96933570d0115ce9daf966fa001990d54403f",
+          "file": "content/C0019/te/script.json"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-30T20:54:28+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner approved Ep17 scripts in chat",
+          "sha256": "8d313a89bfb2a4035ca4577e25d025ad7d61147e7088dcc1069d2adda67c21f6",
+          "file": "content/C0019/mr/script.json"
+        }
+      },
+      "history": [
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T15:59:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts in chat",
+          "sha256": "ee92ed9d741da67704f077882bb964e6278b5cd1ddd279896070c32012ea0345",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T15:59:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts in chat",
+          "sha256": "e32f4b04297cf858a45b3f274945028d91a67bb0ac30d7ce62c95de87ca15092",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T15:59:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts in chat",
+          "sha256": "d19054bf1d8e5e76b5d3d1f32b187a26ce25de8e47a62ce8c3b5a60d95a30b2a",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T15:59:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts in chat",
+          "sha256": "707dc87544b562950b09bdb6ccb2555735337adc2eeb1dfbcfb3f1e9b683c8e8",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T16:54:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts with corrected opening visual",
+          "sha256": "43c477481facce9ec3fb4c673a7352b690f4ad903e7efe2f8a95020eec978941",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T16:54:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts with corrected opening visual",
+          "sha256": "a825fbc37c574ce76c89a9b1d678914c1d116aa681c29cba5b0160b946bd89c2",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T16:54:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts with corrected opening visual",
+          "sha256": "fb0fdc61339ce3ca4adcf06148c6c6c35cd1f5f8eaaafc7d2877e04fe0251382",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T16:54:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 scripts with corrected opening visual",
+          "sha256": "492c61440e32723c95a7c7fe6c3c98013ed8a6df6e2780d85014c47e6f3bc2a5",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T16:59:16+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 five-flame opening prompt",
+          "sha256": "6d185d9df5ad1332585e3c836f2329894fbfdbfb74a96883960be1c1b96cb573",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T16:59:16+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 five-flame opening prompt",
+          "sha256": "af33f72d3fb7502c884026275295775c09239af4bf577a490b2ebbc9f5fc127f",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T16:59:16+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 five-flame opening prompt",
+          "sha256": "8a23cb999bf622f910e3b94e666172cb8b3b00bf3049210b1e1d3e3c93cd835c",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T16:59:16+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 five-flame opening prompt",
+          "sha256": "3b13cce8c923ac7cd421cb55a94ac4cd1ec85fcbc7c045392ad93388091c052b",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T17:02:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 shortened opening prompt",
+          "sha256": "86beb697a1ab52c2f9662e9099a7e5acfcc0c3654d7b89c8031dc39c6cf07642",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T17:02:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 shortened opening prompt",
+          "sha256": "f36c0f69522243f4be6419c70d486cd4316b5ab27d0eb6a8e1433a2f38735bc9",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T17:02:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 shortened opening prompt",
+          "sha256": "2208b779f44b69cd37bfa73b963724a6848453ba68772693822a86d5e786a56f",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T17:02:53+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 shortened opening prompt",
+          "sha256": "da5629c8258bdce1fda076d37bc490378c1aa2cc771fdfa41397b236b2a735a5",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T17:10:49+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised opening prompt",
+          "sha256": "4631910ccba989eaa0aa6d7197b9c28104af74b068583ccf68c953e777dc2df1",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T17:10:49+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised opening prompt",
+          "sha256": "7a1f0e1671e3ef99fdd4f57b072e06dcafaf185217a3f96c21d55d5458ff3869",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T17:10:49+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised opening prompt",
+          "sha256": "c88f2bfadd34865b0ddd24c51844f3913c10a5e1ff7ce675d7df77659e168a47",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T17:10:49+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised opening prompt",
+          "sha256": "e28f964c41b9601ca4be99a52357956f14ab0e86e6a30f2eefcbdeaf441ce3b5",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T17:15:23+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 seed 19017 retry",
+          "sha256": "61717777f27a7315646b0b229a2ba21db3f30686d45921ed00ef9c50776e84ee",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T17:15:23+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 seed 19017 retry",
+          "sha256": "a9ffb1bd204c2b39fbd3d6d82343382b056d008aba9b8c1b061d8d17abbfa11a",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T17:15:23+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 seed 19017 retry",
+          "sha256": "fd99ff6770e052712689fa0ef47921900985ee9e996094e4262d58a01e8d45d4",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T17:15:23+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 seed 19017 retry",
+          "sha256": "03391fffeef3537d303ba4749cc05df05751972a4a1651568f3c0ca90f80bf06",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T17:19:43+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 new side-profile opening composition",
+          "sha256": "9411ce76dfd3603cb21d1d75dab6735c3ca37194bf129f8f82c6e259708de936",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T17:19:43+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 new side-profile opening composition",
+          "sha256": "a690e1a6642db6723b9e546de0cf178b4f7f309cebce3a08753f32ef3a8649c4",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T17:19:43+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 new side-profile opening composition",
+          "sha256": "db4f31b8e0b4545105cfb401c556e701d9f96dd74a458a09a1542fcff0f1d310",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T17:19:43+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 new side-profile opening composition",
+          "sha256": "de0b828de53fec5f23d85788954e9dfed8f172e1993e52d9b91aa9568d0fb160",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T17:24:52+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 freestanding-fire opening prompt",
+          "sha256": "e674c888f7b8db5c1eb542a4bf355a8c7443c753c0ff877b50fc5e4d4b61fd39",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T17:24:52+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 freestanding-fire opening prompt",
+          "sha256": "473201010f705bce7ae619801b4f0cc586b98b71fa63d30eee3f1de871095f57",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T17:24:52+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 freestanding-fire opening prompt",
+          "sha256": "ddf04434f9d7255521f227cd42f1e683ce4eee2b0a7016774a9c765f90d6748d",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T17:24:52+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 freestanding-fire opening prompt",
+          "sha256": "95b5ec82ba039d84686678a4c8140bd6a82291238e7975a86953e661fe8b99b8",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-27T21:11:29+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised hooks, Telugu length, and safe-zone prompts",
+          "sha256": "03599f72b46fbf5bebf500791923c90157466071339c35176d51bb7255aa3953",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-27T21:11:29+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised hooks, Telugu length, and safe-zone prompts",
+          "sha256": "d7d728d4e1860d21d6da048c0edbd909ddb287143f0ae9999f00cb26eb208a9b",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-27T21:11:29+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised hooks, Telugu length, and safe-zone prompts",
+          "sha256": "62b514eb3aa7e751317ddef6dcc4c5e5337100f769df777732c2db8cbedda11f",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-27T21:11:29+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised hooks, Telugu length, and safe-zone prompts",
+          "sha256": "4163df8aa0f770b4fa21c97dbd4ac9e4e13b3b1da1c901dd4636241490aefacc",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-28T11:47:47+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 final low-fire and safe-zone prompt revision",
+          "sha256": "89d4b1783adb7d76ed49f038c4c3741ac4184f48060a8128fba8538099df1397",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-28T11:47:47+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 final low-fire and safe-zone prompt revision",
+          "sha256": "73173468604f2a936c9f2667631b6938fb80e0b168ba1c740d69ce8f574810ba",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-28T11:47:47+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 final low-fire and safe-zone prompt revision",
+          "sha256": "34aa5a5cb579dbce44a0f414d0cee4c273e952eceb991c96addd8bd08b443f17",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-28T11:47:47+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 final low-fire and safe-zone prompt revision",
+          "sha256": "0d82d5ccfd2a546f415a3ea1294a4371e67a6d157224bf6b663aef13992888d1",
+          "file": "content/C0019/mr/script.json"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-28T12:23:19+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised prompts for current hashes",
+          "sha256": "8a038992fea30a046ff94d5799320e04f0c5a547dd6cc4ab264b18f7af865efb",
+          "file": "content/C0019/en/script.json"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-28T12:23:19+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised prompts for current hashes",
+          "sha256": "b1536a2e2f48487268481cd1163d471ce7f3186a8a8f514ea08c36b69ef88ffa",
+          "file": "content/C0019/hi/script.json"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-28T12:23:19+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised prompts for current hashes",
+          "sha256": "2ccddbbc7e8c8cfbc4a248ca609ab3ddd1b52a46f842206c936cf83239c3ffc9",
+          "file": "content/C0019/te/script.json"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-28T12:23:19+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 17 revised prompts for current hashes",
+          "sha256": "2e7f87ceb7395781842ef058e95f55ccb13ffd8e73627fe78dc21f6f045047cd",
+          "file": "content/C0019/mr/script.json"
+        }
+      ],
+      "at": "2026-11-30T20:54:28+0530",
+      "note": "owner approved Ep17 scripts in chat"
+    },
+    "voice:en": {
+      "status": "done",
+      "at": "2026-11-30T20:55:03+0530"
+    },
+    "voice:hi": {
+      "status": "done",
+      "at": "2026-11-30T20:56:10+0530"
+    },
+    "voice_qa:en": {
+      "status": "done",
+      "at": "2026-11-30T20:55:19+0530",
+      "note": "warn (report #253)"
+    },
+    "voice_qa:hi": {
+      "status": "done",
+      "at": "2026-11-30T21:22:51+0530",
+      "note": "warn (report #257)"
+    },
+    "voice:te": {
+      "status": "done",
+      "at": "2026-11-30T21:05:14+0530"
+    },
+    "voice_qa:te": {
+      "status": "done",
+      "at": "2026-11-30T21:23:07+0530",
+      "note": "warn (report #258)"
+    },
+    "voice:mr": {
+      "status": "done",
+      "at": "2026-11-30T21:20:09+0530"
+    },
+    "voice_qa:mr": {
+      "status": "done",
+      "at": "2026-11-30T21:21:33+0530",
+      "note": "warn (report #256)"
+    },
+    "images:en": {
+      "status": "done",
+      "at": "2026-11-30T21:40:58+0530"
+    },
+    "render:en": {
+      "status": "done",
+      "at": "2026-11-30T21:45:12+0530"
+    },
+    "render:hi": {
+      "status": "done",
+      "at": "2026-11-30T21:57:38+0530"
+    },
+    "render:te": {
+      "status": "done",
+      "at": "2026-11-30T22:10:18+0530"
+    },
+    "render:mr": {
+      "status": "done",
+      "at": "2026-11-30T22:23:58+0530"
+    },
+    "video_qa:en": {
+      "status": "done",
+      "at": "2026-11-30T21:45:20+0530",
+      "note": "warn (report #259)"
+    },
+    "video_qa:hi": {
+      "status": "done",
+      "at": "2026-11-30T21:57:46+0530",
+      "note": "warn (report #260)"
+    },
+    "video_qa:te": {
+      "status": "done",
+      "at": "2026-11-30T22:10:26+0530",
+      "note": "warn (report #261)"
+    },
+    "video_qa:mr": {
+      "status": "done",
+      "at": "2026-11-30T22:24:09+0530",
+      "note": "warn (report #262)"
+    },
+    "images:hi": {
+      "status": "done",
+      "at": "2026-11-30T21:46:41+0530"
+    },
+    "images:te": {
+      "status": "done",
+      "at": "2026-11-30T21:58:59+0530"
+    },
+    "images:mr": {
+      "status": "done",
+      "at": "2026-11-30T22:11:37+0530"
+    },
+    "schedule:te": {
+      "status": "done",
+      "at": "2026-11-30T22:27:45+0530",
+      "note": "20:30 2026-12-01T20:30:00+05:30"
+    },
+    "schedule:mr": {
+      "status": "done",
+      "at": "2026-11-30T22:27:45+0530",
+      "note": "12:30 2026-12-01T12:30:00+05:30"
+    },
+    "schedule:hi": {
+      "status": "done",
+      "at": "2026-11-30T22:27:45+0530",
+      "note": "18:30 2026-12-01T18:30:00+05:30"
+    },
+    "schedule:en": {
+      "status": "done",
+      "at": "2026-11-30T22:27:45+0530",
+      "note": "18:30 2026-12-01T18:30:00+05:30"
+    },
+    "gate:final": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:21+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep17 videos",
+          "sha256": "730beaab48b03c54aacafeaa41549ef864a06d184189447125e86a89e7ad49b1",
+          "file": "content/C0019/en/C0019-en.mp4",
+          "qa_report_id": 259
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep17 videos",
+          "sha256": "b686b92117e88627eac6022f7348e5f143be5e84f1a061f3b634538571d96ef7",
+          "file": "content/C0019/hi/C0019-hi.mp4",
+          "qa_report_id": 260
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep17 videos",
+          "sha256": "e160f5a7f7a9cf65d596d28c90fdedd2488347a27b658ec275e67364073ac66b",
+          "file": "content/C0019/te/C0019-te.mp4",
+          "qa_report_id": 261
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner watched and approved the Ep17 videos",
+          "sha256": "3599bb8820265ea280497439faa40ad8a174a4ffc8c51aba31110c8e98ee2f5d",
+          "file": "content/C0019/mr/C0019-mr.mp4",
+          "qa_report_id": 262
+        }
+      },
+      "history": [],
+      "at": "2026-11-30T22:28:22+0530",
+      "note": "owner watched and approved the Ep17 videos"
+    },
+    "gate:publish:youtube": {
+      "status": "approved",
+      "langs": [
+        "te",
+        "mr",
+        "hi",
+        "en"
+      ],
+      "entries": {
+        "te": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "youtube",
+          "time": "2026-12-01T18:30:00+05:30",
+          "video": "content/C0019/te/C0019-te.mp4",
+          "video_sha256": "e160f5a7f7a9cf65d596d28c90fdedd2488347a27b658ec275e67364073ac66b",
+          "meta": "content/C0019/te/publish.json",
+          "meta_sha256": "9777531735ed129fe4bcdd9a9825a944f6c69479324f4125b7c2ac5ebd064e54",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "youtube",
+          "time": "2026-12-01T19:00:00+05:30",
+          "video": "content/C0019/mr/C0019-mr.mp4",
+          "video_sha256": "3599bb8820265ea280497439faa40ad8a174a4ffc8c51aba31110c8e98ee2f5d",
+          "meta": "content/C0019/mr/publish.json",
+          "meta_sha256": "277a2bdaa8b815b9ca2867b9507ab30705d58e7e127ae793deb3784a49174716",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "youtube",
+          "time": "2026-12-01T20:30:00+05:30",
+          "video": "content/C0019/hi/C0019-hi.mp4",
+          "video_sha256": "b686b92117e88627eac6022f7348e5f143be5e84f1a061f3b634538571d96ef7",
+          "meta": "content/C0019/hi/publish.json",
+          "meta_sha256": "8b94bc5e4a9f878b7797c0275ade04d35d2e343fc905466677bb891c15ba6ac6",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "en": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "youtube",
+          "time": "2026-12-01T21:30:00+05:30",
+          "video": "content/C0019/en/C0019-en.mp4",
+          "video_sha256": "730beaab48b03c54aacafeaa41549ef864a06d184189447125e86a89e7ad49b1",
+          "meta": "content/C0019/en/publish.json",
+          "meta_sha256": "2293b62009c159f5cca8d1a617dc34e4799f6f4b6fce0c96466d6ce98cacea67",
+          "meta_hash_scope": "publish.json['youtube']"
+        }
+      },
+      "history": [],
+      "at": "2026-11-30T22:28:22+0530",
+      "note": "Tue Dec 1 evening slots"
+    },
+    "gate:publish:instagram": {
+      "status": "approved",
+      "langs": [
+        "te",
+        "mr",
+        "hi",
+        "en"
+      ],
+      "entries": {
+        "te": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "instagram",
+          "time": "2026-12-01T20:15:00+05:30",
+          "video": "content/C0019/te/C0019-te.mp4",
+          "video_sha256": "e160f5a7f7a9cf65d596d28c90fdedd2488347a27b658ec275e67364073ac66b",
+          "meta": "content/C0019/te/publish.json",
+          "meta_sha256": "aa57528082c22b2c6d03c17c907f7a3bf61056070b5535699ec197faaf09b341",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "instagram",
+          "time": "2026-12-01T20:30:00+05:30",
+          "video": "content/C0019/mr/C0019-mr.mp4",
+          "video_sha256": "3599bb8820265ea280497439faa40ad8a174a4ffc8c51aba31110c8e98ee2f5d",
+          "meta": "content/C0019/mr/publish.json",
+          "meta_sha256": "12a07d9335368dd5c5451452aef13d85be263e0d7c78483c9938b23a4d1ad348",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "instagram",
+          "time": "2026-12-01T21:00:00+05:30",
+          "video": "content/C0019/hi/C0019-hi.mp4",
+          "video_sha256": "b686b92117e88627eac6022f7348e5f143be5e84f1a061f3b634538571d96ef7",
+          "meta": "content/C0019/hi/publish.json",
+          "meta_sha256": "2837c766b105838c24c5d0af5d09dd891398886ea57492fc09f11d793871720a",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "en": {
+          "status": "approved",
+          "at": "2026-11-30T22:28:22+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "Tue Dec 1 evening slots",
+          "platform": "instagram",
+          "time": "2026-12-01T20:00:00+05:30",
+          "video": "content/C0019/en/C0019-en.mp4",
+          "video_sha256": "730beaab48b03c54aacafeaa41549ef864a06d184189447125e86a89e7ad49b1",
+          "meta": "content/C0019/en/publish.json",
+          "meta_sha256": "a48406b97f44fa3661b8d4071f10d061518966d86263d3f44468270a0a552f45",
+          "meta_hash_scope": "publish.json['instagram']"
+        }
+      },
+      "history": [],
+      "at": "2026-11-30T22:28:22+0530",
+      "note": "Tue Dec 1 evening slots"
+    },
+    "instagram_scheduled:en": {
+      "status": "done",
+      "at": "2026-11-30T22:28:22+0530",
+      "note": "2026-12-01T20:00:00+05:30"
+    },
+    "instagram_scheduled:te": {
+      "status": "done",
+      "at": "2026-11-30T22:28:22+0530",
+      "note": "2026-12-01T20:15:00+05:30"
+    },
+    "instagram_scheduled:mr": {
+      "status": "done",
+      "at": "2026-11-30T22:28:23+0530",
+      "note": "2026-12-01T20:30:00+05:30"
+    },
+    "instagram_scheduled:hi": {
+      "status": "done",
+      "at": "2026-11-30T22:28:23+0530",
+      "note": "2026-12-01T21:00:00+05:30"
+    }
+  },
+  "platforms": [
+    "youtube",
+    "instagram"
+  ]
+}

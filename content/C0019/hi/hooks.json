@@ -1,0 +1,198 @@
+[
+  {
+    "text": "बेटा न था, पर पहला वर पुरखों का माँगा।",
+    "type": "contradiction (relationship/order; 1.42.11, 17–20)",
+    "spoken_s": 2.78,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The sentence opens the main loop: why would a king with no son spend his first boon on the dead, and does he ever ask for a son? Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (Anshuman gives up the throne and wins heaven by tapas) inside 8–10 s; Dilipa fails (4); Bhagiratha is named childless in scene 5. The forefathers request (8), then the son request and 'so be it' (9) close the main loop at about 81% of runtime by lint. Scene 10 (verse card 1.42.24) names Shiva, answering the spoken closing question. Frame 0 stays Bhagiratha among five fires.",
+    "reasoning": "Selected 2026-11-30. Natural spoken Hindi storyteller register with finite verbs (था, माँगा): 'He had no son, yet he asked his first boon for his forefathers.' बेटा न था renders अनपत्यः (VR 1.42.11); the first boon is for the forefathers (VR 1.42.17–19), the son is the second (VR 1.42.20). पुरखों matches scene 8. 2.78 s by lint (17 letters); hi total 51.91 s ≤ 52.0.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "निःसंतान राजा ने पहला वर पितरों का माँगा।",
+    "type": "contradiction (1.42.11, 17–20)",
+    "spoken_s": 2.94,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Good sentence, but 2.94 s is over the 2.9 s aim and takes hi to 52.07 s, over the 52.0 s ceiling.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30",
+    "disqualified": "Over the hi owner ceiling: 52.07 s > 52.0 s with this hook."
+  },
+  {
+    "text": "निःसंतान राजा ने पुरखों का स्वर्ग माँगा।",
+    "type": "contradiction (1.42.11, 17–19)",
+    "spoken_s": 2.78,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 27,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Fast and concrete (स्वर्ग), but drops 'first', the order that makes the contradiction; scene 9's son request then lands without a set-up.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "निःसंतान राजा ने बेटा नहीं, स्वर्ग माँगा।",
+    "type": "contrast (1.42.17–20)",
+    "spoken_s": 2.78,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 2
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Rejected: says he asked for heaven instead of a son; he asked for both (VR 1.42.20).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "निःसंतान; पहले पितरों का वर।",
+    "type": "contradiction (relationship; 1.42.11, 18–19)",
+    "spoken_s": 2.13,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "The shortened hook keeps the childlessness and ancestors-first reversal. Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (he gives up the throne and wins heaven by tapas, but Ganga still does not come), Dilipa also fails (scene 4), and Bhagiratha is named in scene 5. The tapas (6) and Brahma arrival (7) turn the story; the forefathers request (8), then the son request (9), answered by so be it, close the main loop in scene 9 at about 81% of runtime by lint. Brahma warning (10, verse card 1.42.24) names Shiva, answering the spoken closing question.",
+    "reasoning": "A compressed, declarative fragment retains the childless state and first boon for ancestors; at 2.13 s it clears the advisory without changing the story.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "disqualified": "Disqualified 2026-11-30: a headline fragment with no finite verb, which breaks the owner's narration-style rule (no headline fragments; Ep08 G2 rejection) and the hook rule (one full sentence with a finite verb). Replaced by the selected sentence."
+  },
+  {
+    "text": "भगीरथ ने पहले पुरखों का स्वर्ग माँगा।",
+    "type": "contradiction with the name (1.42.18–20)",
+    "spoken_s": 2.94,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True and resonant, but 2.94 s is over the 2.9 s aim and the childlessness, the real contradiction, is missing.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "धरती गंगा का गिरना न सह सकती थी।",
+    "type": "forbidden detail (1.42.24)",
+    "spoken_s": 2.62,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Spends the turn and points at the closing question's answer.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "राजा अंशुमान ने सिंहासन छोड़ हिमालय चुना।",
+    "type": "reversal (Ep16 card; 1.42.3)",
+    "spoken_s": 3.11,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.11 s fails the limit.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "पंचाग्नि में भगीरथ हज़ारों वर्ष तपे।",
+    "type": "sensory / number (1.42.13–14)",
+    "spoken_s": 2.78,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "A set-up line with no question in it.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "बेटे से पहले उसने पुरखों का स्वर्ग माँगा।",
+    "type": "contradiction (1.42.18–20)",
+    "spoken_s": 3.11,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.11 s fails the limit.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

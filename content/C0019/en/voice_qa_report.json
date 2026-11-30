@@ -1,0 +1,302 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.83,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.8 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "A childless king asked first for his dead."
+          },
+          {
+            "scene": 2,
+            "cer": 0.051,
+            "length_ratio": 1.0,
+            "heard": "When Sagura died, the people made Unshuman king."
+          },
+          {
+            "scene": 3,
+            "cer": 0.032,
+            "length_ratio": 1.03,
+            "heard": "He gave his son Dillipa the throne and won heaven by Tuppus on a Himalayan peak."
+          },
+          {
+            "scene": 4,
+            "cer": 0.045,
+            "length_ratio": 1.0,
+            "heard": "Dilipa found no way to bring Ganga. He died of illness and his son Badjaratha ruled."
+          },
+          {
+            "scene": 5,
+            "cer": 0.078,
+            "length_ratio": 1.0,
+            "heard": "Childless Bajuratha left his ministers to rule and sought gun guy at Gokarna."
+          },
+          {
+            "scene": 6,
+            "cer": 0.015,
+            "length_ratio": 1.01,
+            "heard": "Arms raised amid five fires. Eating once a month, he did Tuppas for thousands of years."
+          },
+          {
+            "scene": 7,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Pleased, Brahma came with the gods and offered a boon."
+          },
+          {
+            "scene": 8,
+            "cer": 0.016,
+            "length_ratio": 1.0,
+            "heard": "He asked that Gunga's waters wet his forefathers' ash and lift them to heaven."
+          },
+          {
+            "scene": 9,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Then he asked for a son to keep his line alive. So be it, said Brahma."
+          },
+          {
+            "scene": 10,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "But Earth could not bear her fall, he warned, only Shiva could hold her."
+          },
+          {
+            "scene": 11,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Brahma left for heaven, who alone could hold Ganga."
+          }
+        ],
+        "transcripts": [
+          "whisper small"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 12.04,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 2.77,
+            "letters_per_s": 12.25,
+            "deviation": 0.017
+          },
+          {
+            "scene": 2,
+            "seconds": 3.48,
+            "letters_per_s": 11.22,
+            "deviation": -0.068
+          },
+          {
+            "scene": 3,
+            "seconds": 5.25,
+            "letters_per_s": 11.81,
+            "deviation": -0.019
+          },
+          {
+            "scene": 4,
+            "seconds": 5.67,
+            "letters_per_s": 11.81,
+            "deviation": -0.019
+          },
+          {
+            "scene": 5,
+            "seconds": 5.05,
+            "letters_per_s": 12.67,
+            "deviation": 0.052
+          },
+          {
+            "scene": 6,
+            "seconds": 5.97,
+            "letters_per_s": 11.38,
+            "deviation": -0.055
+          },
+          {
+            "scene": 7,
+            "seconds": 3.33,
+            "letters_per_s": 12.93,
+            "deviation": 0.074
+          },
+          {
+            "scene": 8,
+            "seconds": 4.95,
+            "letters_per_s": 12.53,
+            "deviation": 0.041
+          },
+          {
+            "scene": 9,
+            "seconds": 4.58,
+            "letters_per_s": 11.37,
+            "deviation": -0.056
+          },
+          {
+            "scene": 10,
+            "seconds": 4.38,
+            "letters_per_s": 12.8,
+            "deviation": 0.063
+          },
+          {
+            "scene": 11,
+            "seconds": 3.48,
+            "letters_per_s": 11.8,
+            "deviation": -0.02
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 22,
+        "window_median": 0.755,
+        "window_min": 0.66,
+        "scene_min": 0.713,
+        "median_f0": 193,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-11-30T20:55:19+0530",
+  "id": 253
+}

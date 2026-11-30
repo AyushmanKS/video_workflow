@@ -1,0 +1,231 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 52.51,
+  "frames": 1575,
+  "first_word": 0.15,
+  "hook_end": 3.03,
+  "verses": [
+    {
+      "index": 9,
+      "start": 41.67,
+      "end": 45.46
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.66,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.03,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 2.66,
+      "cut": 3.21,
+      "end": 7.47,
+      "draw_end": 4.01,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.21,
+      "narration_end": 7.29,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya",
+      "emphasis": "రాజు అంశుమంతుడు"
+    },
+    {
+      "start": 7.47,
+      "cut": 7.47,
+      "end": 12.29,
+      "draw_end": 8.27,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.47,
+      "narration_end": 12.11,
+      "kind": "story",
+      "image": 2,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 12.29,
+      "cut": 12.29,
+      "end": 18.07,
+      "draw_end": 13.09,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 12.29,
+      "narration_end": 17.89,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 18.07,
+      "cut": 18.07,
+      "end": 22.76,
+      "draw_end": 18.87,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 18.07,
+      "narration_end": 23.03,
+      "kind": "story",
+      "image": 4,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "భగీరథుడు"
+    },
+    {
+      "start": 22.76,
+      "cut": 23.21,
+      "end": 29.31,
+      "draw_end": 24.01,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 23.21,
+      "narration_end": 28.81,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 29.31,
+      "cut": 29.31,
+      "end": 32.91,
+      "draw_end": 30.03,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 29.31,
+      "narration_end": 32.51,
+      "kind": "story",
+      "image": 6,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 32.91,
+      "cut": 32.91,
+      "end": 37.33,
+      "draw_end": 33.71,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 32.91,
+      "narration_end": 37.15,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 37.33,
+      "cut": 37.33,
+      "end": 41.12,
+      "draw_end": 38.088,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 37.33,
+      "narration_end": 41.49,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 41.12,
+      "cut": 41.67,
+      "end": 45.46,
+      "draw_end": 44.323,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 41.67,
+      "narration_end": 45.51,
+      "kind": "verse",
+      "image": 9
+    },
+    {
+      "start": 45.46,
+      "cut": 46.01,
+      "end": 52.51,
+      "draw_end": 46.81,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 46.01,
+      "narration_end": 51.53,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "గంగను ధరించగల ఏకైక దేవుడెవరు?"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+[
+  {
+    "text": "A childless king asked first for his dead.",
+    "type": "contradiction (relationship/order; 1.42.11, 17–20)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": true,
+    "visual_hook": true,
+    "hook_to_payoff": "The sentence opens the main loop: why would a king with no son spend his first boon on the dead, and does he ever ask for a son? Scene 2 pays off the Ep16 card (King Anshuman); scene 3 is the first reveal (Anshuman gives up the throne and wins heaven by tapas) inside 8–10 s; Dilipa fails (4); Bhagiratha is named childless in scene 5. The forefathers request (8), then the son request and 'so be it' (9) close the main loop at about 82% of runtime by lint. Scene 10 (verse card 1.42.24) names Shiva, answering the spoken closing question. Frame 0 stays Bhagiratha among five fires.",
+    "reasoning": "Selected 2026-11-30. One full sentence with a finite verb (asked), stakes in the first line. 'Childless' renders अनपत्यः (VR 1.42.11); his first request is that Ganga's water wet the ash of Sagara's sons and lift them to heaven (VR 1.42.17–19), and the son comes second (एष मेऽस्तु वरः परः, VR 1.42.20). 'First' keeps both requests; nothing suggests he gave up a son. 'His dead' keeps the forefathers personal without naming them before scene 8. 2.82 s by lint (34 letters), under the 2.9 s aim; en total 52.83 s ≤ 53.0. Ties 'Bhagiratha asked for the dead, then a son.' (26) and wins on resonance: an unnamed childless king lands for viewers who do not know the name yet, and it does not spend the second request. English-only hookscore.py (2026-11-30): 36/100, WEAK, weakest CURIOSITY; advisory only, it does not override the accuracy-led rubric.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "A king with no son asked first for his dead.",
+    "type": "contradiction (1.42.11, 17–20)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Same facts and length; 'no son' is flatter than 'childless' and repeats 'son' against scene 9.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "Bhagiratha had no son; he asked for the dead.",
+    "type": "contradiction with the name (1.42.11, 17–19)",
+    "spoken_s": 2.91,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "2.91 s, over the 2.9 s aim; drops 'first', the order that makes the contradiction.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "A childless king put his dead before a son.",
+    "type": "contradiction (1.42.17–20)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 3
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "hookscore.py's winner (43/100) but 'put his dead before a son' reads as a choice against a son; the text has both requests, in order (1.42.17–20).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-11-30"
+  },
+  {
+    "text": "Bhagiratha: ancestors first?",
+    "type": "contradiction (relationship/order; 1.42.17–20)",
+    "spoken_s": 1.99,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "The question names Bhagiratha and opens the loop: why are ancestors first? Scene 8 gives the forefathers boon; scene 9 follows with the request for a son and Brahma’s assent, closing the main loop at about 82% of runtime by lint. Scene 10’s warning answers the separate spoken closing question. The opening visual remains Bhagiratha at five fires.",
+    "reasoning": "Selected for a proper name and the surprising order, in question form. Bhagiratha first asks that Ganga’s water bring his forefathers to heaven (VR 1.42.17–19), then asks for offspring (VR 1.42.20); the wording preserves both requests without suggesting he rejected a son. The line is 1.99 s by lint and keeps the approved five-fire opening visual. English-only hookscore.py second opinion (2026-11-27): 28/100, WEAK; weakest STAKES, formula The Question. Advisory only; it does not override the six-criterion accuracy-led rubric.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "disqualified": "Disqualified 2026-11-30: a headline fragment with no finite verb, which breaks the owner's narration-style rule (no headline fragments; Ep08 G2 rejection) and the hook rule (one full sentence with a finite verb). Replaced by the selected sentence."
+  },
+  {
+    "text": "Bhagiratha asked for the dead, then a son.",
+    "type": "contradiction with the name (1.42.18–20)",
+    "spoken_s": 2.74,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 26,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True and fast, but the name means little to most English viewers before the story and it gives away the order of both boons.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "The earth could not bear Ganga's fall.",
+    "type": "forbidden detail (1.42.24)",
+    "spoken_s": 2.49,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 25,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "True and quick, but it spends the turn (scene 10) and points straight at the answer of the closing question.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "King Anshuman left his throne for a mountain.",
+    "type": "reversal (pays off the Ep16 card; 1.42.3)",
+    "spoken_s": 3.07,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 20,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Pays off the card, but 3.07 s fails the limit, and 'for a mountain' hints at a purpose 1.42.3 does not state.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "Only one god could hold the falling Ganga.",
+    "type": "number / payoff tease (1.42.24)",
+    "spoken_s": 2.82,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 4,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Strong gap, but it is the closing question in another form.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "He stood in five fires for thousands of years.",
+    "type": "sensory / number (1.42.13–14)",
+    "spoken_s": 3.07,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "Vivid, but 3.07 s and a set-up line (the performance report found set-up openings weakest).",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  },
+  {
+    "text": "Three kings ruled, and none could bring Ganga.",
+    "type": "contrast (1.42.1–14)",
+    "spoken_s": 3.07,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 3
+    },
+    "total": 19,
+    "selected": false,
+    "visual_hook": false,
+    "hook_to_payoff": "",
+    "reasoning": "3.07 s; the text never says Anshuman tried to bring Ganga (1.42.3 gives no purpose), and Bhagiratha does win the boon.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5"
+  }
+]

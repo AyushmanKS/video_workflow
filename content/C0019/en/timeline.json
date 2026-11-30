@@ -1,0 +1,231 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 52.69,
+  "frames": 1580,
+  "first_word": 0.15,
+  "hook_end": 2.925,
+  "verses": [
+    {
+      "index": 9,
+      "start": 43.36,
+      "end": 47.685
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.555,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.925,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 2.555,
+      "cut": 3.105,
+      "end": 6.76,
+      "draw_end": 3.836,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.105,
+      "narration_end": 6.58,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ayodhya",
+      "emphasis": "King Anshuman"
+    },
+    {
+      "start": 6.76,
+      "cut": 6.76,
+      "end": 12.19,
+      "draw_end": 7.56,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 6.76,
+      "narration_end": 12.01,
+      "kind": "story",
+      "image": 2,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 12.19,
+      "cut": 12.19,
+      "end": 18.045,
+      "draw_end": 12.99,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 12.19,
+      "narration_end": 17.865,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 18.045,
+      "cut": 18.045,
+      "end": 22.825,
+      "draw_end": 18.845,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 18.045,
+      "narration_end": 23.095,
+      "kind": "story",
+      "image": 4,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ayodhya",
+      "overlay": [
+        "dust"
+      ],
+      "emphasis": "Bhagiratha"
+    },
+    {
+      "start": 22.825,
+      "cut": 23.275,
+      "end": 29.75,
+      "draw_end": 24.075,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 23.275,
+      "narration_end": 29.25,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 29.75,
+      "cut": 29.75,
+      "end": 33.475,
+      "draw_end": 30.495,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 29.75,
+      "narration_end": 33.075,
+      "kind": "story",
+      "image": 6,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 33.475,
+      "cut": 33.475,
+      "end": 38.605,
+      "draw_end": 34.275,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 33.475,
+      "narration_end": 38.425,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 38.605,
+      "cut": 38.605,
+      "end": 42.81,
+      "draw_end": 39.405,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 38.605,
+      "narration_end": 43.18,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 42.81,
+      "cut": 43.36,
+      "end": 47.685,
+      "draw_end": 46.388,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 43.36,
+      "narration_end": 47.735,
+      "kind": "verse",
+      "image": 9
+    },
+    {
+      "start": 47.685,
+      "cut": 48.235,
+      "end": 52.69,
+      "draw_end": 49.035,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 48.235,
+      "narration_end": 51.71,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "Who alone could hold Ganga?"
+    }
+  ]
+}
