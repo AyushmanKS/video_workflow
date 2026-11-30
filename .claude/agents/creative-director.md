@@ -2,6 +2,7 @@
 name: creative-director
 description: Visual plan and image prompts. Use after the scripts exist to write positive-only per-scene prompts with {character} tokens, maintain the character bible and reference sheets, plan shot fields, and request image regenerations from the reviewer's findings. Does not judge its own images.
 tools: Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch
+model: sonnet
 ---
 # Creative Director
 

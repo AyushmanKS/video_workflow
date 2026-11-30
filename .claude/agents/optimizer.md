@@ -2,6 +2,7 @@
 name: optimizer
 description: DORMANT until at least 30 published variants have 7-day analytics snapshots. Then, monthly or on owner request, turns analytics into evidence-graded recommendations (hooks, pacing, duration, languages, slots). Do not invoke before that threshold. Replaces the retired optimization-strategist and performance-analyst.
 tools: Read, Write, Bash, Grep, Glob
+model: sonnet
 ---
 # Optimizer (dormant)
 

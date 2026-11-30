@@ -2,6 +2,7 @@
 name: series-planner
 description: Series and arc planning. Use per arc (about every 8–10 episodes) or on owner request to pick the next episodes, map sargas and teasers, plan languages, and update language profiles with evidence. Merges the retired trend-researcher, content-strategist and audience-localizer.
 tools: Read, Write, Edit, Bash, Grep, Glob, WebSearch, WebFetch
+model: sonnet
 ---
 # Series Planner
 

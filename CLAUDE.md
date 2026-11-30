@@ -1,6 +1,6 @@
 # CLAUDE.md — shorts-studio
 
-**Read `PROJECT_CONTEXT.md` first, all of it.** It is the source of truth for the architecture, decisions, current status (§22) and exact next steps (§23). Then run `python -m pipeline status` and resume from the next pending stage. Do not redo approved work.
+**Start every session with `python -m pipeline brief`** (newest status, next steps, episodes in flight). `PROJECT_CONTEXT.md` stays the source of truth for architecture, decisions, status (§22) and next steps (§23), but read only the section a task needs (`grep -n '^## ' PROJECT_CONTEXT.md`, then a line range), never the whole 100 KB file. Resume from the next pending stage. Do not redo approved work.
 
 ## Non-negotiables
 - **Zero cost.** No paid APIs, subscriptions or credits. Commercial-use licenses only, so macOS system voices are excluded.
@@ -10,7 +10,7 @@
 - **Languages (owner, 2026-11-26).** Active: en, hi, te, mr (`profiles/languages_active.json`). Gujarati is dropped from Episode 16 on, both platforms; `produce` and `publish` refuse dropped languages. Standing rule: drop a language that is not performing and focus on improving the working ones; the performance report flags drop candidates.
 - **Performance rules (from the Episodes 1–11 report, 2026-11-26).** Shorts are 45–55 s with the first reveal by second 8–10 and end on a spoken engagement question (storytelling skill); captions open with the question and `Ep N`, YouTube titles lead with a searchable name, and `python -m pipeline package-lint <ID>` runs before G3; Instagram times rotate per `profiles/ig_rotation.json` from Episode 16.
 - **Publishing health (owner, 2026-11-30).** Upload problems go through `python -m pipeline doctor` (`--fix` only applies fixes inside existing approvals; the queue runs it every 10 min and alerts Telegram; `/doctor` and `/fix` in the bot). Never hand-patch the database, manifests or jobs. Runbook for days without Claude: `docs/RUNBOOK.md`; other assistants follow `AGENTS.md`.
-- **Progress reporting.** During any long run (voice, images, render), post an update every 3–5 minutes using `python -m pipeline progress <ID> --oneline`. Each update covers the current step, its time left, total time left and finish time.
+- **Progress reporting (changed 2026-11-30).** For any long run (voice, images, render), start `python -m pipeline watch <ID>` once: it sends the 3–5-minute progress updates (step, time left, total time left, finish time) to the owner's Telegram from code. Run the job itself as one background command and wait for its completion notice; never poll it from the session (no sleep loops, no repeated `progress`/`tail`/`ps`).
 - **Approved style.** Keep the approved chalkboard style and the reduced chalk SFX (`chalk.CHALK_SFX_GAIN = 0.035`).
 - **Chalk-puppet animation from Episode 10 (approved 2026-11-18).**
   - New episodes are engine v3. Each scene is drawn in chalk, then comes alive as a Kathputli-style puppet, rigged with `content/<ID>/rig.json`.
@@ -36,6 +36,15 @@
   - Before each commit, scan staged files for secrets or media.
   - Never commit `secrets/`, `data/`, `models/`, `out/` or media files.
 - **Privacy.** Keep the owner's personal details out of requests to external services.
+
+## Token budget (owner, 2026-11-30; evidence: `reports/Claude Code context efficient workflows.md`)
+Cost is driven by context size × number of requests: every request re-reads the whole session.
+- **One stage per session.** Research+scripts → G1, production+rig+render+QA → G2, packaging+schedule → G3, analytics/report, cleanup: `/clear` (or a new session) at each boundary; state lives in manifests, `pipeline brief` and `pipeline status`. The project caps context at 200k (`.claude/settings.json`).
+- **Images:** never read stills or frames one by one. Use `python -m pipeline contact <ID> --lang <l>` or `python -m pipeline sheet …`, and let the `reviewer` subagent look; only its short verdict enters the main session.
+- **Command output:** prefer quiet commands and `| tail -n 20`; read files by line range or grep, not `cat`.
+- **Subagents:** use the named agents (reviewer, creative-director, packager and series-planner run on Sonnet; Explore on Haiku; scriptwriter on the session model). Avoid general-purpose agents for pipeline work. Reports stay under 20 lines.
+- **Replies:** routine status replies are a few lines.
+- **Check weekly:** `python -m pipeline usage` (target: almost no requests above 200k context).
 
 ## Where things are
 | What | Where |

@@ -2,6 +2,7 @@
 name: packager
 description: Platform metadata per language. Use after G2 to write publish.json (YouTube title, description, tags, playlist, AI disclosure; Instagram caption) and the G3 bundle text, using title-lint and schedule output the main session provides. Metadata only; never uploads, schedules or approves. Replaces the retired publishing-manager.
 tools: Read, Write, Edit, Grep, Glob, WebSearch
+model: sonnet
 ---
 # Packager
 

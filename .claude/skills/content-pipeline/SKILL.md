@@ -5,7 +5,7 @@ description: Runbook to take one content piece from idea to the G3 bundle in sho
 
 # Content pipeline runbook
 
-Always start: read `PROJECT_CONTEXT.md` (§22 status, §23 next steps), then `python -m pipeline status` to find the next pending stage. Resume there. One episode per day, and only when the owner asks.
+Always start: `python -m pipeline brief` (newest §22 status, §23 next steps, episodes in flight; read other PROJECT_CONTEXT sections only by line range when needed), then `python -m pipeline status <ID>` for the episode at hand. One stage per session: `/clear` after G1, G2 and G3 (see CLAUDE.md, Token budget). Resume there. One episode per day, and only when the owner asks.
 
 **YouTube long-form (2 per Kanda, 8–12 min, 16:9, en/hi/te):** same flow with `pipeline new … --format long`. Follow `docs/LONGFORM_ARCHITECTURE.md` (story shape, word budgets, rig tiers, chapters, publishing). Shorts continue unchanged.
 
@@ -68,7 +68,8 @@ en and hi are reviewed languages. gu and te are the `unreviewed-language` cohort
 
 ## Progress reporting (required during long runs)
 - Before production, show the plan with estimates: `python -m pipeline progress <ID>`.
-- While voice, images or render run, post an update every 3–5 minutes: `python -m pipeline progress <ID> --oneline` (or `--watch 240 --oneline` in a monitor). Each update covers the current step, its time left, steps done, total time left and finish time.
+- While voice, images or render run, start `python -m pipeline watch <ID>` once; it sends the 3–5-minute updates (current step, time left, steps done, total time left, finish time) to Telegram from code. Run the job as one background command and wait for its completion notice; do not poll it from the session.
+- For the G2 visual check, make `python -m pipeline contact <ID> --lang <lang>` per language and send the sheets to the `reviewer`; open single frames only for flagged scenes.
 - Rates are learned into `data/rates.json` after each run.
 
 ## Memory rules (MacBook Air 16 GB)

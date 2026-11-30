@@ -839,6 +839,42 @@ def cmd_doctor(a):
     doctor.run(fix=a.fix, notify=a.notify)
 
 
+def cmd_brief(a):
+    from . import brief
+
+    print(brief.run(next_action))
+
+
+def cmd_contact(a):
+    from . import sheet
+
+    out, size = sheet.contact(a.id, a.lang, a.n, a.out)
+    print(f"{out} ({size[0]}x{size[1]})")
+
+
+def cmd_sheet(a):
+    from . import sheet
+
+    out, size = sheet.tile(a.images, a.out, a.cols)
+    print(f"{out} ({size[0]}x{size[1]})")
+
+
+def cmd_watch(a):
+    from . import watch
+
+    if a.foreground:
+        watch.run(a.id, a.every)
+        return
+    pid, log = watch.detach(a.id, a.every)
+    print(f"watching {a.id} in the background (pid {pid}); Telegram updates every {a.every // 60} min; log {log}")
+
+
+def cmd_usage(a):
+    from . import usage
+
+    print(usage.report(a.days))
+
+
 def cmd_insights(a):
     from . import insights
 
@@ -1152,6 +1188,11 @@ def main():
     p = sp.add_parser("performance", help="performance report PDF for every published episode (Instagram + YouTube): refresh snapshots if older than 1 h, write data/reports/perf-summary-<date>.json, render data/reports/performance-<span>-<date>.pdf with the analyst notes in perf-notes-<date>.json, open it in Finder"); p.add_argument("--summary", action="store_true", help="refresh and write the summary JSON only (step 1, before writing the notes)"); p.add_argument("--notes", help="analyst notes JSON (default data/reports/perf-notes-<today>.json)"); p.add_argument("--no-refresh", action="store_true", help="use the snapshots already in the database"); p.add_argument("--force", action="store_true", help="refresh snapshots even if they are fresh"); p.add_argument("--no-open", action="store_true"); p.set_defaults(fn=cmd_performance)
     p = sp.add_parser("package-lint", help="check publish.json against the 2026-11-26 performance rules before G3: question and episode number in the first Instagram caption lines, first comments, search-first YouTube title"); p.add_argument("id"); p.add_argument("--langs"); p.set_defaults(fn=cmd_package_lint)
     p = sp.add_parser("doctor", help="publishing health: every approved post of the last 4 days and upcoming, approved vs live, with plain fixes; --fix applies only fixes inside existing approvals (Instagram jobs at approved times, late Reels inside 24 h, re-queue after network errors, confirm stalled YouTube uploads)"); p.add_argument("--fix", action="store_true"); p.add_argument("--notify", action="store_true", help="also send the report to Telegram when something changed"); p.set_defaults(fn=cmd_doctor)
+    p = sp.add_parser("brief", help="short session-start brief: newest §22 status block, §23 immediate steps, episodes touched in the last 4 days (read this instead of all of PROJECT_CONTEXT.md)"); p.set_defaults(fn=cmd_brief)
+    p = sp.add_parser("contact", help="one downscaled contact sheet of a rendered video (a frame per scene) for visual review: content/<ID>/<lang>/qa_contact.jpg"); p.add_argument("id"); p.add_argument("--lang", required=True); p.add_argument("--n", type=int, default=12); p.add_argument("--out"); p.set_defaults(fn=cmd_contact)
+    p = sp.add_parser("sheet", help="tile any images into one labelled, downscaled sheet (≤1568 px) so they can be reviewed in one look"); p.add_argument("images", nargs="+"); p.add_argument("--out", required=True); p.add_argument("--cols", type=int); p.set_defaults(fn=cmd_sheet)
+    p = sp.add_parser("watch", help="send progress for <ID> to Telegram every few minutes until its run ends (detaches; no Claude polling needed)"); p.add_argument("id"); p.add_argument("--every", type=int, default=240, help="seconds between updates"); p.add_argument("--foreground", action="store_true"); p.set_defaults(fn=cmd_watch)
+    p = sp.add_parser("usage", help="Claude Code token usage for this project from local transcripts: by session, subagent and action, long-context warnings"); p.add_argument("--days", type=int, default=7); p.set_defaults(fn=cmd_usage)
     p = sp.add_parser("insights", help="analytics checkup → findings with evidence tiers → carry-forward script actions (data/reports/insights-<date>.md, latest_insights.json)"); p.add_argument("--days", type=int, help="only publications from the last N days"); p.set_defaults(fn=cmd_insights)
     p = sp.add_parser("report", help="per-variant performance report, or --weekly → data/reports/weekly-<date>.md"); p.add_argument("variant", nargs="?"); p.add_argument("--weekly", action="store_true"); p.set_defaults(fn=cmd_report)
     p = sp.add_parser("experiment", help="pre-registered experiments: add | list | start | close (one active at a time; ≥6 per arm per language)"); p.add_argument("action", choices=["add", "list", "start", "close"]); p.add_argument("exp_id", nargs="?", type=int); p.add_argument("--exp1", action="store_true", help="register experiment 1 (duration, observational before/after)"); p.add_argument("--name"); p.add_argument("--hypothesis"); p.add_argument("--variable"); p.add_argument("--arms", help="two arm names A,B; odd episodes get A, even get B"); p.add_argument("--metric", help="e.g. '7d views / language rolling median'"); p.add_argument("--min-n", type=int, default=6); p.add_argument("--stop-rule"); p.add_argument("--start", action="store_true", help="activate immediately (fails if another is active)"); p.add_argument("--result"); p.set_defaults(fn=cmd_experiment)
