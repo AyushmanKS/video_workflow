@@ -373,6 +373,79 @@
       "entries": {
         "te": {
           "status": "approved",
+          "at": "2026-11-30T20:46:44+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner: post the missed Ep14 Reels right now",
+          "platform": "instagram",
+          "time": "now",
+          "video": "content/C0016/te/C0016-te.mp4",
+          "video_sha256": "e1ab230c827fe375346ca31698e65ceaa5177ad78894ab41678ed214c7daeec8",
+          "meta": "content/C0016/te/publish.json",
+          "meta_sha256": "e1f5200142348591842cf06127172e8bb0cbbf10067812332c847c5675937174",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-11-30T20:46:44+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner: post the missed Ep14 Reels right now",
+          "platform": "instagram",
+          "time": "now",
+          "video": "content/C0016/mr/C0016-mr.mp4",
+          "video_sha256": "31596737e2ca91c329f17fd5e33fabf67d69c9f3683c17e6d93680e37b9d4f7c",
+          "meta": "content/C0016/mr/publish.json",
+          "meta_sha256": "0c2e6db5fff8b4c8c913fd2ec4b51e5bc071652c33699f085181866591cfd81d",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "gu": {
+          "status": "approved",
+          "at": "2026-11-30T20:46:44+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner: post the missed Ep14 Reels right now",
+          "platform": "instagram",
+          "time": "now",
+          "video": "content/C0016/gu/C0016-gu.mp4",
+          "video_sha256": "b41ef95234a2064f17dcc7ea5487930030c296eff6d65f95609c6845eff5dab7",
+          "meta": "content/C0016/gu/publish.json",
+          "meta_sha256": "d2d73db01e84b9389c71da01bb058c7eeb047dee03390ebd10dfc43a1ffd4205",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-11-30T20:46:44+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner: post the missed Ep14 Reels right now",
+          "platform": "instagram",
+          "time": "now",
+          "video": "content/C0016/hi/C0016-hi.mp4",
+          "video_sha256": "769a50ab47ab040efb85e3fbe89df27d4c3f6713153830223ea850cf4f092957",
+          "meta": "content/C0016/hi/publish.json",
+          "meta_sha256": "e85be24c27604c028d553d15ef8c10b458d439a6d0acb0ff71f5ebe12552b3cc",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "en": {
+          "status": "approved",
+          "at": "2026-11-30T20:46:44+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "owner: post the missed Ep14 Reels right now",
+          "platform": "instagram",
+          "time": "now",
+          "video": "content/C0016/en/C0016-en.mp4",
+          "video_sha256": "8cebfb6b55f705e364679272a7d150811c521f3f580552c2cd4a8d0b22a458a1",
+          "meta": "content/C0016/en/publish.json",
+          "meta_sha256": "d4bab331980536e49a9233d11f93c9269fe17f5f4bf8a0f42d0d3fdfb1cd6a0c",
+          "meta_hash_scope": "publish.json['instagram']"
+        }
+      },
+      "history": [
+        {
+          "lang": "te",
+          "status": "approved",
           "at": "2026-11-25T12:37:45+0530",
           "by": "owner",
           "channel": "terminal",
@@ -385,7 +458,8 @@
           "meta_sha256": "e1f5200142348591842cf06127172e8bb0cbbf10067812332c847c5675937174",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "mr": {
+        {
+          "lang": "mr",
           "status": "approved",
           "at": "2026-11-25T12:37:45+0530",
           "by": "owner",
@@ -399,7 +473,8 @@
           "meta_sha256": "0c2e6db5fff8b4c8c913fd2ec4b51e5bc071652c33699f085181866591cfd81d",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "gu": {
+        {
+          "lang": "gu",
           "status": "approved",
           "at": "2026-11-25T12:37:45+0530",
           "by": "owner",
@@ -413,7 +488,8 @@
           "meta_sha256": "d2d73db01e84b9389c71da01bb058c7eeb047dee03390ebd10dfc43a1ffd4205",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "hi": {
+        {
+          "lang": "hi",
           "status": "approved",
           "at": "2026-11-25T12:37:45+0530",
           "by": "owner",
@@ -427,7 +503,8 @@
           "meta_sha256": "e85be24c27604c028d553d15ef8c10b458d439a6d0acb0ff71f5ebe12552b3cc",
           "meta_hash_scope": "publish.json['instagram']"
         },
-        "en": {
+        {
+          "lang": "en",
           "status": "approved",
           "at": "2026-11-25T12:37:45+0530",
           "by": "owner",
@@ -440,36 +517,135 @@
           "meta": "content/C0016/en/publish.json",
           "meta_sha256": "d4bab331980536e49a9233d11f93c9269fe17f5f4bf8a0f42d0d3fdfb1cd6a0c",
           "meta_hash_scope": "publish.json['instagram']"
+        },
+        {
+          "lang": "te",
+          "status": "approved",
+          "at": "2026-11-28T23:20:06+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved C0016 Instagram make-up schedule",
+          "platform": "instagram",
+          "time": "2026-12-01T20:00:00+05:30",
+          "video": "content/C0016/te/C0016-te.mp4",
+          "video_sha256": "e1ab230c827fe375346ca31698e65ceaa5177ad78894ab41678ed214c7daeec8",
+          "meta": "content/C0016/te/publish.json",
+          "meta_sha256": "e1f5200142348591842cf06127172e8bb0cbbf10067812332c847c5675937174",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        {
+          "lang": "mr",
+          "status": "approved",
+          "at": "2026-11-28T23:20:06+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved C0016 Instagram make-up schedule",
+          "platform": "instagram",
+          "time": "2026-12-01T20:15:00+05:30",
+          "video": "content/C0016/mr/C0016-mr.mp4",
+          "video_sha256": "31596737e2ca91c329f17fd5e33fabf67d69c9f3683c17e6d93680e37b9d4f7c",
+          "meta": "content/C0016/mr/publish.json",
+          "meta_sha256": "0c2e6db5fff8b4c8c913fd2ec4b51e5bc071652c33699f085181866591cfd81d",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        {
+          "lang": "gu",
+          "status": "approved",
+          "at": "2026-11-28T23:20:06+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved C0016 Instagram make-up schedule",
+          "platform": "instagram",
+          "time": "2026-12-01T20:30:00+05:30",
+          "video": "content/C0016/gu/C0016-gu.mp4",
+          "video_sha256": "b41ef95234a2064f17dcc7ea5487930030c296eff6d65f95609c6845eff5dab7",
+          "meta": "content/C0016/gu/publish.json",
+          "meta_sha256": "d2d73db01e84b9389c71da01bb058c7eeb047dee03390ebd10dfc43a1ffd4205",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        {
+          "lang": "hi",
+          "status": "approved",
+          "at": "2026-11-28T23:20:06+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved C0016 Instagram make-up schedule",
+          "platform": "instagram",
+          "time": "2026-12-01T20:45:00+05:30",
+          "video": "content/C0016/hi/C0016-hi.mp4",
+          "video_sha256": "769a50ab47ab040efb85e3fbe89df27d4c3f6713153830223ea850cf4f092957",
+          "meta": "content/C0016/hi/publish.json",
+          "meta_sha256": "e85be24c27604c028d553d15ef8c10b458d439a6d0acb0ff71f5ebe12552b3cc",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        {
+          "lang": "en",
+          "status": "approved",
+          "at": "2026-11-28T23:20:06+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved C0016 Instagram make-up schedule",
+          "platform": "instagram",
+          "time": "2026-12-01T21:00:00+05:30",
+          "video": "content/C0016/en/C0016-en.mp4",
+          "video_sha256": "8cebfb6b55f705e364679272a7d150811c521f3f580552c2cd4a8d0b22a458a1",
+          "meta": "content/C0016/en/publish.json",
+          "meta_sha256": "d4bab331980536e49a9233d11f93c9269fe17f5f4bf8a0f42d0d3fdfb1cd6a0c",
+          "meta_hash_scope": "publish.json['instagram']"
         }
-      },
-      "history": [],
-      "at": "2026-11-25T12:37:45+0530",
-      "note": "Sat Nov 28 evening slots"
+      ],
+      "at": "2026-11-30T20:46:44+0530",
+      "note": "owner: post the missed Ep14 Reels right now"
     },
     "instagram_scheduled:te": {
       "status": "done",
-      "at": "2026-11-25T12:37:45+0530",
-      "note": "2026-11-28T20:00:00+05:30"
+      "at": "2026-11-30T20:43:52+0530",
+      "note": "2026-12-01T20:00:00+05:30"
     },
     "instagram_scheduled:mr": {
       "status": "done",
-      "at": "2026-11-25T12:37:46+0530",
-      "note": "2026-11-28T20:15:00+05:30"
+      "at": "2026-11-30T20:43:53+0530",
+      "note": "2026-12-01T20:15:00+05:30"
     },
     "instagram_scheduled:gu": {
       "status": "done",
-      "at": "2026-11-25T12:37:46+0530",
-      "note": "2026-11-28T20:30:00+05:30"
+      "at": "2026-11-30T20:43:53+0530",
+      "note": "2026-12-01T20:30:00+05:30"
     },
     "instagram_scheduled:hi": {
       "status": "done",
-      "at": "2026-11-25T12:37:46+0530",
-      "note": "2026-11-28T20:45:00+05:30"
+      "at": "2026-11-30T20:43:53+0530",
+      "note": "2026-12-01T20:45:00+05:30"
     },
     "instagram_scheduled:en": {
       "status": "done",
-      "at": "2026-11-25T12:37:46+0530",
-      "note": "2026-11-28T21:00:00+05:30"
+      "at": "2026-11-30T20:43:53+0530",
+      "note": "2026-12-01T21:00:00+05:30"
+    },
+    "published:te": {
+      "status": "done",
+      "at": "2026-11-27T16:02:38+0530",
+      "note": "2026-11-28T18:30:00+05:30"
+    },
+    "published:mr": {
+      "status": "done",
+      "at": "2026-11-27T16:03:06+0530",
+      "note": "2026-11-28T19:00:00+05:30"
+    },
+    "published:gu": {
+      "status": "done",
+      "at": "2026-11-27T16:03:35+0530",
+      "note": "2026-11-28T19:30:00+05:30"
+    },
+    "published:hi": {
+      "status": "done",
+      "at": "2026-11-27T16:19:10+0530",
+      "note": "2026-11-28T20:30:00+05:30"
+    },
+    "published:en": {
+      "status": "done",
+      "at": "2026-11-28T16:19:05+0530",
+      "note": "2026-11-28T21:30:00+05:30"
     }
   },
   "platforms": [

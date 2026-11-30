@@ -243,9 +243,19 @@
       "notes": "Indra in the rakshasa form he takes to carry off the horse (वासवः… राक्षसीं तनुमास्थाय, VR 1.39.7–8). Deity rule and C0016 sensitivity plan 1: a faceless storm shape only, never a face, fangs, horns, claws, limbs, weapons or a gory or monstrous rakshasa, and never a figure of Indra himself. The golden threads hint at the thunderbolt god inside the borrowed form. The rig moves it as an element (drift and lean, brightness flicker), never as a puppet. C0016 review V2: no 'cloaked figure' wording (hooded-wraith risk); smoky grey-white with charcoal shading for contrast on the dark board. V4: a wisp of cloud drifts beside the horse's garland, never a rope, bit or bridle."
     },
     "anshuman": {
-      "prompt": "Prince Anshuman, a grown man, a tall Indian warrior prince in his twenties with brown skin, a short neat dark beard, dark hair tied in a topknot under a small plain gold circlet, a deep red-ochre dhoti, a cream sash crossing his chest, a small quiver of arrows on his back, a long wooden bow held upright in his left hand, exactly two arms",
+      "prompt": "Anshuman, a grown Indian royal man in his twenties with brown skin, a tall lean build, a short neat dark beard, dark hair tied in a topknot, a deep red-ochre dhoti, a cream sash crossing his chest, a small quiver of arrows on his back, exactly two arms; his royal identity is marked by a small plain gold circlet in travel scenes and a simple gold crown when enthroned; his Himalayan tapas scene shows the same recognizable face and hair in plain ascetic clothing, with his wooden bow laid beside him and a sword in a plain brown scabbard",
       "source_episode": "C0016",
-      "notes": "Anshuman, Sagara's grandson, a great chariot warrior with a firm bow (दृढधन्वा महारथः, VR 1.39.6–7); he guards the horse. Drawn as a grown man with a short beard so he never reads as a boy (C0015 G2 lesson on the Asamanja figure). Bow held clear of the body for rigging; the bow is attached to the left forearm. C0016 review V6: 'a grown man' and a small quiver."
+      "notes": "Anshuman, Sagara's grandson, a great chariot warrior with a firm bow (दृढधन्वा महारथः, VR 1.39.6–7); he guards the horse. Preserve his established grown-man identity, short neat dark beard, topknot, red-ochre dhoti, cream sash, quiver and wooden bow across his later king and Himalayan tapas depictions. Scene-specific royal headwear and the ascetic pose follow the script; the bow rests clear of his body in the tapas scene. C0016 review V6 established the grown-man treatment and small quiver."
+    },
+    "dilipa": {
+      "prompt": "King Dilipa, a mature Indian king with brown skin, a composed face, a short neat dark beard, dark hair tied in a topknot beneath a simple gold crown, a deep saffron-ochre dhoti, a cream shoulder sash and modest gold ornaments, exactly two arms",
+      "source_episode": "C0019",
+      "notes": "Dilipa, Anshuman's son and Bhagiratha's father (VR 1.42.2, 1.42.7). His scene is a seated, troubled king considering the way to bring Ganga; keep his brow-touching hand and forearm clearly outlined against open board, with the lamp, throne and architecture separated from his silhouette."
+    },
+    "bhagiratha": {
+      "prompt": "King Bhagiratha, a tall lean Indian king with brown skin, a calm resolute face, long dark matted hair falling down his back, a neat dark beard, a plain saffron-ochre dhoti, a cream shoulder cloth, exactly two arms; royal scenes show a simple gold circlet and an ascetic scene shows the same recognizable face and hair in plain ascetic clothing",
+      "source_episode": "C0019",
+      "notes": "Bhagiratha, Dilipa's son and a childless royal sage devoted to Ganga's descent (VR 1.42.7, 11–14). Preserve his lean build, long dark matted locks and two-arm silhouette across the king and tapas scenes. Keep arms, joined hands, crown and hair clear of the body, fires and scenery; show the five-fire pose with distinct flames on open board."
     },
     "yajna_priest": {
       "prompt": "a Vedic priest of middle age with brown skin, a shaven head with a small tuft of hair at the crown, a short dark beard, three ash lines on the forehead, a white dhoti and a white upper cloth over his left shoulder, a sacred thread across the chest, exactly two arms",

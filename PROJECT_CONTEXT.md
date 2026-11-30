@@ -227,6 +227,125 @@ shorts-studio/
 - **Network:** occasional timeouts to googleapis/wikipedia; research uses retries.
 
 ## 22. Current status (update every session)
+- **Current status 2026-11-28 12:30 IST — opening still rejected; replacement prompt awaits fresh G1:**
+  - Owner recorded G1 for en/hi/te/mr at 12:23 IST for the prior prompt hashes. The English image run then regenerated scenes 1, 7–9 and 11, completing at about 12:30.
+  - Visual inspection rejects scene 1: the image has three human figures and three bowls, rather than one Bhagiratha and five bowls. Do not use this opening still. The other regenerated English stills have not been synchronized to other languages or rendered.
+  - The scene-1 prompt has been revised to emphasize a solo full-length Bhagiratha, two joined hands overhead, and five clearly separated bowls in a single evenly spaced row. All four scripts pass lint (en 52.00 s, hi 51.26 s, te 49.71 s, mr 52.69 s), and visual parity passes. Current canonical hashes:
+    - en: `3c00fece944a92bcd4303505f0d460594d7ff7fa4ec0422016b53a5b83c9b8f6`
+    - hi: `7ee345114e3b7a8f8658a3c854b8226c5476884c971cf2a83f9403de422fb530`
+    - te: `7576b5af4246dc01b312f6f04df42736d94537e704e4081195d01da613280dda`
+    - mr: `87057dd0064e524cad06578cbf7edacf169cd5b584c212cb21e4f0c99161200a`
+  - The 12:23 G1 records are now stale. Do not retry image generation, synchronize caches, or render until the owner records G1 for these hashes. After G1, regenerate and inspect scene 1; if it passes, refresh the shared raw/mask/depth caches, run rig QA, render and QA all four languages. Previous renders and QA reports are stale despite `pipeline status` listing them as done.
+  - Marathi scene 9 is unchanged and still needs a native listen before any ASR waiver. Telugu and Marathi remain unreviewed-language. G2, waivers, G3, scheduling, and publishing remain owner-only.
+  - Publishing queue snapshot from about 11:49 IST: YouTube had 12 waiting queue items (C0001-gu/te now, blocked by daily cap; C0016-en at 21:30, also cap-blocked; all five C0017 languages on Nov 29; C0018 en/hi/mr/te on Nov 30). C0016 te/mr/gu/hi were scheduled for Nov 28 at 18:30/19:00/19:30/20:30 IST; overview showed 61 live and 4 scheduled. Instagram had 14 local jobs: C0016 en/gu/hi/mr/te on Nov 28, C0017 all five languages on Nov 29, and C0018 en/hi/mr/te on Nov 30; overview showed 60 live and 0 DB-scheduled. C0019 was not queued on either platform.
+  - C0014-en and C0014-hi were awaiting YouTube publish approval and were not in the queue. Do not publish or schedule C0019.
+- **Historical status 2026-11-28 — revised G1 candidate ready; owner approval required before further image generation:**
+  - Owner recorded G1 for en/hi/te/mr at 21:11 IST on 2026-11-27. All four voices were refreshed for those approved scripts.
+  - English images for the changed scenes were regenerated. Scene 1 has five flames, but they are in bowls arcing above/around Bhagiratha's joined hands, not as the requested ground-level freestanding fires. Do not accept or share this still. Scenes 7–9 and 11 were also regenerated; several retain dense title/caption-zone detail, and the image model warned that prompts for three scenes hit its 512-token limit.
+  - No new images were copied to hi/te/mr, no maps were synchronized, and no render or QA was run for these assets. Previous video QA reports (#249–#252) are stale for the revised narration/prompts. The pipeline status command still lists old render/QA stages as done; they do not represent the current candidate scripts and images.
+  - Candidate prompts are finalized and `pipeline lint C0019` passes: en 52.00 s, hi 51.26 s, te 49.71 s, mr 52.69 s. Eleven scenes and visual parity across all four languages are verified. The opening prompt is now a low foreground arc of five ground bowls before Bhagiratha on a raised rock; revised scenes 7–9 and 11 keep symbolic light, embers and figures within the middle band.
+  - Fresh canonical script hashes:
+    - en: `89d4b1783adb7d76ed49f038c4c3741ac4184f48060a8128fba8538099df1397`
+    - hi: `73173468604f2a936c9f2667631b6938fb80e0b168ba1c740d69ce8f574810ba`
+    - te: `34aa5a5cb579dbce44a0f414d0cee4c273e952eceb991c96addd8bd08b443f17`
+    - mr: `0d82d5ccfd2a546f415a3ea1294a4371e67a6d157224bf6b663aef13992888d1`
+  - The earlier 21:11 G1 approval is stale for these hashes. The owner has now approved this exact revision in chat; the updated G1 record still needs to be written from the owner's shell before image generation. The rejected images have not been copied to hi/te/mr; no maps have been synchronized, and no new render or QA has run. Marathi scene 9 is unchanged and still needs a native listen before any ASR waiver. G2 and publishing remain owner-only.
+  - **Next:** owner records G1 for the hashes above, then regenerate and inspect the art before cache sync, rig QA, rerender and QA.
+- **Historical status 2026-11-27 21:11 IST — fresh G1 approved; production refresh starting:**
+  - Owner recorded G1 for en/hi/te/mr against the current script hashes; all four lint checks pass. The previous voice, image and video assets predate the hook/Telugu narration and visual-prompt revisions and must be refreshed before G2.
+  - No heavy lock is active and 122 GiB is available. Proceed sequentially: refresh voices, generate changed English images, synchronize shared caches/maps, pass rig QA, then render and QA all four languages.
+  - Marathi scene 9 remains unchanged; a native listen is still required before any ASR waiver. Do not approve G2 or publish.
+- **Historical status 2026-11-27 — C0019 automated and independent QA complete; candidate fixes in progress:**
+  - The owner approved the four scripts for the freestanding-fire opening at 17:24:52 IST. The English still now shows five freestanding fire bowls and Bhagiratha with two joined arms; scene 0 of `rig.json` was aligned to the five bowls.
+  - `rig-qa C0019 --lang en` passed all animated shots. The English opening mask/depth maps are fresh; the matching raw still, masks and depth maps were synchronized to hi/te/mr and verified against the same raw-image hash.
+  - All four languages were rerendered sequentially. Automated video QA reports #249–#252 are WARN: hook duration exceeds the 2.2 s advisory in all languages; safe-zone warnings recur in scenes 1, 7, 8, 9 and 11. Telugu is 56.33 s (above the 55 s target, below the 60 s hard limit). Marathi scene 9 has an ASR warning (CER 0.24, length ratio 0.96); a native Marathi listen is still required. Telugu and Marathi remain unreviewed-language.
+  - Independent review scored story/visual/audio as en 96/72/100, hi 91/72/100, te 78/72/90, mr 80/72/80. The corrected opening is confirmed. Findings: safe-zone/title/caption interactions in scenes 1, 7, 8, 9, 11; recheck verse-card legibility in scene 10; shorten hooks toward 2.2 s; bring Telugu under 55 s; obtain native Marathi listening for scene 9. Telugu/Marathi scores are not native sign-offs.
+  - Script-only candidate revisions are complete: all hooks are at or below 2.2 s, Telugu estimates 49.71 s, and lint passes (en 52.00, hi 51.26, te 49.71, mr 52.69 s). The English hook scores 28/30 on the project rubric; the separate `hookscore.py` returns WEAK because its brevity model expects 9–24 words, so it is not being used to lengthen this short-form hook. Marathi scene 9 narration/TTS remains untouched pending native listening.
+  - Visual prompt revisions are complete for scenes 1, 7–9, 10 and 11; the five-fire/two-arm opening and verse text/source are preserved. `pipeline lint C0019` passes in all four languages. The prior G1 records and all existing renders/QA reports are stale for these candidate scripts/prompts.
+  - Current canonical G1 hashes:
+    - en: `03599f72b46fbf5bebf500791923c90157466071339c35176d51bb7255aa3953`
+    - hi: `d7d728d4e1860d21d6da048c0edbd909ddb287143f0ae9999f00cb26eb208a9b`
+    - te: `62b514eb3aa7e751317ddef6dcc4c5e5337100f769df777732c2db8cbedda11f`
+    - mr: `4163df8aa0f770b4fa21c97dbd4ac9e4e13b3b1da1c901dd4636241490aefacc`
+  - Production must wait for fresh owner G1 approval. No warnings have been waived, G2 has not been approved, and packaging/G3/publishing have not started.
+  - **Next:** present the revised scripts/prompts and learnings for owner G1 approval. After approval, refresh affected voices/images/maps, pass rig QA, rerender and rerun automated plus independent QA before preparing G2. Do not approve any gate or publish.
+- **Historical status 2026-11-27 (superseded 17:24 IST) — C0019 opening still needed correction:**
+  - Owner approved the side-profile composition at 17:19:43 IST. The 17:19:55 English generation produced five visible flames but four arms (two raised and a second pair holding the lower flames); reject this image.
+  - No cache sync or render occurred. Hi/te/mr opening raw/mask/depth caches and all videos remain unchanged. The opening rig still has six flame elements.
+  - Owner chose one more prompt change. Creative director placed five freestanding fire bowls in an open foreground arc around the raised rock, away from Bhagiratha's joined hands. The prompt is synchronized across en/hi/te/mr and keeps seed `19017`. The character reference is consistent; `pipeline lint C0019` passes with the existing hook-duration warnings.
+  - Current canonical script hashes:
+    - en: `e674c888f7b8db5c1eb542a4bf355a8c7443c753c0ff877b50fc5e4d4b61fd39`
+    - hi: `473201010f705bce7ae619801b4f0cc586b98b71fa63d30eee3f1de871095f57`
+    - te: `ddf04434f9d7255521f227cd42f1e683ce4eee2b0a7016774a9c765f90d6748d`
+    - mr: `95b5ec82ba039d84686678a4c8140bd6a82291238e7975a86953e661fe8b99b8`
+  - The 17:19 G1 approvals are stale for this prompt change. No image was generated for this revision; the English raw still remains rejected. Hi/te/mr opening raw/mask/depth caches and all videos remain unchanged. The opening rig still has six flame elements.
+  - **Next:** owner reapproves; generate and inspect for exactly five flames and exactly two arms. If accepted, align the scene-0 rig, refresh hi/te/mr raw/mask/depth caches, rerun rig QA, then rerender and re-QA all four. Stop if the new art still fails.
+  - The earlier reviewer findings still apply: safe-zone warnings are visually acceptable; Telugu is 56.33 s; hooks exceed the 2.2 s advisory; Marathi scene 9 requires native ear confirmation before ASR waiver. G2 and publish remain owner-only.
+- **Status 2026-11-27 16:55 IST — C0019 updated G1 approved; opening image refresh pending:**
+  - Owner reapproved all four updated scripts at 16:54:53 IST. Lint passes with hook advisories only; no heavy lock is active.
+  - **Next:** rerun the English image step (only scene 1's prompt changed), refresh hi/te/mr opening-image, mask and depth caches, rerun rig QA, then rerender and re-QA all four languages.
+  - The earlier reviewer findings still apply: safe-zone warnings are visually acceptable; Telugu is 56.33 s; hooks exceed the 2.2 s advisory; Marathi scene 9 requires native ear confirmation before ASR waiver. G2 and publish remain owner-only.
+- **Status 2026-11-27 — C0019 visual fix prepared, awaiting owner G1 reapproval:**
+  - Reviewer follow-up confirms safe-zone warnings in scenes 1, 7, 8, 9 and 11 do not obscure titles/captions; an owner waiver is appropriate. Marathi scene 9 ASR alone does not require regeneration; a native Marathi listener must confirm the line before waiver.
+  - Creative director synchronized the revised scene-1 visual prompt across all four scripts. `pipeline lint C0019` passes (hook-duration advisories only); no image or video was regenerated.
+  - All four prior G1 hashes are now stale. Current canonical hashes:
+    - en: `43c477481facce9ec3fb4c673a7352b690f4ad903e7efe2f8a95020eec978941`
+    - hi: `a825fbc37c574ce76c89a9b1d678914c1d116aa681c29cba5b0160b946bd89c2`
+    - te: `fb0fdc61339ce3ca4adcf06148c6c6c35cd1f5f8eaaafc7d2877e04fe0251382`
+    - mr: `492c61440e32723c95a7c7fe6c3c98013ed8a6df6e2780d85014c47e6f3bc2a`
+  - The owner must reapprove the updated scripts before images or videos are regenerated; no approval records have been changed.
+  - **Next:** owner runs `STUDIO_OWNER_APPROVED=C0019 .venv/bin/python -m pipeline approve C0019 script --langs en,hi,te,mr --channel chat --note "Approved Episode 17 scripts with corrected opening visual" --yes` from their shell. Then regenerate scene 1 through the pipeline, refresh the shared image caches and rerender/re-QA all languages. Present the G2 packet with remaining duration/hook/native-language waivers.
+- **Status 2026-11-27 — C0019 independent G2 review returned:**
+  - Reviewer scored storytelling 92/100, visual coherence 72/100, audio/narration 90/100 for en/hi and 80/100 pending native ear review for te/mr. It found no story or quote accuracy issue.
+  - Must-fix: opening scene 1 shows six flames although the approved prompt asks for five. Creative director is regenerating only this still and syncing the shared image cache; no video rerender has started.
+  - Owner review/waiver items: safe-zone warnings in scenes 1, 7, 8, 9, 11; Telugu duration 56.33 s; hook advisories in all languages; Marathi scene 9 ASR and te/mr native-language review. The Telugu and Marathi warnings must not be presented as native-speaker sign-offs.
+  - If the visual prompt changes, its English G1 hash will need owner reapproval before rerender/G2. Do not approve G1/G2 or publish.
+- **Status 2026-11-27 16:47 IST — C0019 automated video QA complete:**
+  - QA reports #245–#248 are WARN for en/hi/te/mr. Automated speaker consistency passes all four. Safe-zone warnings recur in scenes 1, 7, 8, 9 and 11; hook timing is advisory (>2.2 s, all under the 3.0 s limit).
+  - Telugu is 56.33 s (outside the 35–55 s target, below the 60 s hard limit). Marathi ASR warns on scene 9; Telugu/Marathi remain unreviewed-language. English/Hindi/Marathi durations are 52.6/52.8/53.07 s.
+  - Independent reviewer is checking the videos and QA artifacts. Opening art's six-flame mismatch remains noted.
+  - **Next:** apply any required visual/audio fixes, rerun affected QA, then prepare the G2 bundle for owner review. Do not approve G2 or publish.
+- **Status 2026-11-27 16:46 IST — C0019 renders complete:**
+  - All four videos (en/hi/te/mr) have rendered; `pipeline progress` reports all production steps complete.
+  - **Next:** run automated video QA per language, then independent Visual/Audio QA. Fix any blockers and stop at G2 for owner review.
+  - The opening art's six-flame discrepancy remains noted for review; do not approve G2 or publish without the owner.
+- **Status 2026-11-27 16:43 IST — C0019 rendering:**
+  - English, Hindi, and Telugu renders are complete. Marathi is next; pipeline estimates about 1.5 minutes to complete the remaining render.
+  - Images and rig QA are complete; the three animated flame shots passed. Continue one language at a time.
+  - **Next:** render mr, run automated QA and independent Visual/Audio QA for all four languages, then stop at G2.
+- **Status 2026-11-27 16:38 IST — C0019 rendering:**
+  - English and Hindi renders completed. Telugu render is next; pipeline estimates about 3 minutes total remaining for te/mr.
+  - Images and rig QA are complete; the three animated flame shots passed. Continue one language at a time.
+  - **Next:** render te, then mr; run automated QA and independent Visual/Audio QA for all four languages; stop at G2.
+- **Status 2026-11-27 16:33 IST — C0019 images and rig QA complete:**
+  - Shared English images finished at 16:29; ten illustrated scenes plus the verse card are ready. The G1-approved script files remain unchanged.
+  - Added `content/C0019/rig.json`: transitions for all illustrated scenes, subtle flame motion in scenes 1, 4 and 6, with the verse card kept still. `rig-qa C0019 --lang en` passed all animated shots (0, 3, 5).
+  - Opening art still shows six flames although the approved prompt specifies five; keep this visible for final reviewer/owner review.
+  - **Next:** render en, hi, te, mr sequentially, then run video QA per language and independent Visual/Audio QA. Stop at G2 for owner review.
+- **Status 2026-11-27 16:25 IST — C0019 shared image generation running:**
+  - English images are at scene 7/11; updated estimate is about 6 minutes for the image step and 12 minutes total, finishing around 16:37.
+  - Early visual check: scenes 1–5 are on-style and readable. Opening scene has six visible flames although the approved prompt specifies five; hold for full contact-sheet review before deciding whether a regeneration is needed.
+  - Do not start another heavy model while image generation holds the lock.
+  - **Next:** finish images, inspect the set, create and QA the puppet rig, then render languages sequentially.
+- **Status 2026-11-27 16:17 IST — C0019 shared image generation running:**
+  - English images are at scene 3/11; updated estimate is about 16 minutes for the image step and 22 minutes total, finishing around 16:39.
+  - Do not start another heavy model while image generation holds the lock.
+  - **Next:** finish images, inspect the set, create and QA the puppet rig, then render languages sequentially.
+- **Status 2026-11-27 16:14 IST — C0019 shared image generation running:**
+  - English images started at 16:11. Scene 1/11 is complete; current estimate is about 62 minutes for the image step and 69 minutes total, finishing around 17:22.
+  - The voice/G1 state below is unchanged. Do not start another heavy model while image generation holds the lock.
+  - **Next:** finish images, inspect the set, create and QA the puppet rig, then render languages sequentially.
+- **Status 2026-11-27 16:10 IST — C0019 voice complete:**
+  - G1 is recorded as approved for en, hi, te, mr (2026-11-27 15:59:28 IST).
+  - Voice and audio-only QA are complete for all four languages. QA reports #239, #241, #242, #244 are WARN; `speaker_consistency` passes in each. Remaining warnings are the approved hook-duration advisory and warn-only ASR for te/mr. Hindi scene 9 and Marathi scene 7 were regenerated after their first speaker checks failed.
+  - Images and render have not started. `data/heavy.lock` is clear and 117 GiB is available.
+  - **Next:** generate shared images in English; inspect them, create `rig.json`, pass `rig-qa`, then render sequentially. Telugu and Marathi remain `unreviewed-language`; native review is still needed.
+- **Status 2026-11-27 15:48 IST — C0019 (Episode 17, Bhagiratha's Tapas):**
+  - Research and episode strategy are recorded in `content/C0019/research/` and `content/C0019/strategy.md`; the brief and manifest now identify the actual sarga 42 story.
+  - en/hi/te/mr scripts, hooks, and positive visual prompts are complete. All four pass lint with advisory hook-duration warnings only (estimates: en 52.83 s, hi 51.91 s, te 52.40 s, mr 53.35 s). The Telugu and Marathi scene 11 omission of Brahma's departure (1.42.25) was fixed.
+  - Story QA: en 96, hi 95, te 78, mr 80. The te/mr scores are not native sign-offs; both remain `unreviewed-language`. Shortening the hooks below 2.2 s is optional; all remain under the 3.0 s hard limit.
+  - Creative direction and new `dilipa` / `bhagiratha` character definitions are complete; images and `rig.json` are not. No voice, image, or render step has started. The progress display's `voice en 0/11` was not an active model job: there was no `data/heavy.lock`, and the running Python processes were dashboard, bot, and publish-queue services.
+  - **G1:** owner approved all four scripts in Copilot chat. The manifest gate is not yet recorded because `STUDIO_OWNER_APPROVED` is unset in this session's shell. Do not start production until the owner records the approval from their own shell; then voice languages sequentially, followed by images, rig and render under the usual heavy-lock and QA rules.
 - **Status 2026-11-16 21:40 IST:**
   - **Uploads:**
     - **YouTube:** Ep01–04 EN/HI and Ep05 TE/GU are live or scheduled. `publish-queue` holds 15 approved uploads under the 6/24 h cap: Ep01 GU/TE (now), Ep02–04 GU/TE, Ep05 HI/EN, and Ep06 in all 5 languages. The queue runs in the owner's terminal under caffeinate.
@@ -300,6 +419,7 @@ shorts-studio/
 - **Brand (2026-11-17):** Chalk Tales package built locally (§27); new episodes run `pipeline promo <ID> --apply` before G3.
 
 ## 23. Exact next steps
+**C0019 immediate:** The latest opening image failed review (three people and three bowls instead of one person and five bowls). A clearer scene-1 prompt is prepared; lint and four-language visual parity pass. The previous G1 is stale. Obtain owner G1 for the current hashes before retrying only scene 1. Inspect it before cache sync; if it passes, refresh the shared raw/mask/depth assets, run rig QA, render and re-QA all languages. Preserve Marathi scene 9 until native listening. Only then prepare the G2 packet; the owner handles any waivers and final approval. G3 begins only after G2.
 0. **Standing decisions (owner, 2026-11-18):**
    - **YouTube long-form strategy (owner, 2026-11-18, after the analytics review).** YouTube Shorts barely reached anyone (about 175 views for Ep01–03; only Ep01 Hindi entered the Shorts feed), while the same Reels drew about 14,000 views on Instagram (`data/reports/insights-2026-11-18.md`).
      - **Format:** **2 long videos per Kanda** on YouTube, each a **new continuous story** (one flowing narration, no per-episode hooks or end cards), **8–12 minutes**, **horizontal 16:9**, in **English, Hindi and Telugu**. Each uses the chalk-puppet engine with new wide drawings.
@@ -532,5 +652,34 @@ The owner asked for a full audit and research plan before any change. Nothing wa
 ## Progress log
 | Date | Work | Decisions |
 |---|---|---|
+| 2026-11-28 | Regenerated C0019 scenes 1, 7–9 and 11 in English; visual check rejected scene 1 (three figures, three bowls) | No cache sync or render; revised scene-1 prompt and fresh G1 required |
+| 2026-11-28 | Revised the scene-1 prompt for a solo Bhagiratha and five-bowl row; lint and four-language visual parity pass | 12:23 G1 is stale for the new hashes; owner must record fresh G1 before retrying |
+| 2026-11-28 | Final approved English image run completed; scene 1 and scenes 7–9/11 failed visual review | Opening has extra figures and caption overlap; lotus/ray safe zones and scene-11 ember count/placement still fail; no sync or render; G1 must be renewed after prompt edits |
+| 2026-11-28 | Owner approved the prior revised scripts/prompts in chat; G1 was recorded at 12:23 IST | The subsequent opening image failed visual review; a new prompt now awaits G1 |
+| 2026-11-28 | Revised opening and safe-zone visual prompts after inspecting generated images; lint and four-language visual parity pass | Previous 21:11 G1 is stale; fresh owner approval required before another image run |
+| 2026-11-28 | Refreshed approved voices; regenerated changed English images, then rejected the opening still (fire bowls are overhead rather than on the ground) | No cache sync or render; prompt revision requires fresh owner G1 before more image generation |
+| 2026-11-27 | Owner recorded fresh G1 for en/hi/te/mr at 21:11 IST | Start voice/image refresh sequentially; previous assets and QA are stale; G2 remains owner-only |
+| 2026-11-27 | Creative director revised visual prompts in scenes 1, 7–9, 10, 11; `pipeline lint C0019` passes | Current G1 hashes recorded above; prior approvals and renders are stale; owner approval required before production |
+| 2026-11-27 | Scriptwriter shortened all four hooks and Telugu narration; lint passes | English short-form hook is 28/30 on project rubric; separate long-hook scorer is advisory; Marathi scene 9 unchanged pending native listening; visual revisions next |
+| 2026-11-27 | Five-fire opening rig passed QA; all four renders regenerated; automated reports #249–#252 WARN; independent review confirmed corrected opening and scored all languages | Safe-zone/layout, hook and Telugu-duration fixes requested; Marathi scene 9 native listen pending; candidate script revisions underway; G2 owner-only |
+| 2026-11-27 | Five freestanding ground-fire composition prepared; parity and lint pass | 17:19 G1 stale; await owner approval before generation |
+| 2026-11-27 | Owner chose one more prompt change: five freestanding ground fires, arms joined overhead | Creative director revising; seed stays 19017; await G1 before generation |
+| 2026-11-27 | New composition generated five flames but four arms | Rejected; pause before another prompt or manual edit |
+| 2026-11-27 | New side-profile composition prepared; parity and lint pass | 17:15 G1 stale; await owner approval before generation |
+| 2026-11-27 | Owner chose new composition after seed 19017 still showed 3 arms/3 flames | Creative director revising; seed stays 19017; await G1 before generation |
+| 2026-11-27 | Approved seed 19017 retry still has 3 flames and 3 arms | Rejected; pause for owner choice of a new composition or manual correction |
+| 2026-11-27 | Owner chose one controlled seed retry; scene 0 seed changed to 19017 across all languages | Same prompt; pending G1 reapproval before generation |
+| 2026-11-27 | Latest approved prompt, seed 19001, generated 3 flames and 3 arms | Rejected; pause before further seed or art changes |
+| 2026-11-27 | Final prompt revision prepared; character reference checked; lint passes | 17:02 G1 stale; await owner approval before image generation |
+| 2026-11-27 | Shortened prompt generated without token warning; output has 3 flames and 3 arms | Rejected; creative director revising; do not generate or sync caches until approved |
+| 2026-11-27 | Second opening image has five flames but three arms; scene-0 prompt shortened and lint passes | Previous G1 hashes stale again; await owner approval before generation |
+| 2026-11-27 | Final opening visual prompt synced across all languages; lint passes → awaiting owner G1 reapproval | Current hashes changed; last generated image is rejected; no cache sync or rerender |
+| 2026-11-27 | Scene-1 visual prompt synchronized across en/hi/te/mr; lint passes → awaiting owner G1 reapproval | Current G1 hashes changed; no image/video regenerated; owner must approve before production resumes |
+| 2026-11-27 | Reviewer follow-up confirmed safe-zone warnings are visually acceptable; opening still fix exposed visual-parity lint failure across languages | Creative director synchronizing the revised scene-1 prompt; no regeneration until updated G1 is approved |
+| 2026-11-27 | Independent reviewer completed C0019 G2 review → creative director fixing the opening flame-count mismatch | Other safe-zone/duration/ASR items are for inspection and owner waiver; no G2 or publishing approval |
+| 2026-11-27 | C0019 automated video QA complete (reports #245–#248 WARN) → independent Visual/Audio QA in progress | Speaker consistency passes all; Telugu 56.33s outside target; safe-zone warnings and one Marathi ASR warning need review; G2 remains with owner |
+| 2026-11-27 | C0019 all four videos rendered after image/rig completion → automated video QA pending | rig QA passed; G2 remains with owner |
+| 2026-11-27 | C0019 G1 approved; voice generation and audio-only QA completed in en/hi/te/mr → English image generation running | Hindi scene 9 and Marathi scene 7 regenerated; speaker consistency passes in all four; te/mr remain unreviewed-language |
+| 2026-11-27 | C0019 Episode 17 research, strategy, visual direction and scripts en/hi/te/mr completed; lint and Story QA complete → owner approved G1 in chat | Telugu/Marathi scene 11 now narrates Brahma's departure (1.42.25); te/mr remain unreviewed-language; gate record must be written from the owner's shell before voice production |
 | 2026-11-15 | Pilot C0002 stages 1–4 (research, audience, strategy, hooks + scripts EN/HI) → stopped at G1 | Topic B chosen with evidence; Hindi written originally; Rama shown from behind; Brahma symbolic rule kept |
 | 2026-11-15 | Built foundation (§19) | Keep existing engines; add a thin `pipeline/` layer + SQLite; agents for judgement, Python for deterministic steps; no third-party skills installed; macOS voices excluded (licence); slot experiments instead of fixed posting times |
