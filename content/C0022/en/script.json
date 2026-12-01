@@ -1,0 +1,414 @@
+{
+  "title": "Samudra Manthan: Poison Before Nectar | Ramayana Ep 20",
+  "topic": "At Vishala Vishvamitra tells Rama how, in the Krita age, Diti's and Aditi's sons, wishing to be deathless and ageless, resolve to churn the milk ocean for its essence, with Vasuki as the rope and Mandara as the churning rod; after a thousand years the serpent's heads spit venom and bite the rocks, and the fire-like Halahala burns the world of gods, asuras and men; the gods seek refuge with Shiva, Vishnu appears smiling and tells him the first thing churned up is his first share; Shiva takes the poison as if it were nectar and leaves; churning on, the mountain sinks into Patala and Vishnu as a tortoise bears it on his back; after another thousand years Dhanvantari and the apsaras rise (not narrated); Diti's sons refuse Varuni, Varuna's daughter, Aditi's sons accept her, hence asuras and suras; Uchchaihshravas, Kaustubha and the nectar rise; the clans war for it, Vishnu carries it off by bewildering maya, Aditi's sons slay Diti's and Indra rules (Valmiki Ramayana 1.45.13–45; Next card 1.46.1–3)",
+  "style": "chalk",
+  "language": "en",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "They churned for nectar; poison rose first.",
+      "tts": "They churned for nectar; poison rose first.",
+      "keywords": [
+        "nectar;",
+        "poison"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The churning of the ocean at its most striking moment. A tall rounded chalk mountain (Mount Mandara) stands upright at center in a wide milk-white ocean whose surface swirls in pale curling eddies. One great serpent (Vasuki) is coiled twice around the mountain's middle, its long body stretching out to both sides like a rope. At left a loose row of {devas_light} hold one end; at right a loose row of five small dim smoky red-brown orbs of chalk light (the asuras, symbolic, never figures) hold the other end, well apart. From the serpent's raised heads at upper right a thick fiery orange-and-green plume of poison smoke rises and curls toward the top of the middle band. One mountain, one serpent, two rows of orbs, one plume; open dark board around every element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 22001,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "sea"
+        }
+      ],
+      "melody": "intro",
+      "swell": true
+    },
+    {
+      "narration": "Vishvamitra told Rama how Diti's and Aditi's sons, longing never to die, churned the milk ocean.",
+      "tts": "Vishvaamitra told Raama how Ditee's and Aditee's sons, longing never to die, churned the milk ocean.",
+      "keywords": [
+        "never",
+        "ocean."
+      ],
+      "emphasis": "The Churning",
+      "pause": 0.18,
+      "visual": "Evening on the bank of a wide river at Vishala; a small walled city with carved stone gateways and stepped shikhara towers stands at upper right on open board. {vishvamitra} sits on a flat rock at left in three-quarter view, one hand raised as he begins a tale; {rama_teen} sits at right seen from behind, listening, bow on his shoulder; {lakshmana_teen} sits a little behind Rama, well apart. Above them, faint like a memory, a pale milk-white ocean with a small mountain in it is sketched in thin ghostly chalk. Exactly three figures; open board between them. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "ashram",
+      "seed": 22002,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "Vasuki was the rope, Mandara the rod; after a thousand years, the serpent spat venom.",
+      "tts": "Vaasuki was the rope, Mundura the rod; after a thousand years, the serpent spat venom.",
+      "keywords": [
+        "rope,",
+        "venom."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Closer view of the churning. Mount Mandara at center-left spins in the milk-white ocean, the serpent Vasuki coiled around it. At upper right the serpent's several heads, drawn as simple rounded snake heads with no human features, bite down on jagged rocks of the mountain and spit thin green streams of venom that drip into the sea. Small golden orbs and small smoky red-brown orbs pull at the two ends, well apart. One mountain, one serpent; open board around the heads. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "move": "shake",
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 22003,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "sea"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "Halahala leapt up like fire and burned the whole world: gods, asuras and men.",
+      "tts": "Haalaahala leapt up like fire and burned the whole world: gods, asuras and men.",
+      "keywords": [
+        "Halahala",
+        "burned"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The Halahala poison rising: one towering column of fire-like orange, red and acid-green chalk smoke shoots up from the ocean at center and spreads outward across the sky in a wide mushrooming canopy. Below, the horizon glows as if burning; small golden orbs, small smoky red-brown orbs and a few tiny simple human silhouettes at lower left and right shrink away from it, well apart. One plume; open board around the small figures. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "low",
+      "move": "tilt",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "embers",
+        "smoke"
+      ],
+      "seed": 22004,
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "grief",
+      "swell": true
+    },
+    {
+      "narration": "The gods ran to Shiva. Vishnu appeared, smiling: the first share is yours.",
+      "tts": "The gods ran to Shiva. Vishnu appeared, smiling: the first share is yours.",
+      "keywords": [
+        "Shiva.",
+        "yours."
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "quote_src": "VR 1.45.23–24 (vulgate)",
+      "visual": "{rudra_symbol} sits at center-right on a flat snowy rock. Before him at lower left a cluster of {devas_light} hover close together, bowed low, seeking refuge. High at upper left, a radiant emblem of Vishnu glows: a white conch and a golden discus side by side inside one soft halo of light (symbolic, no figure). The poison plume curls faintly across the far top of the middle band. One seated silhouette, one emblem, five orbs; open board around each. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "move": "push",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 22005,
+      "sfx": [
+        {
+          "name": "conch"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "And Shiva took that poison as if it were nectar.",
+      "tts": "And Shiva took that poison as if it were nectar.",
+      "keywords": [
+        "poison",
+        "nectar."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "{rudra_symbol} sits calm at center, seen in three-quarter side view, both hands cupped before his chest as the fiery orange-and-green poison plume streams down from the sky and gathers into his cupped hands, shrinking to a small glowing pool. Behind him the sky has cleared to dark open board. Small golden orbs watch from far lower left. One seated silhouette, one shrinking stream; open board around him. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "low",
+      "move": "static",
+      "transition": "black",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 22006,
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true
+    },
+    {
+      "narration": "Churning on, the mountain sank; Vishnu became a tortoise and bore it up.",
+      "tts": "Churning on, the mountain sank; Vishnu became a tortoise and bore it up.",
+      "keywords": [
+        "sank;",
+        "tortoise"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Underwater cross-section: the milk-white ocean surface runs across the upper part of the middle band. Below it one great tortoise (Vishnu as the tortoise, an animal only, no human features) swims in clean side view facing right, carrying the base of Mount Mandara on its domed shell; the mountain rises up through the surface with the serpent Vasuki coiled around it. Small golden orbs and smoky red-brown orbs pull the serpent at the surface on either side. One tortoise, one mountain, one serpent; open board around the tortoise. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "transition": "dust",
+      "accent": "divine",
+      "seed": 22007,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "sea"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "Diti's sons refused Varuni, Varuna's daughter; Aditi's sons took her, and became suras.",
+      "tts": "Ditee's sons refused Vaaruni, Varuna's daughter; Aditee's sons took her, and became sooras.",
+      "keywords": [
+        "Varuni,",
+        "suras."
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari chalk lettering centered in the middle band; keep each line fully legible and balanced. Place the existing source credit in a smaller clear line beneath the verse. Leave generous plain dark board margins above and below the text block, with open spacing around every line. Vertical 9:16, restrained warm chalk, simple centered layout.",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "असुरास्तेन दैतेयाः",
+        "सुरास्तेनादितेः सुताः।",
+        "हृष्टाः प्रमुदिताश्चासन्",
+        "वारुणीग्रहणात् सुराः॥"
+      ],
+      "source": "Valmiki Ramayana 1.45.38 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": []
+    },
+    {
+      "narration": "At last the nectar rose; the clans warred for it, and Vishnu carried it off by illusion.",
+      "tts": "At last the nectar rose; the clans warred for it, and Vishnu carried it off by illusion.",
+      "keywords": [
+        "nectar",
+        "illusion."
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "A small round golden vessel of nectar glowing white-gold rises above the milk-white ocean at center. Around it golden orbs and smoky red-brown orbs swirl and clash in two arcs, sparks flying between them. At upper right the Vishnu emblem (a white conch and a golden discus inside one halo) draws the glowing vessel up and away inside a shimmering spiral of pale mist. One vessel, one emblem; open board around the vessel. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "move": "push",
+      "transition": "whip",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 22009,
+      "sfx": [
+        {
+          "name": "whoosh"
+        },
+        {
+          "name": "army"
+        }
+      ],
+      "melody": "rise",
+      "swell": true
+    },
+    {
+      "narration": "Aditi's sons won, and Indra ruled. Who knows why gods are suras?",
+      "tts": "Aditee's sons won, and Indra ruled. Who knows why gods are sooras?",
+      "keywords": [
+        "Indra",
+        "suras?"
+      ],
+      "emphasis": "Who knows why gods are suras?",
+      "pause": 0.18,
+      "visual": "The opening composition returns, calm: the tall rounded Mount Mandara stands upright at center in a now still milk-white ocean, the serpent Vasuki resting loosely around it. Above the mountain a loose arc of {devas_light} glows, one orb larger and brighter at the center with thin golden lightning threads inside it (Indra, symbolic). No poison plume, no red-brown orbs. Open dark board around every element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "pull",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 22010,
+      "sfx": [
+        {
+          "name": "sea"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 0,
+    "devanagari": "",
+    "title": "POISON BEFORE NECTAR",
+    "series": "The Epic in Chalk",
+    "episode": "Episode 20",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.45.1–14",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Rama and Lakshmana marvel at the Ganga tale; the night passes; the sages cross the Tripathaga to the north bank and reach Vishala; Rama asks which dynasty rules it; Vishvamitra begins the tale Indra told (frame; Ep19 Next card)"
+    },
+    {
+      "ref": "VR 1.45.15–16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in the Krita age the mighty sons of Diti and the glorious, righteous sons of Aditi wondered how they might become deathless, ageless and free of illness (अमरा विजराश्चैव… निरामयाः)"
+    },
+    {
+      "ref": "VR 1.45.17–18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "they resolved to churn the milk ocean (क्षीरोदमथनम्) to obtain its essence (रसम्); Vasuki was the rope (योक्त्रम्), Mandara the churning rod (मन्थानम्)"
+    },
+    {
+      "ref": "VR 1.45.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "after a thousand years the heads of the rope-serpent, vomiting venom, bit the rocks with their fangs (ददंशुर्दशनैः शिलाः)"
+    },
+    {
+      "ref": "VR 1.45.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the fire-like great poison Halahala rose and burned the whole world with gods, asuras and men (सदेवासुरमानुषम्)"
+    },
+    {
+      "ref": "VR 1.45.21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the gods went to Mahadeva Shankara, Pashupati, Rudra, for refuge, praising him: save us, save us"
+    },
+    {
+      "ref": "VR 1.45.22–24",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Hari, bearing conch and discus, appeared there and, smiling, told trident-bearing Rudra: what first came up as the gods churned is yours, foremost of gods; take this poison as your first worship (अग्रपूजा)"
+    },
+    {
+      "ref": "VR 1.45.25–26",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishnu vanished; seeing the gods' fear and hearing his words, Shiva took the terrible Halahala as if it were nectar (संजग्राहामृतोपमम्), dismissed the gods and left"
+    },
+    {
+      "ref": "VR 1.45.27–31",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "devas and asuras churned again; the mountain entered Patala; the gods praised Madhusudana; Hrishikesha took a tortoise form (कामठं रूपम्), lay in the ocean with the mountain on his back, held its peak with his hand and churned among the gods"
+    },
+    {
+      "ref": "VR 1.45.31–35",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "after a thousand years Dhanvantari, made of Ayurveda, rose with staff and water-pot; then the apsaras, sixty crore, whom neither gods nor danavas accepted (not narrated, length)"
+    },
+    {
+      "ref": "VR 1.45.36–38",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Varuni, Varuna's daughter, rose seeking acceptance; Diti's sons did not accept her, Aditi's sons did; therefore Diti's sons are asuras and Aditi's sons suras; the suras rejoiced at accepting Varuni (verse card 1.45.38)"
+    },
+    {
+      "ref": "VR 1.45.39",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Uchchaihshravas, best of horses, the Kaustubha gem and the supreme nectar rose (horse and gem not narrated)"
+    },
+    {
+      "ref": "VR 1.45.40–41",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "for its sake there was a great destruction of the clan (महानासीत् कुलक्षयः); Aditi's sons fought Diti's sons; the asuras joined the rakshasas; a terrible war that bewildered the three worlds"
+    },
+    {
+      "ref": "VR 1.45.42–43",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "when all was being destroyed, mighty Vishnu quickly took away the nectar by resorting to bewildering maya (मायामास्थाय मोहिनीम्); those who faced him were crushed"
+    },
+    {
+      "ref": "VR 1.45.44–45",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Aditi's heroic sons slew Diti's sons; Purandara (Indra), having won the kingdom, ruled the worlds joyfully"
+    },
+    {
+      "ref": "VR 1.46.1–3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Next card only, not narrated: her sons slain, grieving Diti asks Kashyapa for a son who will slay Indra, and resolves on tapas"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४५&action=raw (fetched 2026-12-01)",
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४६&action=raw (fetched 2026-12-01)",
+    "https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga45/balasans45.htm (fetched 2026-12-01)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Supplemental/ChalkboardSE.ttc",
+    "caption_font_index": 2,
+    "caption_size": 76,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "Who knows why gods are suras?",
+  "next_card": "Next: Diti's Vow",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 60,
+      "finding": "F1",
+      "how": "Partly applied. Insights generated 2026-12-01T15:43:25+0530 from a fresh analytics snapshot (last_snapshot_age_h 0.0, stale false; refreshed after the owner fixed the sign-in). Stake in the first sentence (They churned for nectar; poison rose first.); first reveal (the serpent spits venom, scene 3) starts at about 9.9 s, inside the 8–10 s rule (who and why are answered in scene 2 from 3.4 s); the turn (Shiva takes the poison) starts at about 26.2 s and the hook loop closes on the nectar at about 40.5 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s and sarga 45 has more beats than fit (Dhanvantari, the apsaras, the horse and gem were cut). Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. Hook (They churned for nectar; poison rose first.) is 2.91 s by lint, under 3.0 s, written natively as one short contrast line (nectar sought, poison first, 1.45.17–20), not translated from English. Frame 0 is the churning itself (mountain, serpent, two rows of orbs, the poison plume), readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 60,
+      "finding": "F15",
+      "how": "Applied. The last spoken line is a share prompt (Who knows why gods are suras?) answered in scene 8 (Diti's sons refused Varuni, Aditi's sons accepted her, hence suras and asuras, 1.45.36–38, the verse card); it is the scene-10 on-screen title. Compare shares/reach with Ep19."
+    }
+  ],
+  "estimated_seconds": 51.82
+}

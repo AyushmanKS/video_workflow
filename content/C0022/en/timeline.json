@@ -1,0 +1,211 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 52.96,
+  "frames": 1588,
+  "first_word": 0.15,
+  "hook_end": 3.125,
+  "verses": [
+    {
+      "index": 7,
+      "start": 34.78,
+      "end": 41.2
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.305,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.125,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 3.305,
+      "cut": 3.305,
+      "end": 9.935,
+      "draw_end": 4.105,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.305,
+      "narration_end": 9.755,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "emphasis": "The Churning"
+    },
+    {
+      "start": 9.935,
+      "cut": 9.935,
+      "end": 15.74,
+      "draw_end": 10.735,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 9.935,
+      "narration_end": 15.56,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "shake",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 15.74,
+      "cut": 15.74,
+      "end": 20.795,
+      "draw_end": 16.54,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 15.74,
+      "narration_end": 21.165,
+      "kind": "story",
+      "image": 3,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "embers",
+        "smoke"
+      ]
+    },
+    {
+      "start": 20.795,
+      "cut": 21.345,
+      "end": 26.445,
+      "draw_end": 22.145,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 21.345,
+      "narration_end": 26.395,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 26.445,
+      "cut": 26.895,
+      "end": 30.175,
+      "draw_end": 27.551,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 26.895,
+      "narration_end": 29.995,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 30.175,
+      "cut": 30.175,
+      "end": 34.23,
+      "draw_end": 30.975,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 30.175,
+      "narration_end": 34.6,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "divine"
+    },
+    {
+      "start": 34.23,
+      "cut": 34.78,
+      "end": 41.2,
+      "draw_end": 39.274,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 34.78,
+      "narration_end": 40.93,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 41.2,
+      "cut": 41.33,
+      "end": 46.855,
+      "draw_end": 42.13,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 41.33,
+      "narration_end": 46.905,
+      "kind": "story",
+      "image": 8,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 46.855,
+      "cut": 47.405,
+      "end": 52.96,
+      "draw_end": 48.205,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 47.405,
+      "narration_end": 51.98,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "Who knows why gods are suras?"
+    }
+  ]
+}

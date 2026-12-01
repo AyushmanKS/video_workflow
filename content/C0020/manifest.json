@@ -491,6 +491,11 @@
       "status": "done",
       "at": "2026-12-01T00:59:12+0530",
       "note": "publish.json by packager, promo applied, package-lint pass"
+    },
+    "published:mr": {
+      "status": "done",
+      "at": "2026-12-01T21:13:16+0530",
+      "note": "2026-12-02T12:30:00+05:30"
     }
   },
   "platforms": [

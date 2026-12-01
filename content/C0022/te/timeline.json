@@ -1,0 +1,211 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 56.65,
+  "frames": 1699,
+  "first_word": 0.15,
+  "hook_end": 3.19,
+  "verses": [
+    {
+      "index": 7,
+      "start": 36.69,
+      "end": 44.0
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.37,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.19,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 3.37,
+      "cut": 3.37,
+      "end": 9.23,
+      "draw_end": 4.17,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.37,
+      "narration_end": 9.05,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "emphasis": "సముద్ర మథనం"
+    },
+    {
+      "start": 9.23,
+      "cut": 9.23,
+      "end": 15.33,
+      "draw_end": 10.03,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 9.23,
+      "narration_end": 15.15,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "shake",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 15.33,
+      "cut": 15.33,
+      "end": 22.16,
+      "draw_end": 16.13,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 15.33,
+      "narration_end": 22.53,
+      "kind": "story",
+      "image": 3,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "embers",
+        "smoke"
+      ]
+    },
+    {
+      "start": 22.16,
+      "cut": 22.71,
+      "end": 28.6,
+      "draw_end": 23.51,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 22.71,
+      "narration_end": 28.55,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 28.6,
+      "cut": 29.05,
+      "end": 32.67,
+      "draw_end": 29.774,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 29.05,
+      "narration_end": 32.49,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 32.67,
+      "cut": 32.67,
+      "end": 36.14,
+      "draw_end": 33.364,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 32.67,
+      "narration_end": 36.51,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "divine"
+    },
+    {
+      "start": 36.14,
+      "cut": 36.69,
+      "end": 44.0,
+      "draw_end": 41.807,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 36.69,
+      "narration_end": 43.73,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 44.0,
+      "cut": 44.13,
+      "end": 50.08,
+      "draw_end": 44.93,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 44.13,
+      "narration_end": 50.13,
+      "kind": "story",
+      "image": 8,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 50.08,
+      "cut": 50.63,
+      "end": 56.65,
+      "draw_end": 51.43,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 50.63,
+      "narration_end": 55.67,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "దేవతలు సురులెందుకో మీ మిత్రులకు తెలుసా?"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 56.33,
+  "frames": 1689,
+  "first_word": 0.15,
+  "hook_end": 2.79,
+  "verses": [
+    {
+      "index": 7,
+      "start": 36.45,
+      "end": 43.44
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.97,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.79,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 2.97,
+      "cut": 2.97,
+      "end": 10.11,
+      "draw_end": 3.77,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.97,
+      "narration_end": 9.93,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "emphasis": "समुद्र मंथन"
+    },
+    {
+      "start": 10.11,
+      "cut": 10.11,
+      "end": 16.29,
+      "draw_end": 10.91,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 10.11,
+      "narration_end": 16.11,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "shake",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 16.29,
+      "cut": 16.29,
+      "end": 22.08,
+      "draw_end": 17.09,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 16.29,
+      "narration_end": 22.45,
+      "kind": "story",
+      "image": 3,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "embers",
+        "smoke"
+      ]
+    },
+    {
+      "start": 22.08,
+      "cut": 22.63,
+      "end": 27.32,
+      "draw_end": 23.43,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 22.63,
+      "narration_end": 27.27,
+      "kind": "story",
+      "image": 4,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 27.32,
+      "cut": 27.77,
+      "end": 30.91,
+      "draw_end": 28.398,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 27.77,
+      "narration_end": 30.73,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 30.91,
+      "cut": 30.91,
+      "end": 35.9,
+      "draw_end": 31.71,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 30.91,
+      "narration_end": 36.27,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "divine"
+    },
+    {
+      "start": 35.9,
+      "cut": 36.45,
+      "end": 43.44,
+      "draw_end": 41.343,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 36.45,
+      "narration_end": 43.17,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 43.44,
+      "cut": 43.57,
+      "end": 48.64,
+      "draw_end": 44.37,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 43.57,
+      "narration_end": 48.69,
+      "kind": "story",
+      "image": 8,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 48.64,
+      "cut": 49.19,
+      "end": 56.33,
+      "draw_end": 49.99,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 49.19,
+      "narration_end": 55.35,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "दोस्त बताएँ, देवता सुर क्यों कहलाए?"
+    }
+  ]
+}
