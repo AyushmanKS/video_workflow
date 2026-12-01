@@ -1,0 +1,399 @@
+{
+  "id": "C0021",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 19,
+  "topic": "Bhagirathi: Brahma names Ganga Bhagirathi and Sagara's line is freed (Valmiki Ramayana 1.44)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-01T04:44:32+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-01T04:44:32+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-01T04:44:32+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-01T04:44:32+0530"
+    },
+    "research": {
+      "status": "done",
+      "at": "2026-12-01T04:49:24+0530"
+    },
+    "strategy": {
+      "status": "done",
+      "at": "2026-12-01T04:49:24+0530"
+    },
+    "gate:script": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-01T05:34:38+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 scripts in chat",
+          "sha256": "5c14abe34bb992b58bcbca90c141617c72e1108c360ee6163fdeda891a3ac465",
+          "file": "content/C0021/en/script.json"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-01T05:34:38+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 scripts in chat",
+          "sha256": "c5746b630109b313f5145baf36d77aef44e4e0c73c50f1d8b4f7404c1fdfe3a7",
+          "file": "content/C0021/hi/script.json"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-01T05:34:38+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 scripts in chat",
+          "sha256": "209c97e0b0d0dbf30b0638c27a50b6652c14a7371658308cecef973f44de1a8b",
+          "file": "content/C0021/te/script.json"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-01T05:34:38+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 scripts in chat",
+          "sha256": "fdf6bdaf7bbc883361fbb9fe5fc42bbc18a404a1b8fe6a12a533a1a6c5122a32",
+          "file": "content/C0021/mr/script.json"
+        }
+      },
+      "history": [],
+      "at": "2026-12-01T05:34:38+0530",
+      "note": "Approved Episode 19 scripts in chat"
+    },
+    "voice:en": {
+      "status": "done",
+      "at": "2026-12-01T08:28:36+0530"
+    },
+    "voice:hi": {
+      "status": "done",
+      "at": "2026-12-01T08:46:31+0530"
+    },
+    "voice:te": {
+      "status": "done",
+      "at": "2026-12-01T08:30:19+0530"
+    },
+    "voice:mr": {
+      "status": "done",
+      "at": "2026-12-01T08:46:48+0530"
+    },
+    "images:en": {
+      "status": "done",
+      "at": "2026-12-01T08:41:58+0530"
+    },
+    "voice_qa:en": {
+      "status": "done",
+      "at": "2026-12-01T08:42:15+0530",
+      "note": "warn (report #271)"
+    },
+    "voice_qa:hi": {
+      "status": "done",
+      "at": "2026-12-01T08:46:40+0530",
+      "note": "warn (report #277)"
+    },
+    "voice_qa:te": {
+      "status": "done",
+      "at": "2026-12-01T08:44:29+0530",
+      "note": "warn (report #273)"
+    },
+    "voice_qa:mr": {
+      "status": "done",
+      "at": "2026-12-01T08:46:57+0530",
+      "note": "warn (report #278)"
+    },
+    "images:hi": {
+      "status": "done",
+      "at": "2026-12-01T08:50:18+0530"
+    },
+    "images:te": {
+      "status": "done",
+      "at": "2026-12-01T08:50:19+0530"
+    },
+    "images:mr": {
+      "status": "done",
+      "at": "2026-12-01T08:50:21+0530"
+    },
+    "render:en": {
+      "status": "done",
+      "at": "2026-12-01T09:33:20+0530"
+    },
+    "video_qa:en": {
+      "status": "done",
+      "at": "2026-12-01T09:33:27+0530",
+      "note": "warn (report #279)"
+    },
+    "render:hi": {
+      "status": "done",
+      "at": "2026-12-01T09:38:04+0530"
+    },
+    "video_qa:hi": {
+      "status": "done",
+      "at": "2026-12-01T09:40:15+0530",
+      "note": "warn (report #280)"
+    },
+    "render:te": {
+      "status": "done",
+      "at": "2026-12-01T09:52:45+0530"
+    },
+    "video_qa:te": {
+      "status": "done",
+      "at": "2026-12-01T09:53:04+0530",
+      "note": "warn (report #281)"
+    },
+    "render:mr": {
+      "status": "done",
+      "at": "2026-12-01T10:24:45+0530"
+    },
+    "video_qa:mr": {
+      "status": "done",
+      "at": "2026-12-01T10:24:53+0530",
+      "note": "warn (report #282)"
+    },
+    "gate:final": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-01T10:26:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 final videos in chat",
+          "sha256": "8727c3bb1a1373275aafc9e68135dbbfab5cf5a340263c45e415b1edcf3d17d1",
+          "file": "content/C0021/en/C0021-en.mp4",
+          "qa_report_id": 279
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-01T10:26:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 final videos in chat",
+          "sha256": "28d3c805c5e78f6a0d2ed3b35412a52706f7fb7fd0b4374fb6852b7d003b8b0e",
+          "file": "content/C0021/hi/C0021-hi.mp4",
+          "qa_report_id": 280
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-01T10:26:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 final videos in chat",
+          "sha256": "3311f30331a2937b5888f21d0383184328b75199f2a0a9936a27cff3b0af512f",
+          "file": "content/C0021/te/C0021-te.mp4",
+          "qa_report_id": 281
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-01T10:26:28+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved Episode 19 final videos in chat",
+          "sha256": "082c4622ae6d8640b0023265bbdadd2735e480e9d022ec2bc6228324ca0c2c5c",
+          "file": "content/C0021/mr/C0021-mr.mp4",
+          "qa_report_id": 282
+        }
+      },
+      "history": [],
+      "at": "2026-12-01T10:26:28+0530",
+      "note": "Approved Episode 19 final videos in chat"
+    },
+    "schedule:en": {
+      "status": "done",
+      "at": "2026-12-01T11:46:27+0530",
+      "note": "18:30 2026-12-01T18:30:00+05:30"
+    },
+    "schedule:hi": {
+      "status": "done",
+      "at": "2026-12-01T11:46:27+0530",
+      "note": "18:30 2026-12-01T18:30:00+05:30"
+    },
+    "schedule:te": {
+      "status": "done",
+      "at": "2026-12-01T11:46:27+0530",
+      "note": "20:30 2026-12-01T20:30:00+05:30"
+    },
+    "schedule:mr": {
+      "status": "done",
+      "at": "2026-12-01T11:46:27+0530",
+      "note": "12:30 2026-12-02T12:30:00+05:30"
+    },
+    "gate:publish:youtube": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:13+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "youtube",
+          "time": "2026-12-03T18:30:00+05:30",
+          "video": "content/C0021/en/C0021-en.mp4",
+          "video_sha256": "8727c3bb1a1373275aafc9e68135dbbfab5cf5a340263c45e415b1edcf3d17d1",
+          "meta": "content/C0021/en/publish.json",
+          "meta_sha256": "a2976839fb437b34b1c93b103e881e54fcd0c51aa7f9bd26724aa390f002da0b",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:13+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "youtube",
+          "time": "2026-12-03T18:30:00+05:30",
+          "video": "content/C0021/hi/C0021-hi.mp4",
+          "video_sha256": "28d3c805c5e78f6a0d2ed3b35412a52706f7fb7fd0b4374fb6852b7d003b8b0e",
+          "meta": "content/C0021/hi/publish.json",
+          "meta_sha256": "dec9f7194fcdb6593ef74ba55d13037cb16deac9df32de3c5950606f9b5604bc",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:13+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "youtube",
+          "time": "2026-12-03T20:30:00+05:30",
+          "video": "content/C0021/te/C0021-te.mp4",
+          "video_sha256": "3311f30331a2937b5888f21d0383184328b75199f2a0a9936a27cff3b0af512f",
+          "meta": "content/C0021/te/publish.json",
+          "meta_sha256": "ffc3762e827349c8232f7cc69d592e12529b106a2abfee80ed1752530f23fda0",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:13+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "youtube",
+          "time": "2026-12-03T12:30:00+05:30",
+          "video": "content/C0021/mr/C0021-mr.mp4",
+          "video_sha256": "082c4622ae6d8640b0023265bbdadd2735e480e9d022ec2bc6228324ca0c2c5c",
+          "meta": "content/C0021/mr/publish.json",
+          "meta_sha256": "51d9f23db65164f741f39c4229e3d1f2dde7a6066174506a195c90174a2e93b4",
+          "meta_hash_scope": "publish.json['youtube']"
+        }
+      },
+      "history": [],
+      "at": "2026-12-01T11:50:13+0530",
+      "note": "Approved in chat"
+    },
+    "gate:publish:instagram": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:14+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "instagram",
+          "time": "2026-12-03T20:30:00+05:30",
+          "video": "content/C0021/en/C0021-en.mp4",
+          "video_sha256": "8727c3bb1a1373275aafc9e68135dbbfab5cf5a340263c45e415b1edcf3d17d1",
+          "meta": "content/C0021/en/publish.json",
+          "meta_sha256": "8bac1e941ba2b20019fbdaee80d74512dcca0ff1912f0cad4aa5ee9bd91e7722",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:14+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "instagram",
+          "time": "2026-12-03T20:15:00+05:30",
+          "video": "content/C0021/hi/C0021-hi.mp4",
+          "video_sha256": "28d3c805c5e78f6a0d2ed3b35412a52706f7fb7fd0b4374fb6852b7d003b8b0e",
+          "meta": "content/C0021/hi/publish.json",
+          "meta_sha256": "9d92eb789f2d2bfbae9a7d586bd635a44859ae680687bb7d7b184378e7827037",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:14+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "instagram",
+          "time": "2026-12-03T20:45:00+05:30",
+          "video": "content/C0021/te/C0021-te.mp4",
+          "video_sha256": "3311f30331a2937b5888f21d0383184328b75199f2a0a9936a27cff3b0af512f",
+          "meta": "content/C0021/te/publish.json",
+          "meta_sha256": "afc1c5b4a8713896f60ce8a05281fcfad34f52d3172f6bad271e4e4991ba3f99",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-01T11:50:14+0530",
+          "by": "owner",
+          "channel": "chat",
+          "note": "Approved in chat",
+          "platform": "instagram",
+          "time": "2026-12-03T21:00:00+05:30",
+          "video": "content/C0021/mr/C0021-mr.mp4",
+          "video_sha256": "082c4622ae6d8640b0023265bbdadd2735e480e9d022ec2bc6228324ca0c2c5c",
+          "meta": "content/C0021/mr/publish.json",
+          "meta_sha256": "896cc946cfaf540d840fa5cab78f3c715b683c1599450d4746fa5c0fc2864bc3",
+          "meta_hash_scope": "publish.json['instagram']"
+        }
+      },
+      "history": [],
+      "at": "2026-12-01T11:50:14+0530",
+      "note": "Approved in chat"
+    }
+  },
+  "platforms": [
+    "youtube",
+    "instagram"
+  ]
+}

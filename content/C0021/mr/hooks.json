@@ -1,0 +1,117 @@
+[
+  {
+    "text": "गंगेला दोन पिता होते, तिसरा मिळाला.",
+    "type": "contradiction / relationship reversal (1.35.16, 1.43.37–38, 1.44.5)",
+    "spoken_s": 2.48,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 5,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 29,
+    "selected": true,
+    "visual_hook": true,
+    "reasoning": "Selected. Native short sentence; Brahmadev named in scene 3. Pays off Ep18 (जाह्नवी) and 'पुढे: भागीरथी'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01",
+    "hook_to_payoff": "Opens the main loop (who is Ganga's third father, and why?). Scene 2 pays off Ep18 (Jahnu's daughter, Jahnavi); scene 3 is the first reveal (Brahma: Sagara's sons in heaven while the ocean lasts) at about 7.8–8.8 s; scene 4 escalates (three kings failed); scene 5 closes the hook loop (his eldest daughter, Bhagirathi) at about 25 s; a second loop (Brahma's command of the water rites, scene 7) closes in scene 8 at about 80% of runtime; the closing question re-asks the hook. 'Next episode' is not the payoff."
+  },
+  {
+    "text": "तीन राजे हरले; चौथा जिंकला.",
+    "type": "contrast (1.44.8–12)",
+    "spoken_s": 1.99,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Contest framing not in the text; vague without names.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "गंगेला तीन नावे का?",
+    "type": "question (1.43.38, 1.44.6)",
+    "spoken_s": 1.33,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 2,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Soft stake.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "साठ हजार पितर, सागर असेपर्यंत स्वर्गात.",
+    "type": "number (1.44.3–4)",
+    "spoken_s": 3.64,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Over 3.0 s; fragment.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "दिलीपाचे तप ब्रह्मदेवांइतके.",
+    "type": "forbidden detail (1.44.10–11)",
+    "spoken_s": 2.48,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Scene 4 escalation.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "ही कथा सांगा, पितर प्रसन्न होतील.",
+    "type": "blessing (1.44.21–22)",
+    "spoken_s": 2.65,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Imperative; scene 10 keeps the reported form.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  }
+]

@@ -1,0 +1,290 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.23,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.8 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Ganga had two fathers. Brahma gave a third."
+          },
+          {
+            "scene": 2,
+            "cer": 0.047,
+            "length_ratio": 0.97,
+            "heard": "Janu's daughter followed Bajiratha under the earth to his forefather's ash."
+          },
+          {
+            "scene": 3,
+            "cer": 0.014,
+            "length_ratio": 1.0,
+            "heard": "Over the wet ash, Brahma spoke. Sagira's sons were saved in heaven while the ocean lasts."
+          },
+          {
+            "scene": 4,
+            "cer": 0.061,
+            "length_ratio": 1.0,
+            "heard": "Sagira never won this wish, nor Enshuman, nor Dilipa, whose top is matched Brahmas."
+          },
+          {
+            "scene": 5,
+            "cer": 0.075,
+            "length_ratio": 0.97,
+            "heard": "Only Bajuratha kept the vow. Brahma named Ganga his eldest daughter, Bajirathi."
+          },
+          {
+            "scene": 6,
+            "cer": 0.143,
+            "length_ratio": 1.02,
+            "heard": "Flowing on three paths, she would be tripod you got to."
+          },
+          {
+            "scene": 7,
+            "cer": 0.034,
+            "length_ratio": 1.0,
+            "heard": "Bath in her, said Brahma, be pure, and give your forefathers water rights."
+          },
+          {
+            "scene": 8,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Brahma left the king poured the water went home to rule and his people rejoiced"
+          },
+          {
+            "scene": 9,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Vishvamitra ended Ganga's tale to Rama as dusk fell."
+          },
+          {
+            "scene": 10,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Those who tell this tale please their forefathers, which friend knows Ganga's third father."
+          }
+        ],
+        "transcripts": [
+          "whisper small"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 12.04,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.2,
+            "letters_per_s": 10.62,
+            "deviation": -0.118
+          },
+          {
+            "scene": 2,
+            "seconds": 4.65,
+            "letters_per_s": 13.76,
+            "deviation": 0.143
+          },
+          {
+            "scene": 3,
+            "seconds": 5.85,
+            "letters_per_s": 11.97,
+            "deviation": -0.006
+          },
+          {
+            "scene": 4,
+            "seconds": 5.58,
+            "letters_per_s": 11.84,
+            "deviation": -0.017
+          },
+          {
+            "scene": 5,
+            "seconds": 5.62,
+            "letters_per_s": 11.91,
+            "deviation": -0.011
+          },
+          {
+            "scene": 6,
+            "seconds": 3.42,
+            "letters_per_s": 12.26,
+            "deviation": 0.018
+          },
+          {
+            "scene": 7,
+            "seconds": 4.75,
+            "letters_per_s": 12.21,
+            "deviation": 0.014
+          },
+          {
+            "scene": 8,
+            "seconds": 5.03,
+            "letters_per_s": 12.94,
+            "deviation": 0.075
+          },
+          {
+            "scene": 9,
+            "seconds": 3.73,
+            "letters_per_s": 11.28,
+            "deviation": -0.063
+          },
+          {
+            "scene": 10,
+            "seconds": 5.38,
+            "letters_per_s": 13.95,
+            "deviation": 0.159
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 22,
+        "window_median": 0.753,
+        "window_min": 0.703,
+        "scene_min": 0.757,
+        "median_f0": 197,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-12-01T08:42:15+0530",
+  "id": 271
+}

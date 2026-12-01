@@ -1,0 +1,291 @@
+{
+  "video": null,
+  "kind": "audio",
+  "mp4_sha256": null,
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "audio": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 3
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 53.01,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.5 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.067,
+            "length_ratio": 1.0,
+            "heard": "गंगेला दोन पिता होते, तीसरा में आला."
+          },
+          {
+            "scene": 2,
+            "cer": 0.071,
+            "length_ratio": 0.96,
+            "heard": "जाहनूची कन्या भगीरता मागे पितरांचा राखे परियंत उतरली।"
+          },
+          {
+            "scene": 3,
+            "cer": 0.098,
+            "length_ratio": 0.95,
+            "heard": "ब्रम्मदेव मनाले, सगर पुत्र तरले, सागरात पाणी असे परियंतते स्वर्गात रहती।"
+          },
+          {
+            "scene": 4,
+            "cer": 0.121,
+            "length_ratio": 1.0,
+            "heard": "सगर, अंशुमान, ब्रह्म देवानित का तपस्वी दिलीब, कुनालाच ही सागले नाही।"
+          },
+          {
+            "scene": 5,
+            "cer": 0.098,
+            "length_ratio": 0.98,
+            "heard": "प्रतिद्या भगी रथाने स्पूरी केली, ब्रह्म देवानी गंगेला त्याची जेश्ठ कन्या केले भागी रथी."
+          },
+          {
+            "scene": 6,
+            "cer": 0.118,
+            "length_ratio": 1.06,
+            "heard": "तीन मार्गान्नी वाहनारीती त्रीपधगाही."
+          },
+          {
+            "scene": 7,
+            "cer": 0.103,
+            "length_ratio": 1.03,
+            "heard": "ब्रह्म्मदेव मढाले स्नान करून शुद्धो पितरान्ना जलान जली दे।"
+          },
+          {
+            "scene": 8,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "राजा ने तरपण केले, नगरीत परतून राज्य केले, प्रजा आनंदली."
+          },
+          {
+            "scene": 9,
+            "cer": 0.12,
+            "length_ratio": 1.08,
+            "heard": "सांस धलताना विश्वा मित्रान्नी रामाला कथा सांगुन सम्पवली।"
+          },
+          {
+            "scene": 10,
+            "cer": 0.103,
+            "length_ratio": 1.0,
+            "heard": "ही कथा सांगणार्याचे पितर प्रसन्न होतात, मित्रान्ना ठाव काहे, गंगेचे तिसरे पिता कोन?"
+          }
+        ],
+        "transcripts": [
+          "QA cache (wav hash)",
+          "whisper large-v3-turbo"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 6.037,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.04,
+            "letters_per_s": 4.93,
+            "deviation": -0.183
+          },
+          {
+            "scene": 2,
+            "seconds": 4.24,
+            "letters_per_s": 6.6,
+            "deviation": 0.093
+          },
+          {
+            "scene": 3,
+            "seconds": 5.92,
+            "letters_per_s": 6.93,
+            "deviation": 0.148
+          },
+          {
+            "scene": 4,
+            "seconds": 5.44,
+            "letters_per_s": 6.07,
+            "deviation": 0.005
+          },
+          {
+            "scene": 5,
+            "seconds": 6.56,
+            "letters_per_s": 6.25,
+            "deviation": 0.035
+          },
+          {
+            "scene": 6,
+            "seconds": 2.64,
+            "letters_per_s": 6.44,
+            "deviation": 0.067
+          },
+          {
+            "scene": 7,
+            "seconds": 4.56,
+            "letters_per_s": 6.36,
+            "deviation": 0.054
+          },
+          {
+            "scene": 8,
+            "seconds": 5.12,
+            "letters_per_s": 5.66,
+            "deviation": -0.062
+          },
+          {
+            "scene": 9,
+            "seconds": 4.32,
+            "letters_per_s": 5.79,
+            "deviation": -0.041
+          },
+          {
+            "scene": 10,
+            "seconds": 5.92,
+            "letters_per_s": 6.59,
+            "deviation": 0.092
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 24,
+        "window_median": 0.723,
+        "window_min": 0.641,
+        "scene_min": 0.707,
+        "median_f0": 180,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    }
+  ],
+  "contact_sheet": null,
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-12-01T08:46:57+0530",
+  "id": 278
+}

@@ -1,0 +1,422 @@
+{
+  "title": "Bhagirathi: Ganga's Third Father | Ramayana Ep 19",
+  "topic": "Bhagiratha, followed by Ganga, enters the depth of the earth where Sagara's sons lie in ash; as her water floods the ash, Brahma declares the sixty thousand saved and in heaven like gods as long as the ocean holds water; Sagara, Anshuman and Dilipa (equal to Brahma in tapas) could not fulfil the vow, Bhagiratha has; Ganga will be his eldest daughter, Bhagirathi, and Tripathaga for her three paths; Brahma bids him bathe, be pure and offer the water rites, and leaves; Bhagiratha performs the rites, returns to rule and his people rejoice; Vishvamitra ends the tale at dusk with its blessing (Valmiki Ramayana 1.44.1–23; Next card 1.45)",
+  "style": "chalk",
+  "language": "en",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "Ganga had two fathers; Brahma gave a third.",
+      "tts": "Gungaa had two fathers; Brahmaa gave a third.",
+      "keywords": [
+        "fathers;",
+        "third."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "One broad vertical cascade of {ganga_light} falls from the top of the frame down the center-left of the middle band, ending in a calm pool. High above it, {brahma_light} glows as a small golden lotus emblem. At the right of the cascade three large simple chalk emblems are stacked with open board between them: a snowy mountain peak at upper right (Himavat), a pair of cupped hands at middle right (Jahnu), and a bright gold circlet at lower right (Bhagiratha), the circlet glowing brightest. At lower left on a flat rock stands one small {bhagiratha} in clean side view facing right, palms joined at chest, face lifted toward the cascade. One king, one river, one lotus, three emblems; open dark board around every element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 21001,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "intro",
+      "swell": true
+    },
+    {
+      "narration": "Jahnu's daughter followed Bhagiratha under the earth, to his forefathers' ash.",
+      "tts": "Jaahnu's daughter followed Bhageeratha under the earth, to his forefathers' ash.",
+      "keywords": [
+        "Jahnu's",
+        "ash."
+      ],
+      "emphasis": "Bhagirathi",
+      "pause": 0.18,
+      "visual": "A deep chasm beneath the earth drawn as steep layered chalk rock walls. A ribbon of {ganga_light} pours down from the upper left into the hollow, where {ash_heaps} lie small and grey at the bottom right. At center on a flat rock ledge walks one solitary {bhagiratha} in clean side view facing right, torso turned slightly back as he glances at the river following him. One king, one river, one ash heap; open board around the king. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 21002,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "Over the wet ash, Brahma spoke: Sagara's sons were saved, in heaven while the ocean lasts.",
+      "tts": "Over the wet ash, Brahmaa spoke: Suggura's sons were saved, in heaven while the ocean lasts.",
+      "keywords": [
+        "saved,",
+        "ocean"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "quote_src": "VR 1.44.2–4 (vulgate)",
+      "visual": "The {ash_heaps} at lower center lie dark and wet, washed by a low silver sheet of {ganga_light}. Above them {brahma_light} hangs as a small golden lotus emblem, its rays falling on the ash; {sagara_sons_lights} rise as small sparks in gentle curving rows from the wet ash toward the lotus. One small {bhagiratha} kneels at lower right in side view facing left, palms joined. A thin calm ocean horizon line crosses the top of the middle band. One king, one lotus, rising sparks only; open board around the king. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "move": "pull",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 21003,
+      "sfx": [
+        {
+          "name": "bell"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise",
+      "swell": true
+    },
+    {
+      "narration": "Sagara never won this wish, nor Anshuman, nor Dilipa, whose tapas matched Brahma's.",
+      "tts": "Suggura never won this wish, nor Unshumaan, nor Dileepa, whose tuppus matched Brahmaa's.",
+      "keywords": [
+        "Anshuman,",
+        "Dilipa,"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "Three kings stand in a row from left to right, each well apart on open board in clean side view facing right toward a thin distant ribbon of {ganga_light} high in the sky: {sagara} at left, {anshuman} in the middle with arms lowered, {dilipa} at right with eyes closed, palms joined in tapas. Each figure is dimmer than the river. Exactly three kings, no other people; open board between the figures. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "transition": "dust",
+      "accent": "ashram",
+      "seed": 21004,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief"
+    },
+    {
+      "narration": "Only Bhagiratha kept the vow. Brahma named Ganga his eldest daughter: Bhagirathi.",
+      "tts": "Only Bhageeratha kept the vow. Brahmaa named Gungaa his eldest daughter: Bhaageerathee.",
+      "keywords": [
+        "daughter:",
+        "Bhagirathi."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "One solitary {bhagiratha} stands at center in three-quarter view with a simple gold circlet on his head, palms joined at chest, face lifted. Above him {brahma_light} glows as a small golden lotus emblem. A broad ribbon of {ganga_light} curls down beside the king and sweeps away in a wide arc behind him, ending near his feet, clear of his body. One king, one lotus, one river; open dark board around them. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "low",
+      "move": "push",
+      "transition": "black",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 21005,
+      "sfx": [
+        {
+          "name": "conch"
+        },
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise",
+      "swell": true
+    },
+    {
+      "narration": "Flowing on three paths, she would be Tripathaga too.",
+      "tts": "Flowing on three paths, she would be Tripathugaa too.",
+      "keywords": [
+        "three",
+        "Tripathaga"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari chalk lettering centered in the middle band; keep each line fully legible and balanced. Place the existing source credit in a smaller clear line beneath the verse. Leave generous plain dark board margins above and below the text block, with open spacing around every line. Vertical 9:16, restrained warm chalk, simple centered layout.",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "गङ्गा त्रिपथगा नाम",
+        "दिव्या भागीरथीति च।",
+        "त्रीन् पथो भावयन्तीति",
+        "तस्मात् त्रिपथगा स्मृता॥"
+      ],
+      "source": "Valmiki Ramayana 1.44.6 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": []
+    },
+    {
+      "narration": "Bathe in her, said Brahma, be pure, and give your forefathers water rites.",
+      "tts": "Bathe in her, said Brahmaa, be pure, and give your forefathers water rites.",
+      "keywords": [
+        "pure,",
+        "rites."
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "quote_src": "VR 1.44.14–15 (vulgate)",
+      "visual": "A wide river of {ganga_light} flows across the middle band. One solitary {bhagiratha} stands waist-deep in it at center-left in clean side view facing right, both arms extended forward, palms cupped, lifting water toward the sky as an offering. {brahma_light} as a small golden lotus emblem floats at upper right, beginning to rise away. One king, one river, one lotus; open board around the king. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "move": "static",
+      "transition": "cut",
+      "accent": "divine",
+      "seed": 21007,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "Brahma left; the king poured the water, went home to rule, and his people rejoiced.",
+      "tts": "Brahmaa left; the king poured the water, went home to rule, and his people rejoiced.",
+      "keywords": [
+        "water,",
+        "rejoiced."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "A small walled city gate of Ayodhya with saffron banners at upper right, flags on open board with nothing overlapping them. One solitary {bhagiratha} rides toward it in a small gilded one-seat chariot drawn by two pale horses, side view facing right, holding the reins himself: solo rider, one-seat chariot, no other people on the chariot. Two townspeople stand at the gate well apart from each other, arms raised in joy. A thin ribbon of {ganga_light} runs along the bottom of the middle band. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "transition": "whip",
+      "accent": "ayodhya",
+      "seed": 21008,
+      "sfx": [
+        {
+          "name": "bell"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "Vishvamitra ended Ganga's tale to Rama as dusk fell.",
+      "tts": "Vishvaamitra ended Gungaa's tale to Raama as dusk fell.",
+      "keywords": [
+        "Vishvamitra",
+        "dusk"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Dusk on the bank of a wide river of {ganga_light}. {vishvamitra} sits on a flat rock at left in three-quarter view, one hand raised as he finishes speaking; {rama_teen} sits at right seen from behind, listening, bow resting on his shoulder. A low orange sun sinks on the horizon between them; open board between the two figures. Exactly two figures, no other people. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "ashram",
+      "seed": 21009,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "Those who tell this tale please their forefathers. Which friend knows Ganga's third father?",
+      "tts": "Those who tell this tale please their forefathers. Which friend knows Gungaa's third father?",
+      "keywords": [
+        "tell",
+        "father?"
+      ],
+      "emphasis": "Which friend knows Ganga's third father?",
+      "pause": 0.18,
+      "quote_src": "VR 1.44.21–22 (vulgate)",
+      "visual": "The cascade of {ganga_light} from the opening frame returns, flowing calmly down the center-left of the middle band; high above it {brahma_light} glows as a small golden lotus emblem. At the right three large chalk emblems are stacked with open board between them: a snowy mountain peak, a pair of cupped hands, a bright gold circlet glowing brightest. Small {sagara_sons_lights} drift as sparks across the top of the middle band. No figures; open dark board around every element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "push",
+      "transition": "erase",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 21010,
+      "sfx": [
+        {
+          "name": "river"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 0,
+    "devanagari": "",
+    "title": "GANGA'S THIRD FATHER",
+    "series": "The Epic in Chalk",
+    "episode": "Episode 19",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.35.16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Ganga is the eldest daughter of Himavat (first father; told in Ep11, C0012); not narrated, supports the hook"
+    },
+    {
+      "ref": "VR 1.43.37–38",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the gods brought Ganga into Jahnu's daughterhood; released through his ears, she is Jahnavi, Jahnu's daughter (second father; Ep18)"
+    },
+    {
+      "ref": "VR 1.44.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the king, followed by Ganga, reached the ocean and entered the depth of the earth where they had been made ash"
+    },
+    {
+      "ref": "VR 1.44.2–3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "as Ganga's water flooded the ash, Brahma, lord of all worlds, said: the sixty thousand sons of great-souled Sagara are saved and have gone to heaven like gods"
+    },
+    {
+      "ref": "VR 1.44.4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "as long as the ocean's water remains in the world, Sagara's sons will remain in heaven like gods"
+    },
+    {
+      "ref": "VR 1.44.5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "this Ganga will be your eldest daughter (दुहिता ज्येष्ठा तव) and will be renowned by the name made from your deed (third father)"
+    },
+    {
+      "ref": "VR 1.44.6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "she is called Tripathaga and divine Bhagirathi; because she makes three paths (त्रीन् पथो भावयन्ती) she is Tripathaga; verse card"
+    },
+    {
+      "ref": "VR 1.44.7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "offer the water to all your forefathers here and discharge the vow (प्रतिज्ञामपवर्जय)"
+    },
+    {
+      "ref": "VR 1.44.8–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "your forefather Sagara, foremost of the righteous, did not win this wish; Anshuman, praying to bring Ganga, did not discharge the vow; nor could your father Dilipa, equal to Brahma in tapas (मत्तुल्यतपसा)"
+    },
+    {
+      "ref": "VR 1.44.12–13",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "you have accomplished the vow and won the highest renown; the descent of Ganga is your deed (not narrated beyond 'kept the vow')"
+    },
+    {
+      "ref": "VR 1.44.14–15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "bathe yourself in this water, be pure, gain merit; perform the water rites for all your forefathers; Brahma takes leave"
+    },
+    {
+      "ref": "VR 1.44.16–18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Brahma returned to his world as he had come; Bhagiratha performed the water rites in due order, and, pure, entered his city and ruled his kingdom"
+    },
+    {
+      "ref": "VR 1.44.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the people rejoiced at having him as king"
+    },
+    {
+      "ref": "VR 1.44.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishvamitra: thus, Rama, I have told you the story of Ganga in full; be well, the twilight hour is passing"
+    },
+    {
+      "ref": "VR 1.44.21–23",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "phalashruti: whoever tells it to others, his forefathers and the gods are pleased; whoever hears it gains every wish, sins perish, life and fame grow"
+    },
+    {
+      "ref": "VR 1.45.1–15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Next card only, not narrated: night passes, they cross the Tripathaga, reach Vishala; Vishvamitra begins the tale of Diti's and Aditi's sons (the churning)"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४४&action=raw (fetched 2026-12-01)",
+    "https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga44/balasans44.htm (fetched 2026-12-01)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Supplemental/ChalkboardSE.ttc",
+    "caption_font_index": 2,
+    "caption_size": 76,
+    "caption_max_chars": 24
+  },
+  "loop": "sentence",
+  "engagement_question": "Which friend knows Ganga's third father?",
+  "next_card": "Next: The Churning",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 49,
+      "finding": "F1",
+      "how": "Partly applied. Stake in the first sentence (Ganga had two fathers; Brahma gave a third.); first reveal (Brahma: Sagara's sons in heaven while the ocean lasts, scene 3) starts at about 8.8 s, inside the 8–10 s rule; the hook loop closes at scene 5 (about 20.8 s). The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default and sarga 44 has enough distinct beats (declaration, three failed kings, names, rites, return, Vishvamitra's close). Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F2",
+      "how": "Applied. Hook (Ganga had two fathers; Brahma gave a third.) is 2.82 s by lint, under the 3.0 s limit (above the 2.2 s advisory, warning only), written natively as one short line, a relationship reversal (Ganga's third father). Frame 0 is the cascade with the lotus emblem and the three father-emblems, readable muted, at least 70% drawn (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 49,
+      "finding": "F12",
+      "how": "Partly applied. 52.23 s by lint, the lower part of the approved 45–55 s window, not below 45 s. Cut for length: Brahma's praise of renown and the 'seat of dharma' (1.44.12–13 beyond 'kept the vow'), the full phalashruti list (1.44.21–23 beyond the forefathers' pleasure). Conflict noted: A3 says the lower half of 35–55; the approved rule (45–55 s) wins."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 49,
+      "finding": "F13",
+      "how": "Applied. Last spoken line is a question (Which friend knows Ganga's third father?) answered in scene 5 (Bhagiratha: Ganga becomes his eldest daughter, Bhagirathi, 1.44.5); it is the scene-10 on-screen title. It follows the sarga's own blessing on those who tell the tale (1.44.21–22), so the share prompt rests on the text. Compare shares/reach with Ep18."
+    }
+  ],
+  "estimated_seconds": 52.23
+}

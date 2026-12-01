@@ -1,0 +1,207 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 53.77,
+  "frames": 1613,
+  "first_word": 0.15,
+  "hook_end": 3.43,
+  "verses": [
+    {
+      "index": 5,
+      "start": 27.37,
+      "end": 30.81
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.06,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.43,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.06,
+      "cut": 3.61,
+      "end": 9.15,
+      "draw_end": 4.41,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.61,
+      "narration_end": 8.97,
+      "kind": "story",
+      "image": 1,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "emphasis": "భాగీరథి"
+    },
+    {
+      "start": 9.15,
+      "cut": 9.15,
+      "end": 13.81,
+      "draw_end": 9.95,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 9.15,
+      "narration_end": 13.63,
+      "kind": "story",
+      "image": 2,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 13.81,
+      "cut": 13.81,
+      "end": 20.18,
+      "draw_end": 14.61,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.81,
+      "narration_end": 20.13,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 20.18,
+      "cut": 20.63,
+      "end": 26.82,
+      "draw_end": 21.43,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 20.63,
+      "narration_end": 27.19,
+      "kind": "story",
+      "image": 4,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 26.82,
+      "cut": 27.37,
+      "end": 30.81,
+      "draw_end": 29.97,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 27.37,
+      "narration_end": 30.41,
+      "kind": "verse",
+      "image": 5
+    },
+    {
+      "start": 30.81,
+      "cut": 30.81,
+      "end": 35.82,
+      "draw_end": 31.61,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 30.81,
+      "narration_end": 35.45,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "static",
+      "accent": "divine"
+    },
+    {
+      "start": 35.82,
+      "cut": 35.95,
+      "end": 41.73,
+      "draw_end": 36.75,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 35.95,
+      "narration_end": 41.55,
+      "kind": "story",
+      "image": 7,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ayodhya"
+    },
+    {
+      "start": 41.73,
+      "cut": 41.73,
+      "end": 45.12,
+      "draw_end": 42.408,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 41.73,
+      "narration_end": 45.49,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram"
+    },
+    {
+      "start": 45.12,
+      "cut": 45.67,
+      "end": 53.77,
+      "draw_end": 46.47,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 45.67,
+      "narration_end": 52.79,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "గంగ మూడో తండ్రి ఎవరో మీ మిత్రులకు తెలుసా?"
+    }
+  ]
+}

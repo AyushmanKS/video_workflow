@@ -1,0 +1,117 @@
+[
+  {
+    "text": "గంగకు ఇద్దరు తండ్రులు, ఇక మూడోవాడు.",
+    "type": "contradiction / relationship reversal (1.35.16, 1.43.37–38, 1.44.5)",
+    "spoken_s": 2.87,
+    "scores": {
+      "curiosity": 5,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 4,
+      "resonance": 5,
+      "accuracy": 5
+    },
+    "total": 28,
+    "selected": true,
+    "visual_hook": true,
+    "reasoning": "Selected. Written short natively ('and now a third'); Brahma is named in scene 3. Pays off Ep18 (జాహ్నవి) and 'తర్వాత: భాగీరథి'.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01",
+    "hook_to_payoff": "Opens the main loop (who is Ganga's third father, and why?). Scene 2 pays off Ep18 (Jahnu's daughter, Jahnavi); scene 3 is the first reveal (Brahma: Sagara's sons in heaven while the ocean lasts) at about 7.8–8.8 s; scene 4 escalates (three kings failed); scene 5 closes the hook loop (his eldest daughter, Bhagirathi) at about 25 s; a second loop (Brahma's command of the water rites, scene 7) closes in scene 8 at about 80% of runtime; the closing question re-asks the hook. 'Next episode' is not the payoff."
+  },
+  {
+    "text": "ముగ్గురు రాజులు ఓడారు; నాలుగోవాడు గెలిచాడు.",
+    "type": "contrast (1.44.8–12)",
+    "spoken_s": 3.21,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 4,
+      "specificity": 4,
+      "speed": 1,
+      "resonance": 4,
+      "accuracy": 4
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Over 3.0 s; contest framing not in the text.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "గంగకు మూడు పేర్లు ఎందుకు?",
+    "type": "question (1.43.38, 1.44.6)",
+    "spoken_s": 1.86,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 2,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 22,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Soft stake.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "అరవై వేల మంది, సముద్రం ఉన్నంత వరకు స్వర్గంలో.",
+    "type": "number (1.44.3–4)",
+    "spoken_s": 3.88,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 4,
+      "specificity": 5,
+      "speed": 1,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 21,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Over 3.0 s; fragment.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "దిలీపుని తపస్సు బ్రహ్మంతదే.",
+    "type": "forbidden detail (1.44.10–11)",
+    "spoken_s": 2.36,
+    "scores": {
+      "curiosity": 4,
+      "emotion": 3,
+      "specificity": 4,
+      "speed": 5,
+      "resonance": 3,
+      "accuracy": 5
+    },
+    "total": 24,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Dilipa little known; scene 4 escalation.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  },
+  {
+    "text": "ఈ కథ చెబితే పితరులకు ప్రీతి.",
+    "type": "blessing (1.44.21–22)",
+    "spoken_s": 2.36,
+    "scores": {
+      "curiosity": 3,
+      "emotion": 3,
+      "specificity": 3,
+      "speed": 5,
+      "resonance": 4,
+      "accuracy": 5
+    },
+    "total": 23,
+    "selected": false,
+    "visual_hook": false,
+    "reasoning": "Set as scene 10 lead-in.",
+    "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+    "added": "2026-12-01"
+  }
+]
