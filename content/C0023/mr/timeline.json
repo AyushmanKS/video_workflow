@@ -1,0 +1,221 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 55.93,
+  "frames": 1677,
+  "first_word": 0.15,
+  "hook_end": 2.95,
+  "verses": [
+    {
+      "index": 7,
+      "start": 32.13,
+      "end": 37.44
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.13,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.95,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.13,
+      "cut": 3.13,
+      "end": 8.35,
+      "draw_end": 3.93,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.13,
+      "narration_end": 8.17,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": "pull",
+      "accent": "ashram",
+      "emphasis": "दितीचा संकल्प"
+    },
+    {
+      "start": 8.35,
+      "cut": 8.35,
+      "end": 13.17,
+      "draw_end": 9.15,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.35,
+      "narration_end": 12.99,
+      "kind": "story",
+      "image": 2,
+      "shot": "WS",
+      "move": "static",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 13.17,
+      "cut": 13.17,
+      "end": 17.91,
+      "draw_end": 13.97,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.17,
+      "narration_end": 17.73,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 17.91,
+      "cut": 17.91,
+      "end": 21.64,
+      "draw_end": 18.656,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 17.91,
+      "narration_end": 21.59,
+      "kind": "story",
+      "image": 4,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 21.64,
+      "cut": 22.09,
+      "end": 27.15,
+      "draw_end": 22.89,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 22.09,
+      "narration_end": 26.97,
+      "kind": "story",
+      "image": 5,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "divine"
+    },
+    {
+      "start": 27.15,
+      "cut": 27.15,
+      "end": 31.58,
+      "draw_end": 27.95,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 27.15,
+      "narration_end": 31.95,
+      "kind": "story",
+      "image": 6,
+      "shot": "CU",
+      "move": "shake",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 31.58,
+      "cut": 32.13,
+      "end": 37.44,
+      "draw_end": 35.847,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 32.13,
+      "narration_end": 37.17,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 37.44,
+      "cut": 37.57,
+      "end": 43.1,
+      "draw_end": 38.37,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 37.57,
+      "narration_end": 43.25,
+      "kind": "story",
+      "image": 8,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine"
+    },
+    {
+      "start": 43.1,
+      "cut": 43.65,
+      "end": 50.08,
+      "draw_end": 44.45,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 43.65,
+      "narration_end": 50.45,
+      "kind": "story",
+      "image": 9,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 50.08,
+      "cut": 50.63,
+      "end": 55.93,
+      "draw_end": 51.43,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 50.63,
+      "narration_end": 54.95,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "मित्रांनो, मरुतांचे नाव कोणी ठेवले?"
+    }
+  ]
+}

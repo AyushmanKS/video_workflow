@@ -296,6 +296,31 @@
       "prompt": "sage Jahnu, a majestic Indian sacrificer with warm brown skin, a calm stern face with clear chalk-drawn eyes, brows and nose, a short neat dark beard, long dark hair in a high topknot, a plain cream dhoti and upper cloth with a sacred thread, exactly two arms",
       "source_episode": "C0020",
       "notes": "Jahnu drinks the Ganga that floods his sacrificial enclosure (VR 1.43.34-36). Solo figure in the scene; keep both cupped hands raised clear of the body and altar on open board; the river shown as water, never a woman."
+    },
+    "diti": {
+      "prompt": "Diti, a grave Indian ascetic woman of middle age with warm brown skin, clear chalk-drawn eyes, brows, nose and a calm sorrowful mouth, her black hair in a simple knot at the back of her head, a plain full-length ochre cotton robe with its end drawn over one shoulder, bare neck and bare wrists, both forearms free of the robe, exactly two arms, no jewellery",
+      "source_episode": "C0023",
+      "notes": "Diti, mother of the Daityas (VR 1.46). Human ascetic, never glamorous or sensual; defined hatched face so it does not become a hollow oval in the chalk conversion. Plain ochre robe differs from Sumati (pale ochre with red border) and Uma. Aged and thinner in scenes 4-5 and 11: add 'thinner, with a few grey strands'. Sleeping scene (6): clean side view, light only for the womb (never anatomy)."
+    },
+    "kashyapa": {
+      "prompt": "the sage Kashyapa, an elderly Indian sage with warm brown skin, clear chalk-drawn eyes, brows and nose, a long white beard ending above his chest, black-and-grey hair in a topknot, a plain bark-cloth robe over one shoulder and bark-cloth dhoti, a wooden water pot beside him, bare wrists, exactly two arms",
+      "source_episode": "C0023",
+      "notes": "Kashyapa, Diti's husband (VR 1.46). Beard shorter than Valmiki and Vasishtha (ends above the chest), bark-cloth rather than saffron or white; no staff or deerskin (Vishvamitra). Gesturing hand held clear of the robe for rigging."
+    },
+    "indra_orb": {
+      "prompt": "Indra shown only as one radiant golden orb of chalk light with a soft round halo and thin golden lightning threads glowing inside it, a smooth round glowing form",
+      "source_episode": "C0023",
+      "notes": "Deity rule: Indra is never a figure (as in C0022). One orb; the rig moves it as an element (drift, bow, brightness flicker). Gestures are drawn as soft beams of light from the orb."
+    },
+    "maruts_ribbons": {
+      "prompt": "seven pale chalk ribbons of wind, each with one tiny bright spark at its head, streaming upward and outward in seven separate directions well apart from one another",
+      "source_episode": "C0023",
+      "notes": "The seven Maruts (VR 1.47) as symbolic wind, never figures. Keep ribbons well apart so each can sway on its own."
+    },
+    "seed_light": {
+      "prompt": "a single small seed of warm golden light glowing inside a soft round glow",
+      "source_episode": "C0023",
+      "notes": "The unborn child as light only (VR 1.46.18-20): never anatomy. Splits into seven small bright sparks pushed apart in a ring."
     }
   },
   "rules": [

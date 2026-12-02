@@ -1,0 +1,136 @@
+[
+ {
+  "text": "दिति ने इंद्र-वध माँगा, इंद्र ने सेवा की।",
+  "type": "contradiction / relationship reversal (1.46.2–3, 9–11)",
+  "spoken_s": 2.78,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. A contradiction about a relationship (performance rule 5): she wants Indra dead and Indra is her servant. True to 1.46.2–3 and 9–11, stake in the first sentence, and frame 0 shows exactly that (Diti in tapas, the Indra orb bringing fruit and water). Written natively: इंद्र-वध is the compact Hindi for शक्रहन्तृ; honorific plural for Indra and Kashyapa throughout.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01",
+  "hook_to_payoff": "Opens the main loop (why would Indra serve the woman who wants him dead?). Scene 2 answers why she wants it (her sons slain) and scene 3 turns the stake (a thousand years of purity) inside 8–10 s; scene 6 is the turn (she sleeps impure; Indra laughs); scene 7 closes the hook loop (he was waiting for that opening and cuts the embryo into seven); scenes 9–10 resolve the story (Diti blames herself; the Maruts) by about 90% of runtime. 'Next episode' is not the payoff."
+ },
+ {
+  "text": "इंद्र ने अजन्मे शिशु के सात टुकड़े किए।",
+  "type": "bold claim (1.46.18–19)",
+  "spoken_s": 2.94,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 27,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "The most shocking line, but it gives the payoff away in second one and frame 0 would have to be the cutting itself, which the series draws as light only. Used as scene 7.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "“मा रुद,” इंद्र बोले, और वज्र चलता रहा।",
+  "type": "in medias res, quoted (1.46.20)",
+  "spoken_s": 2.94,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 5,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Strong in medias res and the episode's verse (1.46.20), but without Diti and the vow the viewer has no stake yet. Kept as scene 8 with the verse card.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "हज़ार बरस में बस दस बाकी थे।",
+  "type": "number (1.46.12, 16)",
+  "spoken_s": 2.29,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Specific and true (दशोने, 1.46.12), but the number reads as a set-up, not a stake. Folded into scene 5.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "माँ ने दोष खुद पर क्यों लिया?",
+  "type": "question (1.47.1–2)",
+  "spoken_s": 1.96,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Best curiosity and the hookscore winner, but it hides who and what, and frame 0 would be abstract. Kept as the self-blame payoff (scene 10).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "उल्टा सोई, और गर्भ के सात टुकड़े हुए।",
+  "type": "forbidden detail (1.46.16–17)",
+  "spoken_s": 2.94,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 2,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True to 1.46.16 but odd out of context and risks reading as comic; the reversal is shown in scene 6 instead.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "मरुतों का नाम उनके शत्रु ने रखा।",
+  "type": "text versus belief (1.47.7)",
+  "spoken_s": 2.45,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 2,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 4
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Clever and true (1.47.7, 'the name you made'), but 'enemy' overstates: Indra and Diti part reconciled (1.47.8–9). Turned into the closing share question.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ }
+]

@@ -1,0 +1,136 @@
+[
+ {
+  "text": "ఇంద్రవధ కోరిన దితికి ఇంద్రుడి సేవ.",
+  "type": "contradiction / relationship reversal (1.46.2–3, 9–11)",
+  "spoken_s": 2.87,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 28,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. A contradiction about a relationship (performance rule 5): she wants Indra dead and Indra is her servant. True to 1.46.2–3 and 9–11, stake in the first sentence, and frame 0 shows exactly that (Diti in tapas, the Indra orb bringing fruit and water). Written natively; verbless to stay under 3.0 s (ఇంద్రవధ ~ శక్రహంతృ). Native check wanted (unreviewed-language).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01",
+  "hook_to_payoff": "Opens the main loop (why would Indra serve the woman who wants him dead?). Scene 2 answers why she wants it (her sons slain) and scene 3 turns the stake (a thousand years of purity) inside 8–10 s; scene 6 is the turn (she sleeps impure; Indra laughs); scene 7 closes the hook loop (he was waiting for that opening and cuts the embryo into seven); scenes 9–10 resolve the story (Diti blames herself; the Maruts) by about 90% of runtime. 'Next episode' is not the payoff."
+ },
+ {
+  "text": "పుట్టని బిడ్డను ఇంద్రుడు ఏడు ముక్కలు చేశాడు.",
+  "type": "bold claim (1.46.18–19)",
+  "spoken_s": 3.54,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "The most shocking line, but it gives the payoff away in second one and frame 0 would have to be the cutting itself, which the series draws as light only. Used as scene 7. Over 3.0 s by lint (fails the hook limit).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "“ఏడవకు” అంటూ ఇంద్రుడు కోస్తూనే ఉన్నాడు.",
+  "type": "in medias res, quoted (1.46.20)",
+  "spoken_s": 3.04,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 5,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Strong in medias res and the episode's verse (1.46.20), but without Diti and the vow the viewer has no stake yet. Kept as scene 8 with the verse card. Over 3.0 s by lint (fails the hook limit).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "వెయ్యేళ్ళకు పదేళ్ళే మిగిలాయి.",
+  "type": "number (1.46.12, 16)",
+  "spoken_s": 2.36,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Specific and true (दशोने, 1.46.12), but the number reads as a set-up, not a stake. Folded into scene 5.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "తప్పు తనదేనని తల్లి ఎందుకంది?",
+  "type": "question (1.47.1–2)",
+  "spoken_s": 2.53,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Best curiosity and the hookscore winner, but it hides who and what, and frame 0 would be abstract. Kept as the self-blame payoff (scene 10).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "తలకిందుల నిద్ర, ఏడు ముక్కలైన గర్భం.",
+  "type": "forbidden detail (1.46.16–17)",
+  "spoken_s": 3.04,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 2,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 19,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True to 1.46.16 but odd out of context and risks reading as comic; the reversal is shown in scene 6 instead. Over 3.0 s by lint (fails the hook limit).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ },
+ {
+  "text": "మరుత్తులకు పేరిచ్చింది శత్రువే.",
+  "type": "text versus belief (1.47.7)",
+  "spoken_s": 2.53,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 2,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 4
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Clever and true (1.47.7, 'the name you made'), but 'enemy' overstates: Indra and Diti part reconciled (1.47.8–9). Turned into the closing share question.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-01"
+ }
+]
