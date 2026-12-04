@@ -1,0 +1,27 @@
+[
+  {
+    "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0021/mr/C0021-mr.mp4",
+    "platform": "youtube",
+    "id": "W1AWCKHb7nQ",
+    "url": "https://www.youtube.com/shorts/W1AWCKHb7nQ",
+    "privacy": "private",
+    "scheduled_for": "2026-12-03T07:00:00Z",
+    "time": "2026-12-02 15:57:20",
+    "verified": {
+      "privacy": "private",
+      "publishAt": "2026-12-03T07:00:00Z"
+    },
+    "playlist": "PLWVy3EI3zAVs",
+    "language_playlist": "PLDTLU8q5QFsI",
+    "thumbnail": "set"
+  },
+  {
+    "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0021/mr/C0021-mr.mp4",
+    "platform": "instagram",
+    "id": "17942622018405648",
+    "url": "https://www.instagram.com/reel/DgfrssVyv6g/",
+    "privacy": "public",
+    "media_product_type": "REELS",
+    "time": "2026-12-03T17:38:07+0000"
+  }
+]
