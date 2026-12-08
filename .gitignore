@@ -18,6 +18,8 @@ out/
 content/**/*.mp4
 content/**/*.wav
 content/**/*.png
+content/**/*.jpg
+content/**/*.jpeg
 content/**/*.aiff
 content/**/audio/
 content/**/img/

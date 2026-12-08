@@ -1,0 +1,462 @@
+{
+ "_doc": "C0024 chalk-puppet rig (engine v3). One shot per scene; scene 8 is the verse card and has no shot. Head nods on Ahalya, Indra, Vishvamitra and Gautama were tried twice (hand-placed and mask-fitted head parts) and dropped: rig QA found torn strokes at veils and long beards on every one. Motion is slow camera pushes on every shot plus glows on the sacred fire (02), the gold sage outline (04), Gautama's blazing outline (06), the curse orb (07) and the far glow (09). Coordinates are normalized x, y on the full 768x1344 still.",
+ "shots": [
+  {
+   "scene": 0,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 1,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.04,
+    "fy": 0.0
+   }
+  },
+  {
+   "scene": 2,
+   "transition": "crossfade",
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.57,
+       0.45
+      ],
+      [
+       0.5647,
+       0.4691
+      ],
+      [
+       0.5495,
+       0.4854
+      ],
+      [
+       0.5268,
+       0.4962
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.4732,
+       0.4962
+      ],
+      [
+       0.4505,
+       0.4854
+      ],
+      [
+       0.4353,
+       0.4691
+      ],
+      [
+       0.43,
+       0.45
+      ],
+      [
+       0.4353,
+       0.4309
+      ],
+      [
+       0.4505,
+       0.4146
+      ],
+      [
+       0.4732,
+       0.4038
+      ],
+      [
+       0.5,
+       0.4
+      ],
+      [
+       0.5268,
+       0.4038
+      ],
+      [
+       0.5495,
+       0.4146
+      ],
+      [
+       0.5647,
+       0.4309
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.12,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.6,
+     "line": 2,
+     "frac": 0.2
+    }
+   ],
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 3,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.04,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 4,
+   "transition": "erase",
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.85,
+       0.27
+      ],
+      [
+       0.8409,
+       0.3044
+      ],
+      [
+       0.8149,
+       0.3336
+      ],
+      [
+       0.7759,
+       0.3531
+      ],
+      [
+       0.73,
+       0.36
+      ],
+      [
+       0.6841,
+       0.3531
+      ],
+      [
+       0.6451,
+       0.3336
+      ],
+      [
+       0.6191,
+       0.3044
+      ],
+      [
+       0.61,
+       0.27
+      ],
+      [
+       0.6191,
+       0.2356
+      ],
+      [
+       0.6451,
+       0.2064
+      ],
+      [
+       0.6841,
+       0.1869
+      ],
+      [
+       0.73,
+       0.18
+      ],
+      [
+       0.7759,
+       0.1869
+      ],
+      [
+       0.8149,
+       0.2064
+      ],
+      [
+       0.8409,
+       0.2356
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.5,
+     "line": 4,
+     "frac": 0.3
+    }
+   ],
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": -0.04
+   }
+  },
+  {
+   "scene": 5,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.04,
+    "fy": -0.03
+   }
+  },
+  {
+   "scene": 6,
+   "transition": "cut",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": -0.02,
+    "fy": 0.0
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.03,
+       0.22
+      ],
+      [
+       0.45,
+       0.22
+      ],
+      [
+       0.45,
+       0.93
+      ],
+      [
+       0.03,
+       0.93
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.15,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.5,
+     "line": 6,
+     "frac": 0.3
+    }
+   ]
+  },
+  {
+   "scene": 7,
+   "transition": "erase",
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.87,
+       0.41
+      ],
+      [
+       0.8616,
+       0.4368
+      ],
+      [
+       0.8378,
+       0.4595
+      ],
+      [
+       0.8021,
+       0.4747
+      ],
+      [
+       0.76,
+       0.48
+      ],
+      [
+       0.7179,
+       0.4747
+      ],
+      [
+       0.6822,
+       0.4595
+      ],
+      [
+       0.6584,
+       0.4368
+      ],
+      [
+       0.65,
+       0.41
+      ],
+      [
+       0.6584,
+       0.3832
+      ],
+      [
+       0.6822,
+       0.3605
+      ],
+      [
+       0.7179,
+       0.3453
+      ],
+      [
+       0.76,
+       0.34
+      ],
+      [
+       0.8021,
+       0.3453
+      ],
+      [
+       0.8378,
+       0.3605
+      ],
+      [
+       0.8616,
+       0.3832
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.15,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.5,
+     "line": 7,
+     "frac": 0.2
+    }
+   ],
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.06,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 9,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": 0.04
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.89,
+       0.07
+      ],
+      [
+       0.8831,
+       0.0891
+      ],
+      [
+       0.8636,
+       0.1054
+      ],
+      [
+       0.8344,
+       0.1162
+      ],
+      [
+       0.8,
+       0.12
+      ],
+      [
+       0.7656,
+       0.1162
+      ],
+      [
+       0.7364,
+       0.1054
+      ],
+      [
+       0.7169,
+       0.0891
+      ],
+      [
+       0.71,
+       0.07
+      ],
+      [
+       0.7169,
+       0.0509
+      ],
+      [
+       0.7364,
+       0.0346
+      ],
+      [
+       0.7656,
+       0.0238
+      ],
+      [
+       0.8,
+       0.02
+      ],
+      [
+       0.8344,
+       0.0238
+      ],
+      [
+       0.8636,
+       0.0346
+      ],
+      [
+       0.8831,
+       0.0509
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.6,
+     "line": 9,
+     "frac": 0.6
+    }
+   ]
+  },
+  {
+   "scene": 10,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": 0.03
+   }
+  }
+ ]
+}

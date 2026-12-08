@@ -321,6 +321,31 @@
       "prompt": "a single small seed of warm golden light glowing inside a soft round glow",
       "source_episode": "C0023",
       "notes": "The unborn child as light only (VR 1.46.18-20): never anatomy. Splits into seven small bright sparks pushed apart in a ring."
+    },
+    "gautama": {
+      "prompt": "the sage Gautama, an elderly Indian sage with warm brown skin, clear chalk-drawn eyes, heavy brows, a straight nose and a stern weathered mouth, a long grey-white beard ending at mid-chest, black-and-grey hair in a topknot, three horizontal ash lines across his forehead, a rust-brown bark-cloth robe over one shoulder and bark-cloth dhoti, bare neck and bare wrists, exactly two arms",
+      "source_episode": "C0024",
+      "notes": "Gautama, Ahalya's husband (VR 1.47-48). Beard longer and greyer than Kashyapa, rust-brown bark cloth and forehead ash lines to tell them apart; no staff or deerskin (Vishvamitra), no rudraksha. Gesturing arm held clear of the robe for rigging. Curse shown by gesture and light only, never a bodily injury."
+    },
+    "indra_gautama_form": {
+      "prompt": "a sage in the exact likeness of Gautama, an elderly Indian sage with warm brown skin, clear chalk-drawn eyes, heavy brows, a straight nose, a long grey-white beard ending at mid-chest, black-and-grey hair in a topknot, three horizontal ash lines across his forehead, a rust-brown bark-cloth robe and dhoti, exactly two arms, the whole outline of the figure edged with a thin line of bright gold chalk and a few thin golden lightning threads glowing inside the robe",
+      "source_episode": "C0024",
+      "notes": "Indra in Gautama's form (इन्द्रः... मुनिवेषधरः, VR 1.47.17-19). Same face and clothes as {gautama} so the disguise reads; only the thin gold edge and lightning threads mark him. Never Indra's own face or body; nothing intimate shown. After the curse he is the series' {indra_orb}. Keep the gold edge on every frame so he is never confused with the real Gautama."
+    },
+    "ahalya": {
+      "prompt": "Ahalya, a grave Indian hermitage wife of middle age with warm brown skin, clear chalk-drawn eyes, brows, nose and a calm knowing mouth, black hair in a simple knot at the back of her head, a plain full-length warm cream-white cotton sari with a thin dark-green border and its end drawn over her head and falling behind her shoulders, bare neck and bare wrists, both forearms free of the sari, exactly two arms, no jewellery",
+      "source_episode": "C0024",
+      "notes": "Ahalya (VR 1.47-48). Human ascetic wife, never glamorous or sensual; defined hatched face so it does not become a hollow oval. Cream-white with green border differs from Diti (ochre), Sumati (pale ochre, red border) and Uma. Face and joined hands only in the recognition scene; nothing intimate shown. Sari end behind the shoulders so the raised forearm stays free."
+    },
+    "ahalya_ash_outline": {
+      "prompt": "the faint outline of a woman lying on her side on a bed of grey ash, drawn only as a thin dotted chalk line with soft grey ash smudges around it and a little ash dust lifting in a thin curl of wind, almost invisible against the dark board",
+      "source_episode": "C0024",
+      "notes": "Ahalya under the curse (VR 1.48.29-30): unseen (अदृश्या), living on air, lying in ash, never stone (the stone Ahalya is a later tradition). Outline only, no face, no body fill, no anatomy. The rig moves the ash dust and wind curl as elements."
+    },
+    "empty_hermitage": {
+      "prompt": "a deserted forest hermitage among old trees, a few broken thatched grass huts with sagging roofs, a cold empty stone fire-pit, an untended low clay altar, creepers climbing over a leaning wooden fence and a hut doorway with a bare door post, soft grey chalk, still and silent",
+      "source_episode": "C0024",
+      "notes": "Gautama's hermitage near Mithila (VR 1.48.15-16), empty and ancient. Same hut doorway framing in scenes 1, 10 and 11 (composition loop). Living version in scene 3: same huts whole with fresh thatch, a lit fire, warm glow. No figures in the token itself."
     }
   },
   "rules": [

@@ -1,0 +1,117 @@
+[
+ {
+  "text": "She knew it was Indra. She still said yes.",
+  "type": "forbidden detail / relationship contradiction (1.48.19)",
+  "spoken_s": 2.66,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 30,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Forbidden-detail hook about a relationship (performance rule 5) and the episode's no-softening core: मुनिवेषं सहस्राक्षं विज्ञाय… मतिं चकार (1.48.19). Stake in the first sentence; frame 0 shows Ahalya at the threshold facing the gold-edged false Gautama, readable muted. hookscore.py (English-only, 2026-12-07): 35/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-07",
+  "hook_to_payoff": "Opens the main loop (who was she, and what did her yes cost?). Scene 3 answers who she is inside 8–10 s (Gautama's wife, Ahalya, in this very hermitage); scenes 4–5 close the hook (Indra in Gautama's guise; she recognised him and, eager for the king of gods, agreed, 1.48.19); scene 7 is the turn (Gautama at the door); scenes 8–10 pay off by about 90% of runtime (Indra's curse, Ahalya unseen in ash, release at Rama's coming). 'Next episode' is not the payoff."
+ },
+ {
+  "text": "Not stone. Valmiki's Ahalya lay unseen in ash.",
+  "type": "text versus belief (1.48.30)",
+  "spoken_s": 2.99,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True and resonant (1.48.30 भस्मशायिनी, अदृश्या), but text-versus-belief is rationed to once every 4–5 episodes and it gives the ending first; kept as the opening of scene 10. hookscore.py (English-only, 2026-12-07): 34/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-07"
+ },
+ {
+  "text": "One sage cursed a god and his own wife.",
+  "type": "bold claim (1.48.27–30)",
+  "spoken_s": 2.49,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True (1.48.27–30) but generic; the who and why are hidden and frame 0 would need two curses at once. hookscore.py (English-only, 2026-12-07): 34/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-07"
+ },
+ {
+  "text": "Indra came to her in her husband's form.",
+  "type": "in medias res (1.48.17, 27)",
+  "spoken_s": 2.57,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Accurate (मुनिवेषधरो 1.48.17; मम रूपं समास्थाय 1.48.27) and visual, but it frames Ahalya as deceived, which the next verse contradicts; risks a misleading first impression. Used as scene 4. hookscore.py (English-only, 2026-12-07): 32/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-07"
+ },
+ {
+  "text": "Thousands of years, living on air, unseen.",
+  "type": "number (1.48.29–30)",
+  "spoken_s": 2.74,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Specific and true but abstract without who and why; becomes the verse-card line (scene 9). hookscore.py (English-only, 2026-12-07): 31/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-07"
+ },
+ {
+  "text": "Why did a sage curse his own wife?",
+  "type": "question (1.48.29)",
+  "spoken_s": 2.16,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 2,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Clear curiosity but low specificity and hides the episode's forbidden detail. hookscore.py (English-only, 2026-12-07): 36/100 WEAK (hookscore winner); advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-07"
+ }
+]

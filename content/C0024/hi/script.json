@@ -1,0 +1,424 @@
+{
+  "title": "अहल्या का शाप: गौतम के रूप में इंद्र | रामायण भाग 22",
+  "topic": "At Vishala King Sumati welcomes Vishvamitra and the princes for a night; next day, in a grove outside Mithila, Rama sees an ancient, deserted hermitage and asks whose it was; Vishvamitra tells him it was Gautama's, where he lived in tapas with Ahalya; knowing Gautama was away, Indra came in the sage's guise and asked Ahalya for union; she recognised Indra and, eager for the king of gods, consented, then begged him to leave quickly and protect them both from Gautama; Indra, laughing, left and met Gautama at the door, back from his bath and blazing like fire; Gautama cursed Indra for taking his form, and Indra's manhood fell at once; he cursed Ahalya to live many thousands of years in that hermitage, living on air, without food, lying on ash, unseen by all beings, until Rama's coming purifies her and, by welcoming him, she regains her own form; Gautama left for the Himalayas (Valmiki Ramayana 1.47.11–22, 1.48.1–33; Next card 1.49.11–17)",
+  "style": "chalk",
+  "language": "hi",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "वह जानती थी, ये इंद्र हैं। फिर भी हाँ कही।",
+      "keywords": [
+        "इंद्र",
+        "हाँ"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The forbidden moment in one frame. A small thatched hermitage hut among trees; its doorway fills the centre. At left, {ahalya} stands at the threshold in three-quarter view, one hand resting on the door post, eyes level and knowing. At right, {indra_gautama_form} stands facing her, his open palm lowered, a little distance between them. Exactly two figures, both with clear faces; nothing intimate shown; open dark board between them and around the roof. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 24001,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "intro",
+      "swell": true
+    },
+    {
+      "narration": "सुमति का सत्कार पाकर, राम ने मिथिला के पास सूना आश्रम देखा।",
+      "keywords": [
+        "सुमति",
+        "आश्रम"
+      ],
+      "emphasis": "अहल्या का शाप",
+      "pause": 0.18,
+      "visual": "The empty hermitage. At left on a forest path stand exactly three figures in three-quarter view, side by side with a little space between each: {vishvamitra}, then {rama_teen} pointing one arm toward the right, then {lakshmana_teen} with his bow. At right, among old trees, {empty_hermitage}. On the far left horizon, small distant palace roofs of Vishala. Three figures, one empty hermitage; open board around every figure and the pointing arm. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "transition": "dust",
+      "accent": "ashram",
+      "seed": 24002,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "विश्वामित्र बोले, यह गौतम का था; वे पत्नी अहल्या संग यहाँ तप करते थे।",
+      "keywords": [
+        "गौतम",
+        "अहल्या"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "A memory of the living hermitage, as Vishvamitra tells it. The same hermitage whole and bright: fresh thatched huts, a lit sacred fire in a stone pit at the centre, warm golden glow, and a thin faint chalk ring around the scene like a told memory. At left, {gautama} sits cross-legged in tapas beside the fire in three-quarter view, eyes closed, hands in his lap. At right, {ahalya} kneels tending the fire with a wooden ladle held out clear of her body. Exactly two figures, one fire; open board around each. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "low",
+      "move": "static",
+      "transition": "cut",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 24003,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "love"
+    },
+    {
+      "narration": "गौतम बाहर थे; इंद्र मुनि का वेश धरकर आए, और समागम माँगा।",
+      "keywords": [
+        "वेश",
+        "समागम"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Gautama gone, the visitor arrives. At far left, a small distant figure of {gautama} walks away along a path toward a river, carrying a water pot, back three-quarter turned. At right, at the hut door, {indra_gautama_form} stands in three-quarter view with one open palm held toward the doorway, asking. Inside the doorway, {ahalya} is half-turned, listening, her hands joined at her waist. Exactly three figures: the small distant sage with no gold edge, the sage with the gold edge at the door, and Ahalya; open board between them. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "high",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "ashram",
+      "seed": 24004,
+      "sfx": [
+        {
+          "name": "river"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "वेश पहचानकर भी, देवराज के कौतूहल में, दुर्बुद्धि ने हामी भरी।",
+      "keywords": [
+        "पहचानकर",
+        "हामी"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Recognition. A close portrait of {ahalya}, head and shoulders and both joined hands only, in three-quarter view, her eyes wide and knowing, her chin lifting slightly in assent. In front of her, floating a little apart, the faint gold chalk outline of a sage's head and shoulders shimmers, with thin golden lightning threads flickering inside it. One woman with a clearly drawn face, one glowing outline; open dark board around both. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "CU",
+      "angle": "eye",
+      "move": "push",
+      "transition": "cut",
+      "accent": "divine",
+      "seed": 24005,
+      "sfx": [
+        {
+          "name": "heartbeat"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "बोली, जल्दी जाओ, गौतम से हमें बचाओ; इंद्र हँसकर निकले।",
+      "keywords": [
+        "जल्दी",
+        "हँसकर"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "Hurry. At left, {ahalya} stands in the hut doorway in side view, one arm held out and urging toward the path, her face anxious and clearly drawn. At right, {indra_gautama_form} strides out of the hut toward the path in side view, head thrown back in laughter, his mouth open, both arms swinging clear of his body. Exactly two figures, the hut between them; open board around each stride and arm. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "whip",
+      "accent": "ashram",
+      "seed": 24006,
+      "sfx": [
+        {
+          "name": "whoosh"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "द्वार पर गौतम अग्नि-से दमकते खड़े थे; इंद्र सहम गए।",
+      "keywords": [
+        "द्वार",
+        "अग्नि-से"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The turn. At the hermitage gate on the left, {gautama} enters in low-angle three-quarter view, wet from bathing, holding a bundle of firewood sticks and kusha grass in one hand clear of his body, his outline blazing with bright chalk-fire light. Facing him at right, {indra_gautama_form} freezes and shrinks back, hands raised, his gold edge flickering. Far behind in the hut doorway, a small {ahalya} watches with joined hands. Exactly three figures; open board around each. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": "push",
+      "transition": "black",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 24007,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "grief",
+      "swell": true
+    },
+    {
+      "narration": "गौतम का रूप धरने पर शाप मिला; उसी क्षण इंद्र का पौरुष गिर पड़ा।",
+      "keywords": [
+        "शाप",
+        "पौरुष"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The curse, light only. At left, {gautama} stands in side view, one arm thrust straight forward with a pointing finger, his face stern, a bright ring of chalk-fire light around his raised hand. At right, the borrowed sage form burns away into smoke and becomes {indra_orb}, dimming, with a shower of small golden sparks falling to the ground. One sage with a clear face, one dimming orb; open board between them. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "shake",
+      "transition": "flash",
+      "accent": "divine",
+      "seed": 24008,
+      "sfx": [
+        {
+          "name": "snap"
+        },
+        {
+          "name": "impact"
+        }
+      ],
+      "melody": "grief"
+    },
+    {
+      "narration": "अहल्या को भी शाप दिया कि हज़ारों बरस यहीं, हवा पीकर, राख पर अदृश्य रहोगी।",
+      "keywords": [
+        "राख",
+        "अदृश्य"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari chalk lettering centered in the middle band; keep each line fully legible and balanced. Place the existing source credit in a smaller clear line beneath the verse. Leave generous plain dark board margins above and below the text block, with open spacing around every line. Vertical 9:16, restrained warm chalk, simple centered layout.",
+      "kind": "verse",
+      "tone": "grief",
+      "pacing": "slow",
+      "devanagari": [
+        "वातभक्षा निराहारा",
+        "तप्यन्ती भस्मशायिनी।",
+        "अदृश्या सर्वभूतानाम्",
+        "आश्रमेऽस्मिन् वसिष्यसि॥"
+      ],
+      "source": "Valmiki Ramayana 1.48.30 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "seed": 24009
+    },
+    {
+      "narration": "वह पत्थर नहीं, अदृश्य रहेगी; राम का सत्कार कर पवित्र होगी।",
+      "keywords": [
+        "पत्थर",
+        "राम"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "Unseen, not stone. {empty_hermitage} in close view, the same hut doorway framing as the opening frame, now old and silent: in front of the doorway, {ahalya_ash_outline}. Far above at top right, a small calm glow marks a future arrival (symbolic, no figure). The board is open and bare around the ash; one faint outline only, no other figure. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "erase",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 24010,
+      "sfx": [
+        {
+          "name": "wind"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true
+    },
+    {
+      "narration": "गौतम हिमालय गए। बताइए, अहल्या का उद्धार कौन करेगा?",
+      "keywords": [
+        "हिमालय",
+        "उद्धार"
+      ],
+      "emphasis": "बताइए, अहल्या का उद्धार कौन करेगा?",
+      "pause": 0.18,
+      "visual": "The opening composition returns, changed. The same hut doorway framing as the opening frame, now ruined and empty: creepers over the door post, grey ash on the threshold with the faint dotted outline of a woman in it. At far top right, a tiny walking sage figure with a long beard and topknot goes toward distant snow-covered peaks (Gautama to the Himalayas). One faint outline and one tiny walking sage; open board around every element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "transition": "erase",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 24011,
+      "sfx": [
+        {
+          "name": "wind"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 7,
+    "devanagari": "",
+    "title": "वह जानती थी",
+    "series": "The Epic in Chalk",
+    "episode": "भाग 22",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.47.11–19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishala founded by Ikshvaku's son Vishala; its line of kings down to Sumati, who now rules; 'we will sleep here tonight; tomorrow you will see Janaka'"
+    },
+    {
+      "ref": "VR 1.47.20–22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing of Vishvamitra's arrival, King Sumati comes out with his priest and kin, honours him, palms joined, and says he is blessed by the visit"
+    },
+    {
+      "ref": "VR 1.48.1–8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Sumati asks who the two god-like princes are; Vishvamitra tells him; the king honours the sons of Dasharatha as guests"
+    },
+    {
+      "ref": "VR 1.48.9–10",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "after one night as Sumati's guests the Raghavas go on to Mithila; the sages praise Janaka's city"
+    },
+    {
+      "ref": "VR 1.48.11–12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in a grove near Mithila Rama sees an ancient, deserted, lovely hermitage (आश्रमं… पुराणं निर्जनं रम्यं) and asks whose it once was"
+    },
+    {
+      "ref": "VR 1.48.13–16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishvamitra: this hermitage, cursed in anger, was great-souled Gautama's, honoured even by the gods; he did tapas here with Ahalya for many years"
+    },
+    {
+      "ref": "VR 1.48.17–18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "knowing Gautama was away (तस्यान्तरं विदित्वा), Indra, wearing the sage's guise (मुनिवेषधरो), asks Ahalya for union (संगमं त्वहमिच्छामि)"
+    },
+    {
+      "ref": "VR 1.48.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "knowing him to be Indra in the sage's guise (मुनिवेषं सहस्राक्षं विज्ञाय), the foolish one (दुर्मेधा) consented out of eagerness for the king of gods (देवराजकुतूहलात्)"
+    },
+    {
+      "ref": "VR 1.48.20–22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Ahalya: I am fulfilled; go quickly; protect yourself and me from Gautama in every way; Indra, laughing: I am satisfied, I will go as I came; he leaves the hut"
+    },
+    {
+      "ref": "VR 1.48.23–25",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hurrying, fearful of Gautama, he sees Gautama entering, wet with sacred bath water, carrying firewood and kusha, blazing like fire; Indra is terrified, his face downcast"
+    },
+    {
+      "ref": "VR 1.48.26–28",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Gautama to Indra in the sage's guise: you took my form (मम रूपं समास्थाय) and did what must not be done; you will be fruitless (विफलस्त्वं भविष्यसि); at that instant Indra's testicles fell to the ground (पेततुर्वृषणौ)"
+    },
+    {
+      "ref": "VR 1.48.29–30",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "he also cursed his wife: you will live here many thousands of years, living on air, without food, in penance, lying on ash, unseen by all beings, in this hermitage (verse card 1.48.30)"
+    },
+    {
+      "ref": "VR 1.48.31–32",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "when Rama, son of Dasharatha, comes to this forest you will be purified; by your hospitality to him, free of greed and delusion, you will regain your own body and return to me in joy"
+    },
+    {
+      "ref": "VR 1.48.33",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Gautama leaves the hermitage and does tapas on a Himalayan peak; end of sarga 48 (both sources end the sarga at verse 33)"
+    },
+    {
+      "ref": "VR 1.49.11–17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Next card only, not narrated: Vishvamitra bids Rama enter; she was unseen by the three worlds until she saw Rama (यावद् रामस्य दर्शनम्); at the curse's end she became visible; the two Raghavas joyfully touched her feet"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४७&action=raw (fetched 2026-12-07)",
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४८&action=raw (fetched 2026-12-07)",
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४९&action=raw (fetched 2026-12-07)",
+    "https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga48/balasans48.htm (fetched 2026-12-07)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+    "caption_font_index": 2,
+    "caption_size": 80,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "बताइए, अहल्या का उद्धार कौन करेगा?",
+  "next_card": "आगे: अहल्या उद्धार",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 65,
+      "finding": "F1",
+      "how": "Partly applied. Insights generated 2026-12-07T21:53:38+0530 (last_snapshot_age_h 0.2, stale false). Stakes in the first sentence (वह जानती थी, ये इंद्र हैं। फिर भी हाँ कही।); the first reveal (whose hermitage, who she is: Gautama's wife Ahalya) starts in scene 3 at about 8.5 s, inside the 8–10 s rule; the hook loop closes in scene 5 at about 18.7 s; the turn (Gautama at the door) starts at about 28.9 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s and sarga 48 carries more beats than 35 s holds. Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F9",
+      "how": "Applied. Hook (वह जानती थी, ये इंद्र हैं। फिर भी हाँ कही।) is 2.78 s by lint, under 3.0 s, written natively in this language as one forbidden detail about a relationship (she knew it was Indra and still agreed, 1.48.19), not translated from English. Frame 0 shows that moment (Ahalya at the threshold facing the gold-edged false Gautama), readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 65,
+      "finding": "F14",
+      "how": "Applied. The last spoken line is a share prompt (बताइए, अहल्या का उद्धार कौन करेगा?) answered in scene 10 (Rama's coming purifies her; by welcoming him she regains her form, 1.48.31–32); it is the scene-11 on-screen title. Compare shares/reach with Ep21."
+    }
+  ],
+  "estimated_seconds": 54.92
+}

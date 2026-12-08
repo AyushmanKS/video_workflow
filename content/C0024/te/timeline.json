@@ -1,0 +1,224 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 56.73,
+  "frames": 1701,
+  "first_word": 0.15,
+  "hook_end": 2.63,
+  "verses": [
+    {
+      "index": 8,
+      "start": 39.75,
+      "end": 45.12
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.81,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.63,
+      "kind": "story",
+      "image": 0,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 2.81,
+      "cut": 2.81,
+      "end": 8.27,
+      "draw_end": 3.61,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.81,
+      "narration_end": 8.09,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram",
+      "emphasis": "అహల్య శాపం"
+    },
+    {
+      "start": 8.27,
+      "cut": 8.27,
+      "end": 12.85,
+      "draw_end": 9.07,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.27,
+      "narration_end": 12.67,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 12.85,
+      "cut": 12.85,
+      "end": 17.99,
+      "draw_end": 13.65,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 12.85,
+      "narration_end": 17.81,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram"
+    },
+    {
+      "start": 17.99,
+      "cut": 17.99,
+      "end": 23.88,
+      "draw_end": 18.79,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 17.99,
+      "narration_end": 23.83,
+      "kind": "story",
+      "image": 4,
+      "shot": "CU",
+      "move": "push",
+      "accent": "divine"
+    },
+    {
+      "start": 23.88,
+      "cut": 24.01,
+      "end": 29.18,
+      "draw_end": 24.81,
+      "reveal": "fast",
+      "transition": "whip",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 24.01,
+      "narration_end": 29.13,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 29.18,
+      "cut": 29.63,
+      "end": 34.21,
+      "draw_end": 30.43,
+      "reveal": "fast",
+      "transition": "black",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 29.63,
+      "narration_end": 34.03,
+      "kind": "story",
+      "image": 6,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 34.21,
+      "cut": 34.21,
+      "end": 39.2,
+      "draw_end": 35.01,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 34.21,
+      "narration_end": 39.57,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": "shake",
+      "accent": "divine"
+    },
+    {
+      "start": 39.2,
+      "cut": 39.75,
+      "end": 45.12,
+      "draw_end": 43.509,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 39.75,
+      "narration_end": 45.27,
+      "kind": "verse",
+      "image": 8
+    },
+    {
+      "start": 45.12,
+      "cut": 45.67,
+      "end": 50.8,
+      "draw_end": 46.47,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 45.67,
+      "narration_end": 50.95,
+      "kind": "story",
+      "image": 9,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 50.8,
+      "cut": 51.35,
+      "end": 56.73,
+      "draw_end": 52.15,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 51.35,
+      "narration_end": 55.75,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "అహల్యను విడిపించేదెవరు?"
+    }
+  ]
+}

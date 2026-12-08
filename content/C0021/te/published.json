@@ -7,5 +7,21 @@
     "privacy": "public",
     "media_product_type": "REELS",
     "time": "2026-12-03T17:34:00+0000"
+  },
+  {
+    "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0021/te/C0021-te.mp4",
+    "platform": "youtube",
+    "id": "4q9LdMRTcMQ",
+    "url": "https://www.youtube.com/shorts/4q9LdMRTcMQ",
+    "privacy": "private",
+    "scheduled_for": "2026-12-05T11:36:00Z",
+    "time": "2026-12-05 16:52:46",
+    "verified": {
+      "privacy": "private",
+      "publishAt": "2026-12-05T11:36:00Z"
+    },
+    "playlist": "PLWVy3EI3zAVs",
+    "language_playlist": "PLCUc-0zSBFz8",
+    "thumbnail": "set"
   }
 ]

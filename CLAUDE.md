@@ -35,6 +35,7 @@
   - The remote is `AyushmanKS/video_workflow` and uses a repo-local identity and credential helper (see PROJECT_CONTEXT §17).
   - Before each commit, scan staged files for secrets or media.
   - Never commit `secrets/`, `data/`, `models/`, `out/` or media files.
+  - **Commit and push after every completed task (owner, 2026-12-08).** When a task or stage finishes (G1, G2, G3, publish, fixes, docs), stage all changes except media and ignored paths, scan them, commit with a descriptive message and `git push`; leave nothing uncommitted.
 - **Privacy.** Keep the owner's personal details out of requests to external services.
 
 ## Token budget (owner, 2026-11-30; evidence: `reports/Claude Code context efficient workflows.md`)
