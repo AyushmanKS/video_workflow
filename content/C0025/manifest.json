@@ -222,6 +222,150 @@
       "status": "done",
       "at": "2026-12-08T12:28:10+0530",
       "note": "18:30 2026-12-08T18:30:00+05:30"
+    },
+    "gate:publish:youtube": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:03+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "youtube",
+          "time": "2026-12-09T20:30:00+05:30",
+          "video": "content/C0025/en/C0025-en.mp4",
+          "video_sha256": "3dd18fcf981c969cf170da98773bdd2920a8d6c9407100b5cad4c091fb98a304",
+          "meta": "content/C0025/en/publish.json",
+          "meta_sha256": "b2cdd7e6968ab9c5b634c8c17a5b86354082ce49e752f226619a2e01586ba34a",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:03+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "youtube",
+          "time": "2026-12-09T12:30:00+05:30",
+          "video": "content/C0025/hi/C0025-hi.mp4",
+          "video_sha256": "421500d336fa53cb48cffce09b48fc725edcd68f9ae771ffc471be901fd91645",
+          "meta": "content/C0025/hi/publish.json",
+          "meta_sha256": "2a47235eec012f7d913416a5166d15b5b501bbd289608ee2617b4b671bc60b13",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:03+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "youtube",
+          "time": "2026-12-09T12:30:00+05:30",
+          "video": "content/C0025/te/C0025-te.mp4",
+          "video_sha256": "13e371b8c7780006258d41b658ff930717647be8c1ae90ef1f924faa5f336001",
+          "meta": "content/C0025/te/publish.json",
+          "meta_sha256": "0a24a788f83771b5dda106511af3b6fac47c178491f305a802cdc63aa088a1fc",
+          "meta_hash_scope": "publish.json['youtube']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:04+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "youtube",
+          "time": "2026-12-09T18:30:00+05:30",
+          "video": "content/C0025/mr/C0025-mr.mp4",
+          "video_sha256": "ca116881cb9ae274fc16eaa4260875fae5714bdc213908568e399f76babda3a6",
+          "meta": "content/C0025/mr/publish.json",
+          "meta_sha256": "76aa990b793d4c52ccabf90729436bdf50a17d8a9dbd8d5a207414bcd16801f0",
+          "meta_hash_scope": "publish.json['youtube']"
+        }
+      },
+      "history": [],
+      "at": "2026-12-08T12:31:04+0530",
+      "note": ""
+    },
+    "gate:publish:instagram": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:11+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "instagram",
+          "time": "2026-12-09T20:15:00+05:30",
+          "video": "content/C0025/en/C0025-en.mp4",
+          "video_sha256": "3dd18fcf981c969cf170da98773bdd2920a8d6c9407100b5cad4c091fb98a304",
+          "meta": "content/C0025/en/publish.json",
+          "meta_sha256": "3cdb913bc31c6cbd9304d9f84d604d2c25e498a998315f5eabbea64596ca3aad",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:11+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "instagram",
+          "time": "2026-12-09T20:00:00+05:30",
+          "video": "content/C0025/hi/C0025-hi.mp4",
+          "video_sha256": "421500d336fa53cb48cffce09b48fc725edcd68f9ae771ffc471be901fd91645",
+          "meta": "content/C0025/hi/publish.json",
+          "meta_sha256": "e7917ba2b4d8300bb5ed3ed5f81f2e52c1b819511a32ec21f6c5f211598fb127",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:11+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "instagram",
+          "time": "2026-12-09T20:30:00+05:30",
+          "video": "content/C0025/te/C0025-te.mp4",
+          "video_sha256": "13e371b8c7780006258d41b658ff930717647be8c1ae90ef1f924faa5f336001",
+          "meta": "content/C0025/te/publish.json",
+          "meta_sha256": "7b457aa5be99f0cc1fba92b80b9c1f4891c97835cd62c5904712e9e074caaa42",
+          "meta_hash_scope": "publish.json['instagram']"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-08T12:31:12+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "platform": "instagram",
+          "time": "2026-12-09T20:45:00+05:30",
+          "video": "content/C0025/mr/C0025-mr.mp4",
+          "video_sha256": "ca116881cb9ae274fc16eaa4260875fae5714bdc213908568e399f76babda3a6",
+          "meta": "content/C0025/mr/publish.json",
+          "meta_sha256": "5b8f095fe50d703d39cb5d4e3913faa28c827e02abf57412eafbb38d351db9c5",
+          "meta_hash_scope": "publish.json['instagram']"
+        }
+      },
+      "history": [],
+      "at": "2026-12-08T12:31:12+0530",
+      "note": ""
     }
-  }
+  },
+  "platforms": [
+    "youtube",
+    "instagram"
+  ]
 }
