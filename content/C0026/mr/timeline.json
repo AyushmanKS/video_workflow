@@ -1,0 +1,221 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 55.29,
+  "frames": 1658,
+  "first_word": 0.15,
+  "hook_end": 3.27,
+  "verses": [
+    {
+      "index": 7,
+      "start": 29.89,
+      "end": 35.97
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.45,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.27,
+      "kind": "story",
+      "image": 0,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.45,
+      "cut": 3.45,
+      "end": 7.23,
+      "draw_end": 4.206,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.45,
+      "narration_end": 7.05,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "mithila",
+      "emphasis": "राजा जनक"
+    },
+    {
+      "start": 7.23,
+      "cut": 7.23,
+      "end": 10.53,
+      "draw_end": 7.89,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.23,
+      "narration_end": 10.35,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "pull",
+      "accent": "mithila"
+    },
+    {
+      "start": 10.53,
+      "cut": 10.53,
+      "end": 15.03,
+      "draw_end": 11.33,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 10.53,
+      "narration_end": 14.85,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "mithila"
+    },
+    {
+      "start": 15.03,
+      "cut": 15.03,
+      "end": 19.93,
+      "draw_end": 15.83,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 15.03,
+      "narration_end": 19.75,
+      "kind": "story",
+      "image": 4,
+      "shot": "MS",
+      "move": "static",
+      "accent": "mithila"
+    },
+    {
+      "start": 19.93,
+      "cut": 19.93,
+      "end": 25.56,
+      "draw_end": 20.73,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 19.93,
+      "narration_end": 25.61,
+      "kind": "story",
+      "image": 5,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 25.56,
+      "cut": 26.11,
+      "end": 29.34,
+      "draw_end": 26.756,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 26.11,
+      "narration_end": 29.71,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila"
+    },
+    {
+      "start": 29.34,
+      "cut": 29.89,
+      "end": 35.97,
+      "draw_end": 34.146,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 29.89,
+      "narration_end": 35.57,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 35.97,
+      "cut": 35.97,
+      "end": 41.03,
+      "draw_end": 36.77,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 35.97,
+      "narration_end": 40.85,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 41.03,
+      "cut": 41.03,
+      "end": 48.16,
+      "draw_end": 41.83,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 41.03,
+      "narration_end": 48.31,
+      "kind": "story",
+      "image": 9,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila"
+    },
+    {
+      "start": 48.16,
+      "cut": 48.71,
+      "end": 55.29,
+      "draw_end": 49.51,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 48.71,
+      "narration_end": 54.31,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "ते कोणत्या जुळ्या देवांसारखे होते?"
+    }
+  ]
+}
