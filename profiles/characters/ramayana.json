@@ -346,6 +346,21 @@
       "prompt": "a deserted forest hermitage among old trees, a few broken thatched grass huts with sagging roofs, a cold empty stone fire-pit, an untended low clay altar, creepers climbing over a leaning wooden fence and a hut doorway with a bare door post, soft grey chalk, still and silent",
       "source_episode": "C0024",
       "notes": "Gautama's hermitage near Mithila (VR 1.48.15-16), empty and ancient. Same hut doorway framing in scenes 1, 10 and 11 (composition loop). Living version in scene 3: same huts whole with fresh thatch, a lit fire, warm glow. No figures in the token itself."
+    },
+    "janaka": {
+      "prompt": "King Janaka, a dignified elderly Indian royal sage with warm brown skin, clear chalk-drawn eyes, calm brows, a straight nose and a gentle serious mouth, a short white-grey beard and moustache, a simple tapering gold crown, a thin gold necklace on his bare chest, a white dhoti with a gold border and a white upper cloth over one shoulder, bare wrists, exactly two arms",
+      "source_episode": "C0026",
+      "notes": "Janaka of Mithila (VR 1.50), Sita's father, a rajarshi. White-grey beard and white-and-gold dress tell him from Kushanabha (black beard streaked grey, saffron sash) and Dasharatha. Ancient Indian simple crown, nothing Mughal-coded. Palms joined or one open hand held clear of the robe for rigging."
+    },
+    "shatananda": {
+      "prompt": "the sage Shatananda, a lean elder priest bright with tapas, with warm brown skin, clear chalk-drawn eyes, a high calm forehead, a short grey-black beard, black-and-grey hair in a topknot, one vertical saffron mark on the forehead, a plain white dhoti and white upper cloth with a thin saffron border, a sacred thread across the bare chest, bare wrists, exactly two arms",
+      "source_episode": "C0026",
+      "notes": "Janaka's priest, Gautama and Ahalya's eldest son (VR 1.50.5, 1.51). White with saffron border and a single vertical mark tell him from Gautama (rust bark cloth, three ash lines, long grey-white beard), from yajna_priest (shaven head with tuft, ash lines) and from Vishvamitra (matted hair, deerskin, staff). No staff. Hands free of the cloth for rigging."
+    },
+    "mithila_yajna_pavilion": {
+      "prompt": "King Janaka's sacrificial enclosure at Mithila, a broad open pavilion of carved stone pillars with a flat roof, a square brick fire altar at its centre with a tall steady flame, rows of small clay pots and ladles on a low platform, and in the far distance many tiny seated Brahmin figures in white and a few ox-carts, thin smoke rising from small altars into the sky",
+      "source_episode": "C0026",
+      "notes": "VR 1.50.1-2: many Brahmins and ritvijs at Janaka's yajna. Crowds only as tiny background figures, never large; the large figures stay at most four. Pillared ancient Indian hall, no domes or minarets. Same pavilion framing in scenes 1 and 11 (composition loop); scene 11 adds Shatananda at the left edge."
     }
   },
   "rules": [

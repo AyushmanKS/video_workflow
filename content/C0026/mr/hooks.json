@@ -1,0 +1,117 @@
+[
+ {
+  "text": "सीतेचे पिता विचारतात, हे कोणाचे पुत्र?",
+  "type": "dramatic irony about a relationship (1.50.20; 1.66.14)",
+  "spoken_s": 2.82,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Native line in the storyteller's present tense (the past-tense version वडिलांनी विचारले ran 2.98 s): सीतेचे पिता plus his own question कस्य पुत्रौ (1.50.20) as reported speech. Frame 0 shows Janaka before the princes.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08",
+  "hook_to_payoff": "Opens the main loop (Janaka does not know who these god-like boys are). Scene 3 gives the first reveal by about 8–10 s (the king comes out to them at once, 1.50.6–7); scene 7 is the turn (he asks about the two boys, 1.50.17); scenes 8–9 build the question (like the Ashvins; why on foot, whose sons, 1.50.18–20); scene 10 closes the loop by about 85% (Dasharatha's sons, 1.50.22). 'Next episode' is not the payoff."
+ },
+ {
+  "text": "देवांसारखे दिसणारे, मग पायी का आले?",
+  "type": "question (1.50.19)",
+  "spoken_s": 2.65,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (1.50.19); nameless; kept as scene 9.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "मुनींच्या स्वागताला राजा आले, आणि विचारले दोन कुमारांबद्दल.",
+  "type": "in medias res (1.50.7, 17)",
+  "spoken_s": 4.64,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 2,
+   "specificity": 3,
+   "speed": 1,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 17,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Accurate but long, no known name.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "बारा दिवसांनी देव येणार होते, आधी आले दोन राजकुमार.",
+  "type": "number (1.50.15)",
+  "spoken_s": 3.98,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 3,
+   "accuracy": 4
+  },
+  "total": 19,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Real detail but a coincidence frame the text lacks; long.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "अश्विनीकुमारांसारखे रूप, तरी पायी प्रवास.",
+  "type": "contrast (1.50.18–19)",
+  "spoken_s": 3.31,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True and vivid; no relationship stake. Used for the verse card and the closing question.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "समोर सीतेचा होणारा वर, आणि जनकांना ठाऊकच नाही.",
+  "type": "foreshadowing (1.50.19–21; 1.66.26)",
+  "spoken_s": 3.81,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 5,
+   "accuracy": 4
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Strong but spoils a later episode and states his inner state.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ }
+]

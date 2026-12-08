@@ -1,0 +1,35 @@
+{
+  "id": "C0026",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 24,
+  "topic": "King Janaka: Vishvamitra and the princes reach Janaka's sacrifice at Mithila; Janaka welcomes the sage with honour and asks who the two god-like, lion-gaited young warriors are (Valmiki Ramayana 1.50)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-08T12:53:31+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-08T12:53:32+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-08T12:53:34+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-08T12:53:36+0530"
+    }
+  }
+}

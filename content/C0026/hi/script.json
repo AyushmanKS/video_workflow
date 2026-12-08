@@ -1,0 +1,392 @@
+{
+  "title": "राजा जनक ने पूछा: किसके पुत्र? | रामायण भाग 24",
+  "topic": "Sarga 50 complete: Rama and Lakshmana, placing Vishvamitra before them, reach Janaka's sacrificial enclosure in Mithila and camp by water; hearing of the sage's arrival, Janaka at once goes out with his priest Shatananda before him and the ritvijs bearing arghya, honours Vishvamitra by dharma; the sage asks after the king and the sacrifice; all are seated; Janaka says the sight of the sage is his sacrifice's fruit and that after twelve days of diksha the gods will come for their shares; then, palms joined, he asks about the two youths, valiant as gods, with an elephant's gait, like tigers and bulls, lotus-eyed, bearing swords, quivers and bows, like the Ashvins in beauty, as if immortals come down from heaven: how have they come on foot, why, and whose sons are they; Vishvamitra tells him they are Dasharatha's sons and tells of Siddhashrama, the rakshasas slain, the journey, Vishala, Ahalya and Gautama, and their wish to learn about the great bow, then falls silent (Valmiki Ramayana 1.50.1–25; Next card 1.51.1–4)",
+  "style": "chalk",
+  "language": "hi",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "सीता के पिता ने पूछा, ये किसके बेटे हैं?",
+      "keywords": [
+        "सीता",
+        "बेटे"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Frame 0, the composition-loop anchor. Inside {mithila_yajna_pavilion}, the square fire altar glowing at centre. At left, {janaka} stands in three-quarter view, palms joined at his chest, leaning slightly toward the right. At right, {rama_teen} and {lakshmana_teen} stand side by side, Rama in three-quarter back view, each with a bow on his shoulder, a quiver and a sword at the hip, a little apart. Behind the altar at the centre, {vishvamitra} sits on a low seat in three-quarter view. Four figures; the left edge of the board beside the pillar stays plain and empty, open board around every figure, bow and arm. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "seed": 26001,
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "narration": "विश्वामित्र के पीछे दोनों राजकुमार जनक के यज्ञ में पहुँचे।",
+      "keywords": [
+        "विश्वामित्र",
+        "यज्ञ"
+      ],
+      "emphasis": "राजा जनक",
+      "pause": 0.18,
+      "visual": "Arrival. Wide view. At the lower left, {vishvamitra} walks first in three-quarter side view, with {rama_teen} and {lakshmana_teen} close behind him, a little apart, all three walking to the right. At the upper right, a broad sacrificial enclosure, its pillared pavilion crowded with many tiny seated Brahmin figures, small rows of ox-carts at its edge, and thin smoke from small fire altars rising into the sky. Three large walkers; the crowd stays tiny and distant, open board between the walkers and the enclosure. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "seed": 26002,
+      "shot": "WS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "mithila",
+      "transition": "dust"
+    },
+    {
+      "narration": "मुनि का आना सुनते ही राजा तुरंत आगे आए।",
+      "keywords": [
+        "तुरंत",
+        "राजा"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The king's haste. At the left, a quiet campsite beside a still pond under one tree, two small bedrolls and a small low fire, no figures. At the right, {janaka} strides out fast through a carved stone gateway in side view toward the left, one arm stretched forward, his sash trailing behind him. Exactly one figure; open board around the stretched arm and sash, and between the gateway and the pond. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "seed": 26003,
+      "shot": "MS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "mithila",
+      "transition": "cut"
+    },
+    {
+      "narration": "आगे थे पुरोहित शतानंद, और ऋत्विज अर्घ्य लिए साथ चले।",
+      "keywords": [
+        "शतानंद,",
+        "अर्घ्य"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The welcome party. Walking left to right in a line with open board between them: at the front {shatananda} in side view, one hand raised in greeting; behind him {janaka} with palms joined; behind them, one {yajna_priest} carrying a small brass vessel of guest-water in both hands. Three figures; open board around every figure and the carried vessel. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "calm",
+      "seed": 26004,
+      "shot": "WS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "mithila",
+      "transition": "dust"
+    },
+    {
+      "narration": "सत्कार पाकर मुनि ने राजा और यज्ञ का कुशल पूछा।",
+      "keywords": [
+        "कुशल",
+        "सत्कार"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Honour given. At left, {janaka} in three-quarter view holds out a brass arghya vessel with both arms stretched forward. At right, {vishvamitra} stands in three-quarter view facing him, one palm raised in blessing, leaning slightly in. Two figures; open board around the vessel, the raised palm and each figure, a few tiny seated sages far behind in one soft row. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "seed": 26005,
+      "shot": "MS",
+      "angle": "eye",
+      "move": "static",
+      "accent": "mithila",
+      "transition": "cut"
+    },
+    {
+      "narration": "जनक बोले, आपके दर्शन से यज्ञ सफल हुआ; बारह दिन बाद देवों को आते देखिए।",
+      "keywords": [
+        "सफल",
+        "बारह"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "Janaka speaks. Inside {mithila_yajna_pavilion}, the fire altar low at the lower centre. At left, {janaka} sits in three-quarter view, one open hand held out toward the right. At right, {vishvamitra} sits in three-quarter view facing him, listening. High above the altar, near the top of the scene, {devas_light} waits in the distance as small soft lights. Two figures, lights only for the gods; open board around the extended hand and between the lights and the figures. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "rise",
+      "seed": 26006,
+      "shot": "EWS",
+      "angle": "eye",
+      "move": "tilt",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ],
+      "transition": "flash"
+    },
+    {
+      "narration": "फिर हाथ जोड़कर उन्होंने हाथी-सी चाल वाले दोनों कुमारों के बारे में पूछा।",
+      "keywords": [
+        "हाथी-सी",
+        "कुमारों"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The turn. Low angle. At left, {janaka} stands in three-quarter view, palms joined, turning toward the right. At right, {rama_teen} and {lakshmana_teen} stand tall side by side in mid-stride, a little apart, bows on their shoulders, quivers on their backs and swords at their hips. At the far upper right, a faint chalk outline of one calm walking elephant, small and separate, as a simile, clear of the princes. Three figures and one faint outline; open board around every figure and bow. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "seed": 26007,
+      "shot": "MS",
+      "angle": "low",
+      "move": "push",
+      "accent": "mithila"
+    },
+    {
+      "narration": "कमल-से नयन, तलवार, तरकश और धनुष लिए, वे अश्विनीकुमारों-से सुंदर थे।",
+      "keywords": [
+        "कमल-से",
+        "अश्विनीकुमारों-से"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.50.18, vulgate).",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "पद्मपत्रविशालाक्षौ",
+        "खड्गतूणीधनुर्धरौ।",
+        "अश्विनाविव रूपेण",
+        "समुपस्थितयौवनौ॥"
+      ],
+      "source": "Valmiki Ramayana 1.50.18 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "seed": 26008
+    },
+    {
+      "narration": "स्वर्ग से उतरे देवताओं जैसे ये, पैदल क्यों आए? किसके पुत्र हैं?",
+      "keywords": [
+        "स्वर्ग",
+        "पैदल"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The question. At the centre, {rama_teen} and {lakshmana_teen} stand side by side in three-quarter view on bare earth, a little apart, their feet dusty, bows on their shoulders. A soft tall column of pale light falls behind them from the top of the board, as if they stepped down from the sky; high at the upper left a faint small crescent moon, and at the upper right a faint small sun, both with open board around them. Two figures; open board around every figure and bow. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "seed": 26009,
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "transition": "dust"
+    },
+    {
+      "narration": "मुनि बोले, ये दशरथ के पुत्र हैं, फिर राक्षस-वध, अहल्या और महाधनुष की जिज्ञासा बताई।",
+      "keywords": [
+        "दशरथ",
+        "जिज्ञासा"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "The answer. At the centre, {vishvamitra} stands in three-quarter view, one arm raised, telling the story. Three small separate vignettes float high around him, each with open board around it: at upper left a small dark fallen rakshasa shadow lying still; at the top centre a small radiant {ahalya} with hands joined; at upper right a great bow resting on a long low stand. One large figure and three small vignettes; open board around the raised arm and every vignette. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "seed": 26010,
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "mithila",
+      "transition": "cut"
+    },
+    {
+      "narration": "सुन रहे थे अहल्या-पुत्र शतानंद। वे किन जुड़वाँ देवों जैसे थे?",
+      "keywords": [
+        "शतानंद।",
+        "जुड़वाँ"
+      ],
+      "emphasis": "वे किन जुड़वाँ देवों जैसे थे?",
+      "pause": 0.18,
+      "visual": "The opening composition returns, completed. The same pavilion framing as the opening frame: {mithila_yajna_pavilion}, the fire altar at centre. At the centre, {vishvamitra} sits speaking, one hand raised. At left of the altar, {janaka} stands listening in three-quarter view, palms joined. At right, {rama_teen} and {lakshmana_teen} stand side by side, a little apart. At the far left edge, {shatananda} sits in three-quarter view with one hand on his heart, thrilled and intent. Five figures; open board around every figure, raised hand and bow. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true,
+      "seed": 26011,
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "mithila",
+      "transition": "erase",
+      "overlay": [
+        "godrays"
+      ]
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 7,
+    "devanagari": "",
+    "title": "किसके पुत्र?",
+    "series": "The Epic in Chalk",
+    "episode": "भाग 24",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.50.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Rama with Saumitri went north-east and, placing Vishvamitra before them, reached the sacrificial enclosure (यज्ञवाटमुपागमत्)"
+    },
+    {
+      "ref": "VR 1.50.2–5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Rama praises Janaka's sacrifice: many thousands of Vedic Brahmins from many lands, sages' camps crowded with hundreds of carts; he asks for a place to stay; Vishvamitra camps at a secluded spot with water. Not narrated beyond the arrival (length)"
+    },
+    {
+      "ref": "VR 1.50.6–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing that Vishvamitra had arrived, the best of kings, with his blameless priest Shatananda before him and the great ritvijs taking arghya at once, went out to meet him in humility (प्रत्युज्जगाम सहसा विनयेन समन्वितः)"
+    },
+    {
+      "ref": "VR 1.50.8–10",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "he gave Vishvamitra the worship by dharma; accepting it, the sage asked after the king's welfare and the sacrifice's well-being, met the sages, priests and preceptors; the king spoke with joined palms"
+    },
+    {
+      "ref": "VR 1.50.11–12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Janaka asks the sage to be seated with the sages; all sit in their places, priest, ritvijs, the king with his ministers"
+    },
+    {
+      "ref": "VR 1.50.13–16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Janaka: today the gods have made my sacrifice fruitful; by the sight of you I have its fruit; I am blessed; the wise say twelve days of diksha remain, then, Kaushika, you should see the gods who come for their shares (भागार्थिनो देवान् द्रष्टुमर्हसि)"
+    },
+    {
+      "ref": "VR 1.50.17–18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "palms joined, he asked again: these two youths, valiant as gods, with the gait of elephants (गजतुल्यगती; valmikiramayan.net reads गजसिंहगती, elephants and lions), like tigers and bulls, lotus-eyed, bearing swords, quivers and bows, like the Ashvins in beauty, on the threshold of youth (verse card 1.50.18cd–ef)"
+    },
+    {
+      "ref": "VR 1.50.19–21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "as if immortals come to earth from the world of the gods at will, how have they come here on foot (कथं पद्भ्यामिह प्राप्तौ), why, and whose are they? whose sons, bearing fine weapons, adorning this land like moon and sun the sky, alike in build, gesture and movement, wearing side-locks: I wish to hear the truth"
+    },
+    {
+      "ref": "VR 1.50.22–25",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishvamitra told him they were Dasharatha's sons (पुत्रौ दशरथस्य तौ), and of the stay at Siddhashrama, the killing of the rakshasas, the journey, the sight of Vishala, the sight of Ahalya and her meeting with Gautama, and their coming to learn about the great bow (महाधनुषि जिज्ञासाम्); then he fell silent. End of sarga 50 (25 verses in both sources)"
+    },
+    {
+      "ref": "VR 1.66.13–15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for 'Sita's father' in the hook: Janaka tells Vishvamitra that Sita rose from the furrow as he ploughed and grew up as his own daughter (ममात्मजा)"
+    },
+    {
+      "ref": "VR 1.51.1–4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for the scene-11 cliff and the Next card, not otherwise narrated: hearing Vishvamitra, Shatananda, Gautama's eldest son, thrilled, asks whether his famous mother was shown to the prince"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५०&action=raw",
+    "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga50/balasans50.htm"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+    "caption_font_index": 2,
+    "caption_size": 80,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "वे किन जुड़वाँ देवों जैसे थे?",
+  "next_card": "आगे: अहल्या का पुत्र",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 65,
+      "finding": "F1",
+      "how": "Partly applied. Insights generated 2026-12-08T12:41:01+0530 (last_snapshot_age_h 2.4, stale false). Stakes in the first sentence (सीता के पिता ने पूछा, ये किसके बेटे हैं?); the first reveal (the king does not wait but comes out to them at once, 1.50.6–7) lands in scene 3, starting at about 7.5 s, inside the 8–10 s rule; the turn (he asks about the two boys) starts at about 25.6 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s, and sarga 50 carries the welcome, Janaka's question and Vishvamitra's answer. Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F9",
+      "how": "Applied. Hook (सीता के पिता ने पूछा, ये किसके बेटे हैं?) is 2.45 s by lint, under 3.0 s, written natively in this language as one relationship irony (Sita's father must ask who Rama is, 1.50.20; 1.66.14), not translated from English. Frame 0 shows that moment (Janaka, palms joined, before the two armed princes), readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 65,
+      "finding": "F14",
+      "how": "Applied. The last spoken line is a share prompt (वे किन जुड़वाँ देवों जैसे थे?) answered in scene 8, the verse card (अश्विनाविव रूपेण, like the Ashvins in beauty, 1.50.18); it is the scene-11 on-screen title. Compare shares/reach with Ep23."
+    }
+  ],
+  "estimated_seconds": 54.27
+}
