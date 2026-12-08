@@ -1,0 +1,430 @@
+{
+  "title": "Ahalya Freed: Rama Touches Her Feet | Ramayana Ep 23",
+  "topic": "Sarga 49 complete: Indra, made fruitless by Gautama's curse, tells the gods led by Agni that by angering Gautama and spoiling his tapas he did the gods' work, and asks to be made whole; at Agni's word the Pitr-devas take a ram's testicles and set them on Indra, and since then the Pitrs accept castrated rams; Vishvamitra bids Rama enter Gautama's hermitage and save Ahalya; Rama enters with Lakshmana behind Vishvamitra and sees her blazing with tapas, hard even for gods to look at, like a smoke-wrapped flame, moonlight in mist, sun-glare on water; by Gautama's word she was invisible to the three worlds until Rama's sight, and at the curse's end she becomes visible; both princes joyfully touch her feet and, remembering Gautama's words, she receives them with padya, arghya and hospitality; flowers rain, the gods' drums sound, the gods praise her purified by tapas; Gautama, with Ahalya, happy, honours Rama; Rama goes on to Mithila (Valmiki Ramayana 1.49.1–22; Next card 1.50.1–8)",
+  "style": "chalk",
+  "language": "en",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "Gautama cursed her. Rama touched her feet.",
+      "keywords": [
+        "cursed",
+        "feet."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The release in one frame. The same hut doorway framing as Episode 22's opening, the hermitage now whole and bright with fresh thatch. At centre-right, {ahalya} stands in three-quarter view, her outline blazing with a soft saffron-gold aura of tapas light wrapped in thin curls of grey smoke, her hands joined at her chest, her face calm and clearly drawn. At left, {rama_teen} and {lakshmana_teen} kneel side by side in three-quarter back view, a little apart, each reaching one hand forward to touch her feet. Exactly three figures; open dark board around each figure and the reaching hands. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 25001,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "intro",
+      "swell": true
+    },
+    {
+      "narration": "First, Indra pleaded that he had hindered Gautama's tapas for the gods.",
+      "tts": "First, Indra pleaded that he had hindered Gautama's tapus for the gods.",
+      "keywords": [
+        "Indra",
+        "tapas"
+      ],
+      "emphasis": "Ahalya Freed",
+      "pause": 0.18,
+      "visual": "Indra pleads before the gods. At right, {indra_orb}, small and dimmed, its golden threads faint, bowing slightly forward. At left and above, {devas_light}, with {agni_light} standing in front of them at the left as their leader. A thin soft beam of light runs from the dim orb toward the flame, like a plea. No figures, only lights; open dark board between every light. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "low",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "transition": "dust",
+      "accent": "divine",
+      "seed": 25002,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief"
+    },
+    {
+      "narration": "So, at Agni's word, the ancestors gave him a ram's testicles.",
+      "keywords": [
+        "ancestors",
+        "ram's"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The gods' remedy, light only. At left, {agni_light}. Along the top, a loose row of four soft silver-white orbs of light, the ancestors, shown as symbolic orbs of light only, well apart from one another. At centre on the ground stands a simple white-chalk ram in side view, calm, with curled horns and a woolly coat. At right, {indra_orb}; a thin ribbon of golden light flows from the ram to the orb, and the orb glows brighter. One whole calm ram, one flame and five lights; open dark board around each element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "pull",
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ],
+      "seed": 25003,
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "Now, said Vishvamitra, go in, Rama, and set the blessed Ahalya free.",
+      "tts": "Now, said Vishvaamitra, go in, Raama, and set the blessed Ahalyaa free.",
+      "keywords": [
+        "Vishvamitra,",
+        "free."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The command. At left, {vishvamitra} stands in three-quarter view, one arm stretched straight toward the right, pointing. Beside him, {rama_teen} and {lakshmana_teen} stand listening, a little apart. At right, among old trees, the gate of {empty_hermitage}, with a faint warm glow hanging over the hut doorway inside. Exactly three figures; open board around the pointing arm and each figure. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "transition": "dust",
+      "accent": "ashram",
+      "seed": 25004,
+      "sfx": [
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "Rama walked in with Lakshmana, the sage before them.",
+      "tts": "Raama walked in with Lakshmana, the sage before them.",
+      "keywords": [
+        "walked",
+        "Lakshmana,"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "Entering the hermitage. High view of the hermitage yard: {vishvamitra} walks first through the leaning gate at lower left, {rama_teen} and {lakshmana_teen} following one behind the other, small and well apart. Across the yard, before the hut doorway at upper right, {ahalya_ash_outline}, glowing very faintly. Exactly three walking figures and one faint outline; open board between them. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "EWS",
+      "angle": "high",
+      "move": "tilt",
+      "transition": "erase",
+      "accent": "ashram",
+      "seed": 25005,
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm"
+    },
+    {
+      "narration": "Hidden from all three worlds by Gautama's word, she appeared at Rama's sight.",
+      "tts": "Hidden from all three worlds by Gautama's word, she appeared at Raama's sight.",
+      "keywords": [
+        "Hidden",
+        "appeared"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The turn. Before the hut doorway, the ash outline on the ground flares into a tall soft column of saffron-gold light, and within it {ahalya} stands fully visible for the first time, in three-quarter view, her hands joined, her face calm and clearly drawn, ash dust lifting away from her feet in curls. At far left edge, the small back of {rama_teen} watching. Exactly two figures; open dark board around the light column. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "low",
+      "move": "push",
+      "transition": "flash",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 25006,
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "swell": true
+    },
+    {
+      "narration": "She blazed with tapas, a flame wrapped in smoke, the sun's glare upon water.",
+      "tts": "She blazed with tapus, a flame wrapped in smoke, the sun's glare upon water.",
+      "keywords": [
+        "blazed",
+        "flame"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Her radiance. A close portrait of {ahalya}, head, shoulders and joined hands, in three-quarter view, eyes open and serene. Around her a bright aura like a flame wrapped in thin smoke. Behind her at upper left, a pale full moon half veiled by mist and cloud; at lower right, a bright glare of sun on a strip of water. One woman with a clearly drawn face; open dark board around the aura. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "CU",
+      "angle": "eye",
+      "move": "static",
+      "transition": "cut",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ],
+      "seed": 25007,
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "rise"
+    },
+    {
+      "narration": "Both princes joyfully touched her feet; remembering Gautama's words, she received them.",
+      "keywords": [
+        "feet,",
+        "received"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari chalk lettering centered in the middle band; keep each line fully legible and balanced. Place the existing source credit in a smaller clear line beneath the verse. Leave generous plain dark board margins above and below the text block, with open spacing around every line. Vertical 9:16, restrained warm chalk, simple centered layout.",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "राघवौ तु तदा तस्याः",
+        "पादौ जगृहतुर्मुदा।",
+        "स्मरन्ती गौतमवचः",
+        "प्रतिजग्राह सा हि तौ॥"
+      ],
+      "source": "Valmiki Ramayana 1.49.17 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "seed": 25008
+    },
+    {
+      "narration": "She gave them water and welcome, as flowers rained and heaven's drums sounded.",
+      "keywords": [
+        "flowers",
+        "drums"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Welcome and celebration. At right, {ahalya} bends slightly in three-quarter view, holding out a small clay water pot with both hands, clear of her body. At left, {rama_teen} receives it with open palms, {lakshmana_teen} a little behind him. From the top, a gentle rain of chalk flower petals falls; among {devas_light} at the top edge, two small round kettle-drums sound with faint ripple lines. Exactly three figures; open board around the pot and the hands. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "transition": "dust",
+      "accent": "ashram",
+      "overlay": [
+        "petals"
+      ],
+      "seed": 25009,
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "love",
+      "swell": true
+    },
+    {
+      "narration": "The gods hailed her, made pure by tapas, and Gautama, with Ahalya again, was happy.",
+      "tts": "The gods hailed her, made pure by tapus, and Gautama, with Ahalyaa again, was happy.",
+      "keywords": [
+        "pure",
+        "happy."
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "Reunion. At left, {gautama} stands in three-quarter view, hands joined, his stern face softened into a smile. At right, {ahalya} stands facing him, hands joined, calm and clearly drawn. Above them, {devas_light} glow brighter, a few petals still drifting down. Exactly two figures; open board between them and around the lights. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "static",
+      "transition": "cut",
+      "accent": "ashram",
+      "overlay": [
+        "petals"
+      ],
+      "seed": 25010,
+      "sfx": [
+        {
+          "name": "bell"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "love"
+    },
+    {
+      "narration": "Rama went on to Mithila. Whose sight ended Ahalya's curse?",
+      "tts": "Raama went on to Mithila. Whose sight ended Ahalyaa's curse?",
+      "keywords": [
+        "Mithila.",
+        "curse?"
+      ],
+      "emphasis": "Whose sight ended Ahalya's curse?",
+      "pause": 0.18,
+      "visual": "The opening composition returns, completed. The same hut doorway framing as the opening frame, whole and bright: in the doorway, {gautama} and {ahalya} stand side by side in three-quarter view, each with one open palm raised in blessing. At lower right, along a path, three tiny walking figures, {vishvamitra} first, then {rama_teen} and {lakshmana_teen}, go toward small distant palace roofs of Mithila on the horizon. Two figures in the doorway, three tiny travellers; open board around every element. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "transition": "erase",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 25011,
+      "sfx": [
+        {
+          "name": "birds"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 7,
+    "devanagari": "",
+    "title": "FREED",
+    "series": "The Epic in Chalk",
+    "episode": "Episode 23",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.49.1–4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Indra, made fruitless (अफलः), eyes frightened, tells the gods led by Agni: by rousing Gautama's anger and hindering his tapas I have done the gods' work (सुरकार्यमिदं कृतम्); make me whole again"
+    },
+    {
+      "ref": "VR 1.49.5–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the gods with Agni go to the Pitr-devas: this ram has testicles, Shakra has none; take the ram's testicles and give them to Shakra quickly; the castrated ram offered by men will please you and bring them unending fruit"
+    },
+    {
+      "ref": "VR 1.49.8–10",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "at Agni's word the Pitr-devas pulled out the ram's testicles and set them on Indra (उत्पाट्य मेषवृषणौ सहस्राक्षे न्यवेशयन्); since then the Pitrs accept castrated rams; Indra has had a ram's testicles ever since, by the power of Gautama's tapas"
+    },
+    {
+      "ref": "VR 1.49.11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishvamitra: so come, Rama, into the hermitage of the holy-deeded sage, and save the blessed, god-like Ahalya (तारयैनां महाभागामहल्यां देवरूपिणीम्)"
+    },
+    {
+      "ref": "VR 1.49.12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Rama with Lakshmana, placing Vishvamitra before them (विश्वामित्रं पुरस्कृत्य), entered the hermitage"
+    },
+    {
+      "ref": "VR 1.49.13–15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "he saw her, blazing with the radiance of tapas, hard to look at even for gods and asuras together; like a flame wrapped in smoke, like full-moon light veiled by mist and cloud, like the sun's glare amid water"
+    },
+    {
+      "ref": "VR 1.49.16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "by Gautama's word she had been invisible to the three worlds until the sight of Rama (यावद् रामस्य दर्शनम्); the curse ended, she came into their sight"
+    },
+    {
+      "ref": "VR 1.49.17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the two Raghavas joyfully touched her feet; remembering Gautama's words, she received them (verse card)"
+    },
+    {
+      "ref": "VR 1.49.18",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "attentive, she offered water for the feet (पाद्य), arghya and hospitality; Rama accepted it with the rite the scriptures lay down"
+    },
+    {
+      "ref": "VR 1.49.19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "a great rain of flowers, with the sound of the gods' drums; a great festival of Gandharvas and Apsaras"
+    },
+    {
+      "ref": "VR 1.49.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the gods honoured Ahalya, crying 'well done' (साधु साधु), her body purified by the power of tapas, devoted to Gautama"
+    },
+    {
+      "ref": "VR 1.49.21–22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "great Gautama too, together with Ahalya, happy, duly honoured Rama and went on with his tapas; Rama, duly honoured by the great sage, went on to Mithila; end of sarga 49 (22 verses in both sources)"
+    },
+    {
+      "ref": "VR 1.48.29–32",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "recap basis for the hook: Gautama cursed his wife to live unseen until Rama's coming (Episode 22)"
+    },
+    {
+      "ref": "VR 1.50.1–8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Next card only, not narrated: Rama reaches Janaka's sacrificial grounds; King Janaka comes out with Shatananda to honour Vishvamitra"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_४९&action=raw (fetched 2026-12-08)",
+    "https://web.archive.org/web/2024id_/https://www.valmikiramayan.net/utf8/baala/sarga49/balasans49.htm (Internet Archive copy, fetched 2026-12-08)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Supplemental/ChalkboardSE.ttc",
+    "caption_font_index": 2,
+    "caption_size": 76,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "Whose sight ended Ahalya's curse?",
+  "next_card": "Next: King Janaka",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "anecdote",
+      "n": 65,
+      "finding": "F1",
+      "how": "Partly applied. Insights generated 2026-12-08T10:17:40+0530 (last_snapshot_age_h 0.0, stale false). Stakes in the first sentence (Gautama cursed her. Rama touched her feet.); the first reveal (Indra's restoration with a ram, 1.49.5–10, answering what became of Ep22's other cursed party) lands in scene 3, starting at about 8.2 s, inside the 8–10 s rule; the turn (she appears at Rama's sight) starts at about 20.7 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s and sarga 49 carries two beats (Indra, Ahalya). Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F9",
+      "how": "Applied. Hook (Gautama cursed her. Rama touched her feet.) is 2.82 s by lint, under 3.0 s, written natively in this language as one contradiction about a relationship (her husband cursed her, Rama touched her feet, 1.48.29 and 1.49.17), not translated from English. Frame 0 shows that moment (the two princes at the feet of the blazing Ahalya in Ep22's doorway framing), readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 65,
+      "finding": "F14",
+      "how": "Applied. The last spoken line is a share prompt (Whose sight ended Ahalya's curse?) answered in scene 6 (by Gautama's word she was hidden from the three worlds until the sight of Rama, 1.49.16); it is the scene-11 on-screen title. Compare shares/reach with Ep22."
+    }
+  ],
+  "estimated_seconds": 53.39
+}

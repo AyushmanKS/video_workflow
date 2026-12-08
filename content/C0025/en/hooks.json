@@ -1,0 +1,136 @@
+[
+ {
+  "text": "Gautama cursed her. Rama touched her feet.",
+  "type": "contradiction about a relationship (1.48.29; 1.49.17)",
+  "spoken_s": 2.82,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Contradiction/reversal about a relationship (performance rule 5): the husband cursed her, the prince bowed to her (1.48.29; राघवौ… पादौ जगृहतुर्मुदा, 1.49.17). Stake in the first sentence; frame 0 is exactly that moment, readable muted. Pays off Ep22's closing question. hookscore.py (English-only, 2026-12-08): 32/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08",
+  "hook_to_payoff": "Opens the main loop (why would Rama bow to the woman her husband cursed?). Scene 3 gives the first reveal by about 8–10 s (how Indra, Ep22's other cursed party, was restored: a ram, 1.49.8); scene 6 is the turn (she appears at Rama's sight, 1.49.16); scene 8 closes the hook (both princes touch her feet; she receives them, 1.49.17) and scenes 9–10 pay off by about 90% (flowers, drums, the gods' praise, Gautama with her again). 'Next episode' is not the payoff."
+ },
+ {
+  "text": "Hidden from three worlds, she appeared for one prince.",
+  "type": "contrast / unknown detail (1.49.16)",
+  "spoken_s": 3.65,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (त्रयाणामपि लोकानां यावद् रामस्य दर्शनम्, 1.49.16) and visual, but 'one prince' is vaguer than a named contradiction; kept as scene 6. hookscore.py (English-only, 2026-12-08): 34/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "Indra's lost manhood was replaced by a ram's.",
+  "type": "forbidden detail (1.49.6–10)",
+  "spoken_s": 2.91,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 2,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Accurate and arresting (उत्पाट्य मेषवृषणौ सहस्राक्षे न्यवेशयन्, 1.49.8), but it points the main loop at Indra, whose story closes in scene 3, not at Ahalya; frame 0 would need the ram and orb. Told plainly in scene 3 instead. hookscore.py (English-only, 2026-12-08): 36/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "Even the gods could not bear to look at her.",
+  "type": "bold claim (1.49.13)",
+  "spoken_s": 2.82,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (दुर्निरीक्ष्यां सुरासुरैः, 1.49.13) but 'her' is unnamed and the relationship stake is missing. hookscore.py (English-only, 2026-12-08): 34/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "Not a stone. A flame wrapped in smoke.",
+  "type": "text versus belief (1.49.14)",
+  "spoken_s": 2.41,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (धूमेनाभिपरीताङ्गीं दीप्तामग्निशिखामिव, 1.49.14), but text-versus-belief is rationed to once every 4–5 episodes and Ep22 already said 'not stone' (scene 10). hookscore.py (English-only, 2026-12-08): 33/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "Thousands of years unseen. Then Rama walked in.",
+  "type": "number / in medias res (1.48.29; 1.49.12–16)",
+  "spoken_s": 3.16,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True, but 'thousands of years' is Gautama's sentence (1.48.29), not a counted span in sarga 49; weaker relationship stake. hookscore.py (English-only, 2026-12-08): 34/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "Whose sight could end Gautama's curse?",
+  "type": "question (1.49.16)",
+  "spoken_s": 2.57,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "A question hook gives away less but repeats the closing question; used as the engagement line instead. hookscore.py (English-only, 2026-12-08): 32/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ }
+]

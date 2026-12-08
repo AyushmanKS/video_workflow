@@ -1,0 +1,117 @@
+[
+ {
+  "text": "पतीने शाप दिला, रामाने पाय धरले.",
+  "type": "contradiction about a relationship (1.48.29; 1.49.17)",
+  "spoken_s": 2.48,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 30,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Written natively in Marathi; पाय धरले renders पादौ जगृहतुः (1.49.17) as Marathi says it. Frame 0 shows it.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08",
+  "hook_to_payoff": "Opens the main loop (why would Rama bow to the woman her husband cursed?). Scene 3 gives the first reveal by about 8–10 s (how Indra, Ep22's other cursed party, was restored: a ram, 1.49.8); scene 6 is the turn (she appears at Rama's sight, 1.49.16); scene 8 closes the hook (both princes touch her feet; she receives them, 1.49.17) and scenes 9–10 pay off by about 90% (flowers, drums, the gods' praise, Gautama with her again). 'Next episode' is not the payoff."
+ },
+ {
+  "text": "तिन्ही लोकांना अदृश्य, रामाला दिसली.",
+  "type": "contrast / unknown detail (1.49.16)",
+  "spoken_s": 2.65,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 27,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (1.49.16); used as scene 6.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "इंद्राला पौरुष मिळाले, मेंढ्याकडून.",
+  "type": "forbidden detail (1.49.6–10)",
+  "spoken_s": 2.65,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 2,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True (1.49.8); loop points at Indra.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "देवांनाही तिच्याकडे पाहवेना.",
+  "type": "bold claim (1.49.13)",
+  "spoken_s": 2.15,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (1.49.13), unnamed subject.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "दगड नव्हे, धुराने वेढलेली ज्योत.",
+  "type": "text versus belief (1.49.14)",
+  "spoken_s": 2.65,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Rationed; Ep22 already said दगड नव्हे.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ },
+ {
+  "text": "हजारो वर्षे अदृश्य, मग राम आले.",
+  "type": "number / in medias res (1.48.29; 1.49.12)",
+  "spoken_s": 2.65,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "True; weaker relationship stake.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-08"
+ }
+]

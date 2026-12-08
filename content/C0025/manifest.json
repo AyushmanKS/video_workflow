@@ -1,0 +1,35 @@
+{
+  "id": "C0025",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 23,
+  "topic": "Ahalya Freed: the gods restore Indra with a ram's parts; Rama enters Gautama's hermitage, Ahalya appears blazing from her penance, Rama and Lakshmana touch her feet, flowers rain, and Gautama returns to her (Valmiki Ramayana 1.49)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-08T10:27:39+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-08T10:27:39+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-08T10:27:40+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-08T10:27:40+0530"
+    }
+  }
+}
