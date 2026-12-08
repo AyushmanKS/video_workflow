@@ -1,0 +1,230 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 54.25,
+  "frames": 1627,
+  "first_word": 0.15,
+  "hook_end": 3.03,
+  "verses": [
+    {
+      "index": 7,
+      "start": 32.37,
+      "end": 38.45
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.21,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.03,
+      "kind": "story",
+      "image": 0,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.21,
+      "cut": 3.21,
+      "end": 7.63,
+      "draw_end": 4.01,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.21,
+      "narration_end": 7.45,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "divine",
+      "emphasis": "అహల్యా విముక్తి"
+    },
+    {
+      "start": 7.63,
+      "cut": 7.63,
+      "end": 13.73,
+      "draw_end": 8.43,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.63,
+      "narration_end": 13.55,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "embers"
+      ]
+    },
+    {
+      "start": 13.73,
+      "cut": 13.73,
+      "end": 17.12,
+      "draw_end": 14.408,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.73,
+      "narration_end": 17.49,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 17.12,
+      "cut": 17.67,
+      "end": 22.01,
+      "draw_end": 18.47,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 17.67,
+      "narration_end": 21.51,
+      "kind": "story",
+      "image": 4,
+      "shot": "EWS",
+      "move": "tilt",
+      "accent": "ashram"
+    },
+    {
+      "start": 22.01,
+      "cut": 22.01,
+      "end": 27.07,
+      "draw_end": 22.81,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 22.01,
+      "narration_end": 26.89,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 27.07,
+      "cut": 27.07,
+      "end": 31.82,
+      "draw_end": 27.87,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 27.07,
+      "narration_end": 32.19,
+      "kind": "story",
+      "image": 6,
+      "shot": "CU",
+      "move": "static",
+      "accent": "divine",
+      "overlay": [
+        "smoke"
+      ]
+    },
+    {
+      "start": 31.82,
+      "cut": 32.37,
+      "end": 38.45,
+      "draw_end": 36.626,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 32.37,
+      "narration_end": 38.05,
+      "kind": "verse",
+      "image": 7
+    },
+    {
+      "start": 38.45,
+      "cut": 38.45,
+      "end": 43.35,
+      "draw_end": 39.25,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 38.45,
+      "narration_end": 43.17,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "petals"
+      ]
+    },
+    {
+      "start": 43.35,
+      "cut": 43.35,
+      "end": 48.64,
+      "draw_end": 44.15,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 43.35,
+      "narration_end": 48.79,
+      "kind": "story",
+      "image": 9,
+      "shot": "MS",
+      "move": "static",
+      "accent": "ashram",
+      "overlay": [
+        "petals"
+      ]
+    },
+    {
+      "start": 48.64,
+      "cut": 49.19,
+      "end": 54.25,
+      "draw_end": 49.99,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 10,
+      "narration_start": 49.19,
+      "narration_end": 53.27,
+      "kind": "story",
+      "image": 10,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "ఎవరి దర్శనంతో శాపం తీరింది?"
+    }
+  ]
+}

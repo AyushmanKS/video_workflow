@@ -1,0 +1,186 @@
+{
+ "_doc": "C0025 chalk-puppet rig (engine v3). One shot per scene; scene 7 is the verse card and has no shot. Following C0024 (head nods tore strokes at veils and beards), motion is slow camera pushes on every shot plus a flickering glow on Ahalya's saffron aura in the opening frame (00). Stills 00, 01, 08, 10 are FLUX.2 klein edits (originals in content/C0025/img/orig/); 00 shows Rama alone kneeling (narration names only Rama). Coordinates are normalized x, y on the full 768x1344 still.",
+ "shots": [
+  {
+   "scene": 0,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.02,
+    "fy": -0.02
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.88,
+       0.5
+      ],
+      [
+       0.8648,
+       0.6378
+      ],
+      [
+       0.8214,
+       0.7546
+      ],
+      [
+       0.7565,
+       0.8326
+      ],
+      [
+       0.68,
+       0.86
+      ],
+      [
+       0.6035,
+       0.8326
+      ],
+      [
+       0.5386,
+       0.7546
+      ],
+      [
+       0.4952,
+       0.6378
+      ],
+      [
+       0.48,
+       0.5
+      ],
+      [
+       0.4952,
+       0.3622
+      ],
+      [
+       0.5386,
+       0.2454
+      ],
+      [
+       0.6035,
+       0.1674
+      ],
+      [
+       0.68,
+       0.14
+      ],
+      [
+       0.7565,
+       0.1674
+      ],
+      [
+       0.8214,
+       0.2454
+      ],
+      [
+       0.8648,
+       0.3622
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.55,
+     "line": 0,
+     "frac": 0.3
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.03,
+    "fy": 0.0
+   }
+  },
+  {
+   "scene": 2,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.0,
+    "fy": 0.02
+   }
+  },
+  {
+   "scene": 3,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.04,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 4,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": -0.03,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 5,
+   "transition": "cut",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.07,
+    "fx": 0.0,
+    "fy": -0.03
+   }
+  },
+  {
+   "scene": 6,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 8,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.0,
+    "fy": 0.0
+   }
+  },
+  {
+   "scene": 9,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.02,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 10,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": -0.03
+   }
+  }
+ ]
+}

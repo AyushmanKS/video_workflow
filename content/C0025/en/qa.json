@@ -1,0 +1,576 @@
+{
+  "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0025/en/C0025-en.mp4",
+  "kind": "automated",
+  "mp4_sha256": "3dd18fcf981c969cf170da98773bdd2920a8d6c9407100b5cad4c091fb98a304",
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "visual": {
+      "score": 67,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "safe_zones"
+      ],
+      "checks": 3
+    },
+    "audio": {
+      "score": 80,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "music_under_speech"
+      ],
+      "checks": 4
+    },
+    "final": {
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
+      "checks": 10
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 53.39,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.8 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "format",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "video": "h264",
+        "audio": "aac",
+        "fps": 30.0,
+        "seconds": 53.8
+      }
+    },
+    {
+      "name": "duration",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "seconds": 53.8
+      }
+    },
+    {
+      "name": "duration_target",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "seconds": 53.8
+      }
+    },
+    {
+      "name": "loudness",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "lufs": -13.9,
+        "true_peak_dbfs": -1.7,
+        "lra": 2.3
+      }
+    },
+    {
+      "name": "black_freeze",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "black": 0,
+        "freeze": 0
+      }
+    },
+    {
+      "name": "silence",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "gaps": 0
+      }
+    },
+    {
+      "name": "first_frame",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "t0.0": 0.3355,
+        "t0.5": 0.2592
+      },
+      "note": "style decision: warn only"
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Gautama cursed her. Rama touched her feet."
+          },
+          {
+            "scene": 2,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "First, Indra pleaded that he had hindered Gautama's tapas for the gods."
+          },
+          {
+            "scene": 3,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "So at Agni's word, the ancestors gave him a ram's testicles."
+          },
+          {
+            "scene": 4,
+            "cer": 0.077,
+            "length_ratio": 1.0,
+            "heard": "Now, Siddhisthamitra, go in Rama and set the blessed Ahilya free."
+          },
+          {
+            "scene": 5,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Rama walked in with Lakshmana, the sage before them."
+          },
+          {
+            "scene": 6,
+            "cer": 0.033,
+            "length_ratio": 0.98,
+            "heard": "Hidden from all three worlds by Gautama's word, she appeared at Rama's site."
+          },
+          {
+            "scene": 7,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "She blazed with tapas, a flame wrapped in smoke, the sun's glare upon water."
+          },
+          {
+            "scene": 8,
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "Both princes joyfully touched her feet, remembering Gautama's words, she received them."
+          },
+          {
+            "scene": 9,
+            "cer": 0.016,
+            "length_ratio": 0.98,
+            "heard": "She gave them water and welcome, as flowers rained and Heaven's drum sounded."
+          },
+          {
+            "scene": 10,
+            "cer": 0.016,
+            "length_ratio": 1.0,
+            "heard": "The gods hailed her, made pure by tapas, and Gautama with Ahilya again was happy."
+          },
+          {
+            "scene": 11,
+            "cer": 0.043,
+            "length_ratio": 1.0,
+            "heard": "Rama went on to Mathila, whose sight ended Ahilya's curse."
+          }
+        ],
+        "transcripts": [
+          "render-time transcript (heard.json)"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "reference_letters_per_s": 12.04,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.15,
+            "letters_per_s": 10.79,
+            "deviation": -0.104
+          },
+          {
+            "scene": 2,
+            "seconds": 4.42,
+            "letters_per_s": 12.88,
+            "deviation": 0.07
+          },
+          {
+            "scene": 3,
+            "seconds": 4.6,
+            "letters_per_s": 10.0,
+            "deviation": -0.169
+          },
+          {
+            "scene": 4,
+            "seconds": 4.75,
+            "letters_per_s": 10.95,
+            "deviation": -0.091
+          },
+          {
+            "scene": 5,
+            "seconds": 3.5,
+            "letters_per_s": 12.0,
+            "deviation": -0.003
+          },
+          {
+            "scene": 6,
+            "seconds": 4.72,
+            "letters_per_s": 12.91,
+            "deviation": 0.072
+          },
+          {
+            "scene": 7,
+            "seconds": 5.2,
+            "letters_per_s": 11.35,
+            "deviation": -0.057
+          },
+          {
+            "scene": 8,
+            "seconds": 5.42,
+            "letters_per_s": 13.27,
+            "deviation": 0.102
+          },
+          {
+            "scene": 9,
+            "seconds": 4.8,
+            "letters_per_s": 13.12,
+            "deviation": 0.09
+          },
+          {
+            "scene": 10,
+            "seconds": 5.47,
+            "letters_per_s": 11.69,
+            "deviation": -0.029
+          },
+          {
+            "scene": 11,
+            "seconds": 4.08,
+            "letters_per_s": 11.29,
+            "deviation": -0.062
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 23,
+        "window_median": 0.757,
+        "window_min": 0.655,
+        "scene_min": 0.724,
+        "median_f0": 203,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    },
+    {
+      "name": "music_under_speech",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "speech-band narration only 10.5 dB above the bed (target ≥12 dB)"
+      ],
+      "data": {
+        "median_db": 10.5,
+        "p10_db": 0.0,
+        "voice_gain": 3.78,
+        "frames": 91
+      }
+    },
+    {
+      "name": "captions",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "groups": 49,
+        "timing": "timeline.json",
+        "engine_version": 3
+      }
+    },
+    {
+      "name": "caption_overflow",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "widest_px": 872,
+        "limit_px": 1020
+      }
+    },
+    {
+      "name": "glyph_coverage",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "texts": 18,
+        "fontset": "mac"
+      }
+    },
+    {
+      "name": "text_artifacts",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {},
+      "skipped": true,
+      "note": "tesseract binary not installed (brew install tesseract, Apache-2.0); skipped"
+    },
+    {
+      "name": "near_duplicates",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "images": 11
+      }
+    },
+    {
+      "name": "chalk_density",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "density": 0.435,
+            "top": 0.017,
+            "bottom": 0.915
+          },
+          {
+            "scene": 2,
+            "density": 0.074,
+            "top": 0.193,
+            "bottom": 0.643
+          },
+          {
+            "scene": 3,
+            "density": 0.153,
+            "top": 0.031,
+            "bottom": 0.079
+          },
+          {
+            "scene": 4,
+            "density": 0.285,
+            "top": 0.089,
+            "bottom": 0.143
+          },
+          {
+            "scene": 5,
+            "density": 0.235,
+            "top": 0.036,
+            "bottom": 1.635
+          },
+          {
+            "scene": 6,
+            "density": 0.302,
+            "top": 0.227,
+            "bottom": 1.374
+          },
+          {
+            "scene": 7,
+            "density": 0.388,
+            "top": 0.157,
+            "bottom": 1.124
+          },
+          {
+            "scene": 8,
+            "density": 0.032,
+            "top": 0.0,
+            "bottom": 0.0
+          },
+          {
+            "scene": 9,
+            "density": 0.345,
+            "top": 0.012,
+            "bottom": 1.025
+          },
+          {
+            "scene": 10,
+            "density": 0.419,
+            "top": 0.048,
+            "bottom": 1.209
+          },
+          {
+            "scene": 11,
+            "density": 0.403,
+            "top": 0.212,
+            "bottom": 1.281
+          }
+        ]
+      }
+    },
+    {
+      "name": "safe_zones",
+      "family": "visual",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 2: stroke energy in the title zone (top 12%) 0.19 > p90 0.111",
+        "scene 5: stroke energy in the caption zone (bottom 25%) 1.63 > p90 1.519",
+        "scene 6: stroke energy in the title zone (top 12%) 0.23 > p90 0.111",
+        "scene 7: stroke energy in the title zone (top 12%) 0.16 > p90 0.111",
+        "scene 11: stroke energy in the title zone (top 12%) 0.21 > p90 0.111"
+      ],
+      "data": {
+        "calibration": {
+          "top_p90": 0.111,
+          "bottom_p90": 1.519,
+          "n": 243
+        }
+      }
+    },
+    {
+      "name": "character_similarity",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "model_present": false
+      },
+      "skipped": true,
+      "note": "DINOv2 similarity is a human flag only; model not present locally and not downloaded"
+    }
+  ],
+  "contact_sheet": "/Users/ayushman/Desktop/work/shorts-studio/content/C0025/en/C0025-en.qa.png",
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-12-08T11:52:46+0530",
+  "id": 297
+}
