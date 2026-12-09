@@ -1,0 +1,201 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 55.41,
+  "frames": 1662,
+  "first_word": 0.15,
+  "hook_end": 2.87,
+  "verses": [
+    {
+      "index": 4,
+      "start": 19.91,
+      "end": 27.03
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.05,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.87,
+      "kind": "story",
+      "image": 0,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.05,
+      "cut": 3.05,
+      "end": 8.91,
+      "draw_end": 3.85,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.05,
+      "narration_end": 8.73,
+      "kind": "story",
+      "image": 1,
+      "shot": "CU",
+      "move": "push",
+      "accent": "mithila",
+      "emphasis": "अहल्येचा पुत्र"
+    },
+    {
+      "start": 8.91,
+      "cut": 8.91,
+      "end": 14.77,
+      "draw_end": 9.71,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.91,
+      "narration_end": 14.59,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "mithila"
+    },
+    {
+      "start": 14.77,
+      "cut": 14.77,
+      "end": 19.36,
+      "draw_end": 15.57,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 14.77,
+      "narration_end": 19.41,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "petals"
+      ]
+    },
+    {
+      "start": 19.36,
+      "cut": 19.91,
+      "end": 27.03,
+      "draw_end": 24.894,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 19.91,
+      "narration_end": 26.63,
+      "kind": "verse",
+      "image": 4
+    },
+    {
+      "start": 27.03,
+      "cut": 27.03,
+      "end": 33.85,
+      "draw_end": 27.83,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 27.03,
+      "narration_end": 33.67,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila"
+    },
+    {
+      "start": 33.85,
+      "cut": 33.85,
+      "end": 38.91,
+      "draw_end": 34.65,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 33.85,
+      "narration_end": 38.73,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 38.91,
+      "cut": 38.91,
+      "end": 43.81,
+      "draw_end": 39.71,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 38.91,
+      "narration_end": 43.63,
+      "kind": "story",
+      "image": 7,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "mithila"
+    },
+    {
+      "start": 43.81,
+      "cut": 43.81,
+      "end": 48.52,
+      "draw_end": 44.61,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 43.81,
+      "narration_end": 48.77,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "mithila"
+    },
+    {
+      "start": 48.52,
+      "cut": 49.07,
+      "end": 55.41,
+      "draw_end": 49.87,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 49.07,
+      "narration_end": 54.43,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "विश्वामित्रांचे पिता कोण?"
+    }
+  ]
+}

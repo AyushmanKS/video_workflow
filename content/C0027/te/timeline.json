@@ -1,0 +1,201 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 56.13,
+  "frames": 1683,
+  "first_word": 0.15,
+  "hook_end": 3.19,
+  "verses": [
+    {
+      "index": 4,
+      "start": 20.39,
+      "end": 27.27
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.37,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 3.19,
+      "kind": "story",
+      "image": 0,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.37,
+      "cut": 3.37,
+      "end": 9.71,
+      "draw_end": 4.17,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.37,
+      "narration_end": 9.53,
+      "kind": "story",
+      "image": 1,
+      "shot": "CU",
+      "move": "push",
+      "accent": "mithila",
+      "emphasis": "అహల్య కుమారుడు"
+    },
+    {
+      "start": 9.71,
+      "cut": 9.71,
+      "end": 15.25,
+      "draw_end": 10.51,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 9.71,
+      "narration_end": 15.07,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "mithila"
+    },
+    {
+      "start": 15.25,
+      "cut": 15.25,
+      "end": 19.84,
+      "draw_end": 16.05,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 15.25,
+      "narration_end": 19.89,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "petals"
+      ]
+    },
+    {
+      "start": 19.84,
+      "cut": 20.39,
+      "end": 27.27,
+      "draw_end": 25.206,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 20.39,
+      "narration_end": 26.87,
+      "kind": "verse",
+      "image": 4
+    },
+    {
+      "start": 27.27,
+      "cut": 27.27,
+      "end": 33.37,
+      "draw_end": 28.07,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 27.27,
+      "narration_end": 33.19,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": "push",
+      "accent": "mithila"
+    },
+    {
+      "start": 33.37,
+      "cut": 33.37,
+      "end": 39.07,
+      "draw_end": 34.17,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 33.37,
+      "narration_end": 38.89,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 39.07,
+      "cut": 39.07,
+      "end": 45.01,
+      "draw_end": 39.87,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 39.07,
+      "narration_end": 44.83,
+      "kind": "story",
+      "image": 7,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "mithila"
+    },
+    {
+      "start": 45.01,
+      "cut": 45.01,
+      "end": 49.4,
+      "draw_end": 45.81,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 45.01,
+      "narration_end": 49.65,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "tilt",
+      "accent": "mithila"
+    },
+    {
+      "start": 49.4,
+      "cut": 49.95,
+      "end": 56.13,
+      "draw_end": 50.75,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 49.95,
+      "narration_end": 55.15,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "విశ్వామిత్రుడి తండ్రి ఎవరు?"
+    }
+  ]
+}

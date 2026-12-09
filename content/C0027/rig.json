@@ -1,0 +1,257 @@
+{
+ "_doc": "C0027 chalk-puppet rig (engine v3). One shot per scene; scene 4 is the verse card (VR 1.51.11) and has no shot. Following C0024-C0026 (head nods tore strokes at beards and veils), motion is slow camera pushes on every shot. Coordinates are normalized x, y on the full 768x1344 still. Altar flames in 00 and 09 flicker. Stills 00 (seed 37 round 2, Lakshmana added via scene 09 reference), 02, 08 (seed 37 round 2, bust faces drawn), 09 are FLUX.2 klein edits (originals in content/C0027/img/orig/).",
+ "shots": [
+  {
+   "scene": 0,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": -0.02
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.575,
+       0.507
+      ],
+      [
+       0.5697,
+       0.5261
+      ],
+      [
+       0.5545,
+       0.5424
+      ],
+      [
+       0.5318,
+       0.5532
+      ],
+      [
+       0.505,
+       0.557
+      ],
+      [
+       0.4782,
+       0.5532
+      ],
+      [
+       0.4555,
+       0.5424
+      ],
+      [
+       0.4403,
+       0.5261
+      ],
+      [
+       0.435,
+       0.507
+      ],
+      [
+       0.4403,
+       0.4879
+      ],
+      [
+       0.4555,
+       0.4716
+      ],
+      [
+       0.4782,
+       0.4608
+      ],
+      [
+       0.505,
+       0.457
+      ],
+      [
+       0.5318,
+       0.4608
+      ],
+      [
+       0.5545,
+       0.4716
+      ],
+      [
+       0.5697,
+       0.4879
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.55,
+     "line": 0,
+     "frac": 0.3
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": -0.02,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 2,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.03,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 3,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 5,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 6,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": -0.03
+   }
+  },
+  {
+   "scene": 7,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.03,
+    "fy": 0.0
+   }
+  },
+  {
+   "scene": 8,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": 0.02
+   }
+  },
+  {
+   "scene": 9,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0.0,
+    "fy": -0.02
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.575,
+       0.506
+      ],
+      [
+       0.5697,
+       0.5251
+      ],
+      [
+       0.5545,
+       0.5414
+      ],
+      [
+       0.5318,
+       0.5522
+      ],
+      [
+       0.505,
+       0.556
+      ],
+      [
+       0.4782,
+       0.5522
+      ],
+      [
+       0.4555,
+       0.5414
+      ],
+      [
+       0.4403,
+       0.5251
+      ],
+      [
+       0.435,
+       0.506
+      ],
+      [
+       0.4403,
+       0.4869
+      ],
+      [
+       0.4555,
+       0.4706
+      ],
+      [
+       0.4782,
+       0.4598
+      ],
+      [
+       0.505,
+       0.456
+      ],
+      [
+       0.5318,
+       0.4598
+      ],
+      [
+       0.5545,
+       0.4706
+      ],
+      [
+       0.5697,
+       0.4869
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.55,
+     "line": 0,
+     "frac": 0.3
+    }
+   ]
+  }
+ ]
+}

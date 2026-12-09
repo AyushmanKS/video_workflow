@@ -1,0 +1,23 @@
+{
+  "engine_version": 3,
+  "lead": 0.15,
+  "narration_lufs_in": -25.0,
+  "narration_gain_db": 9.0,
+  "ducking": {
+    "voice_rms_db": -15.17,
+    "bed_rms_db": -33.4,
+    "under_gain_db": -1.77
+  },
+  "loudnorm_pass1": {
+    "input_i": "-14.03",
+    "input_tp": "-2.08",
+    "input_lra": "3.20",
+    "input_thresh": "-24.57",
+    "output_i": "-13.96",
+    "output_tp": "-1.64",
+    "output_lra": "2.70",
+    "output_thresh": "-24.43",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.04"
+  }
+}

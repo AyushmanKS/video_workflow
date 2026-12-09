@@ -362,6 +362,41 @@
       "history": [],
       "at": "2026-12-08T16:06:26+0530",
       "note": ""
+    },
+    "instagram_scheduled:hi": {
+      "status": "done",
+      "at": "2026-12-08T16:07:56+0530",
+      "note": "2026-12-10T20:15:00+05:30"
+    },
+    "instagram_scheduled:en": {
+      "status": "done",
+      "at": "2026-12-08T16:07:56+0530",
+      "note": "2026-12-10T20:30:00+05:30"
+    },
+    "instagram_scheduled:te": {
+      "status": "done",
+      "at": "2026-12-08T16:07:56+0530",
+      "note": "2026-12-10T20:45:00+05:30"
+    },
+    "instagram_scheduled:mr": {
+      "status": "done",
+      "at": "2026-12-08T16:07:56+0530",
+      "note": "2026-12-10T21:00:00+05:30"
+    },
+    "published:hi": {
+      "status": "done",
+      "at": "2026-12-09T10:49:33+0530",
+      "note": "2026-12-10T12:30:00+05:30"
+    },
+    "published:te": {
+      "status": "done",
+      "at": "2026-12-09T13:00:04+0530",
+      "note": "2026-12-10T12:30:00+05:30"
+    },
+    "published:mr": {
+      "status": "done",
+      "at": "2026-12-09T13:02:08+0530",
+      "note": "2026-12-10T18:30:00+05:30"
     }
   },
   "platforms": [

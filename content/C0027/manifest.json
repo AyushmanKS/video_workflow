@@ -80,6 +80,74 @@
       "history": [],
       "at": "2026-12-09T16:29:20+0530",
       "note": ""
+    },
+    "voice:en": {
+      "status": "done",
+      "at": "2026-12-09T16:30:52+0530"
+    },
+    "voice:hi": {
+      "status": "done",
+      "at": "2026-12-09T16:31:47+0530"
+    },
+    "voice:te": {
+      "status": "done",
+      "at": "2026-12-09T16:32:40+0530"
+    },
+    "voice:mr": {
+      "status": "done",
+      "at": "2026-12-09T16:33:29+0530"
+    },
+    "images:en": {
+      "status": "done",
+      "at": "2026-12-09T16:47:25+0530"
+    },
+    "images:hi": {
+      "status": "done",
+      "at": "2026-12-09T16:58:06+0530"
+    },
+    "images:te": {
+      "status": "done",
+      "at": "2026-12-09T16:58:07+0530"
+    },
+    "images:mr": {
+      "status": "done",
+      "at": "2026-12-09T16:58:08+0530"
+    },
+    "render:en": {
+      "status": "done",
+      "at": "2026-12-09T17:00:07+0530"
+    },
+    "video_qa:en": {
+      "status": "done",
+      "at": "2026-12-09T17:00:16+0530",
+      "note": "warn (report #307)"
+    },
+    "render:hi": {
+      "status": "done",
+      "at": "2026-12-09T17:02:34+0530"
+    },
+    "video_qa:hi": {
+      "status": "done",
+      "at": "2026-12-09T17:02:44+0530",
+      "note": "warn (report #308)"
+    },
+    "render:te": {
+      "status": "done",
+      "at": "2026-12-09T17:05:14+0530"
+    },
+    "video_qa:te": {
+      "status": "done",
+      "at": "2026-12-09T17:05:25+0530",
+      "note": "warn (report #309)"
+    },
+    "render:mr": {
+      "status": "done",
+      "at": "2026-12-09T17:08:20+0530"
+    },
+    "video_qa:mr": {
+      "status": "done",
+      "at": "2026-12-09T17:08:33+0530",
+      "note": "warn (report #310)"
     }
   }
 }
