@@ -1,0 +1,35 @@
+{
+  "id": "C0027",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 25,
+  "topic": "Ahalya's Son: Shatananda, Ahalya's eldest son and Janaka's priest, hears that Rama freed his mother and asks Vishvamitra about her; then praises Rama's fortune and begins the story of Vishvamitra, once King Vishvamitra, son of Gadhi (Valmiki Ramayana 1.51)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-09T16:23:51+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-09T16:23:51+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-09T16:23:51+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-09T16:23:51+0530"
+    }
+  }
+}

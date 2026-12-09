@@ -1,0 +1,117 @@
+[
+ {
+  "text": "Rama freed Ahalya. Now her son stared at him.",
+  "type": "contrast about a relationship (1.49.12–22; 1.51.1–2)",
+  "spoken_s": 2.91,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Continues Episode 24's card 'Ahalya's Son' with one relationship turn: the woman Rama freed has a grown son, and now, in Mithila, he cannot take his eyes off Rama (गौतमस्य सुतो ज्येष्ठः… रामसंदर्शनादेव परं विस्मयमागतः, 1.51.2). Stake in the first sentence; frame 0 shows Shatananda gazing at Rama with a small Ahalya vignette, readable muted. hookscore.py (English-only, 2026-12-09): 35/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09",
+  "hook_to_payoff": "Opens the main loop (what does Ahalya's son want from the men who freed his mother?). Scene 2 gives the first reveal by about 8–10 s (he is Shatananda, Gautama's eldest son, 1.51.2); scenes 3–4 are his questions (1.51.4–7); scene 5 is the turn (nothing left undone, she is with her sage, 1.51.11); scenes 6–7 his welcome and praise (1.51.13–15); scenes 8–9 close the loop by about 87% (he repays Rama with the truth about his guide: once a righteous king, Gadhi's son, 1.51.17–20). 'Next episode' is not the payoff."
+ },
+ {
+  "text": "Ahalya's son could not stop staring at Rama.",
+  "type": "in medias res (1.51.2)",
+  "spoken_s": 2.91,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 4
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Vivid, but 'could not stop staring' overstates परं विस्मयमागतः (great amazement at the sight of Rama). hookscore.py (English-only, 2026-12-09): 37/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "Was his mother home again? Her son had to ask.",
+  "type": "question (1.51.7)",
+  "spoken_s": 2.91,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (गुरुणा मम संगता, 1.51.7) but 'home' is vague and the line runs near 3 s. hookscore.py (English-only, 2026-12-09): 34/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "Rama's guru was once a king.",
+  "type": "bold claim / contradiction (1.51.17)",
+  "spoken_s": 1.74,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Strong contradiction, but it spends the payoff (scenes 8–9) at frame 0 and breaks the Ahalya's Son continuity; kept as the reveal and the thumbnail title. hookscore.py (English-only, 2026-12-09): 30/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "Thousands of years a king, then a sage.",
+  "type": "number (1.51.20)",
+  "spoken_s": 2.49,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 4
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "बहुवर्षसहस्राणि (1.51.20) is real, but 'then a sage' runs ahead of this sarga, which only begins the story. hookscore.py (English-only, 2026-12-09): 32/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "No one on earth is luckier than Rama, said Ahalya's son.",
+  "type": "forbidden detail / claim (1.51.15)",
+  "spoken_s": 3.57,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 21,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (नास्ति धन्यतरो राम त्वत्तोऽन्यो भुवि कश्चन, 1.51.15) but over 3.0 s; used as scene 7. hookscore.py (English-only, 2026-12-09): 35/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ }
+]

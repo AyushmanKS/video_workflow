@@ -361,6 +361,21 @@
       "prompt": "King Janaka's sacrificial enclosure at Mithila, a broad open pavilion of carved stone pillars with a flat roof, a square brick fire altar at its centre with a tall steady flame, rows of small clay pots and ladles on a low platform, and in the far distance many tiny seated Brahmin figures in white and a few ox-carts, thin smoke rising from small altars into the sky",
       "source_episode": "C0026",
       "notes": "VR 1.50.1-2: many Brahmins and ritvijs at Janaka's yajna. Crowds only as tiny background figures, never large; the large figures stay at most four. Pillared ancient Indian hall, no domes or minarets. Same pavilion framing in scenes 1 and 11 (composition loop); scene 11 adds Shatananda at the left edge."
+    },
+    "vishvamitra_king": {
+      "prompt": "King Vishvamitra in his youth, a tall strong Indian warrior-king with warm brown skin, clear chalk-drawn eyes, fierce proud brows, a straight nose, a neat black beard and moustache, a tall gold crown, a gold necklace on his bare chest, royal red-and-gold robes with a gold sash, a sword at the hip, exactly two arms",
+      "source_episode": "C0027",
+      "notes": "Vishvamitra before penance (VR 1.51). Same face as {vishvamitra} but younger, black beard, crowned. Ancient Indian crown, nothing Mughal-coded. Sceptre or sword held clear of the robe for rigging."
+    },
+    "gadhi": {
+      "prompt": "King Gadhi, a dignified elderly Indian king with warm brown skin, clear chalk-drawn eyes, calm brows, a full grey beard and moustache, a simple tapering gold crown, a gold necklace on his bare chest, a white dhoti with a gold border and a saffron upper cloth, exactly two arms",
+      "source_episode": "C0027",
+      "notes": "Gadhi, Vishvamitra's father (VR 1.51). Grey beard tells him from Kushanabha (black beard streaked grey) and Janaka (white-grey, white dress). Ancient Indian simple crown."
+    },
+    "kusha_king": {
+      "prompt": "King Kusha, a small calm ancient Indian king with warm brown skin, clear chalk-drawn eyes, a short dark beard, a simple gold crown, a gold necklace on his bare chest, a white dhoti with a saffron sash, exactly two arms",
+      "source_episode": "C0027",
+      "notes": "Founder of the line (VR 1.51), a small figure at the top of the family column."
     }
   },
   "rules": [

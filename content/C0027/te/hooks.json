@@ -1,0 +1,117 @@
+[
+ {
+  "text": "అహల్య కొడుకు రాముణ్ణి చూసి మురిశాడు.",
+  "type": "in medias res about a relationship (1.51.2)",
+  "spoken_s": 2.87,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected (past tense after Story QA, matching scene 2). Written natively: మురిశాడు (delighted, thrilled) carries हृष्टरोमा and परं विस्मयमागतः रामसंदर्शनादेव (1.51.2); the known name అహల్య opens the line and pays off Episode 24's card.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09",
+  "hook_to_payoff": "Opens the main loop (what does Ahalya's son want from the men who freed his mother?). Scene 2 gives the first reveal by about 8–10 s (he is Shatananda, Gautama's eldest son, 1.51.2); scenes 3–4 are his questions (1.51.4–7); scene 5 is the turn (nothing left undone, she is with her sage, 1.51.11); scenes 6–7 his welcome and praise (1.51.13–15); scenes 8–9 close the loop by about 87% (he repays Rama with the truth about his guide: once a righteous king, Gadhi's son, 1.51.17–20). 'Next episode' is not the payoff."
+ },
+ {
+  "text": "రాముడు అహల్యను విడిపించాడు; ఆమె కొడుకు ఎదురుగా ఉన్నాడు.",
+  "type": "contrast (1.49; 1.51.1–2)",
+  "spoken_s": 4.39,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Over 3.0 s in Telugu.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "అమ్మ నాన్నను చేరిందా? కొడుకు అడిగాడు.",
+  "type": "question (1.51.7)",
+  "spoken_s": 2.87,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True but needs context.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "రాముడి గురువు ఒకప్పుడు రాజు.",
+  "type": "bold claim (1.51.17)",
+  "spoken_s": 2.19,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Spends the payoff at frame 0; kept as the reveal and the thumbnail title.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "వేల ఏళ్ళు ఏలిన రాజు, ఇప్పుడు ముని.",
+  "type": "number (1.51.20)",
+  "spoken_s": 2.7,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 4
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Leaps ahead of this sarga.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ },
+ {
+  "text": "రాముడి కంటే ధన్యుడు లేడు అన్నాడు శతానందుడు.",
+  "type": "claim (1.51.15)",
+  "spoken_s": 3.37,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 21,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "True (1.51.15); used as scene 7.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-09"
+ }
+]

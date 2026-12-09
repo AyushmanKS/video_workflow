@@ -1,0 +1,369 @@
+{
+  "title": "అహల్య కుమారుడు శతానందుడు: విశ్వామిత్రుడు ఒకప్పుడు రాజు | రామాయణం భాగం 25",
+  "topic": "Sarga 51 complete: Shatananda, Gautama and Ahalya's eldest son and Janaka's purohita, thrilled by Vishvamitra's account and amazed at the sight of Rama, asks whether his mother was shown to the prince, honoured him with forest things, whether Rama was told the old wrong done to her, and whether she is with his father again; Vishvamitra answers that nothing was left undone and she is with the sage as Renuka with Jamadagni; Shatananda welcomes Rama, says none on earth is more blessed, with Kushika's son as his guardian, and begins Vishvamitra's story: once a righteous king, son of Gadhi, son of Kushanabha, son of Kusha, who ruled many thousands of years and, touring the earth with an akshauhini, came to Vasishtha's hermitage (Valmiki Ramayana 1.51.1–28; Next card 1.52.1–2)",
+  "style": "chalk",
+  "language": "te",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy)",
+  "scenes": [
+    {
+      "narration": "అహల్య కొడుకు రాముణ్ణి చూసి మురిశాడు.",
+      "keywords": [
+        "అహల్య",
+        "కొడుకు"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Frame 0, the composition-loop anchor, continuing Episode 24's last frame. Inside {mithila_yajna_pavilion}, the square fire altar glowing low at centre. At the left foreground, {shatananda} sits in three-quarter view facing right, one hand on his heart, eyes wide in wonder, small chalk sparkle strokes around his shoulders. At the right, {rama_teen} and {lakshmana_teen} sit comfortably side by side, a little apart, heads slightly bowed, Rama in three-quarter back view, bows resting beside them. Behind the altar at the centre, {vishvamitra} sits on a low seat in three-quarter view. High at the upper left, a small separate radiant vignette of {ahalya} standing with hands joined, open board around it. Four figures and one small vignette; open board around every figure. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "mithila",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 27001
+    },
+    {
+      "narration": "గౌతముడి పెద్ద కొడుకు శతానందుడు, తపస్సుతో వెలిగేవాడు, పులకించిపోయాడు.",
+      "keywords": [
+        "శతానందుడు,",
+        "పులకించిపోయాడు."
+      ],
+      "emphasis": "అహల్య కుమారుడు",
+      "pause": 0.18,
+      "visual": "Ahalya's son. Medium close view of {shatananda} alone, in three-quarter view facing right, one hand on his heart, a soft radiance of fine chalk rays around his head from his penance, small sparkle strokes on his arms for the thrill. At the upper left, a small faint separate outline of {gautama} seated in meditation, as lineage, open board between the two. One figure and one faint outline. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "shot": "CU",
+      "angle": "eye",
+      "move": "push",
+      "accent": "mithila",
+      "transition": "dust",
+      "seed": 27002
+    },
+    {
+      "narration": "మా అమ్మను రాకుమారుడికి చూపించారా? వనఫలాలతో పూజించిందా? అని మునిని అడిగాడు.",
+      "keywords": [
+        "అమ్మను",
+        "పూజించిందా?"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The son's question. At the left, {shatananda} leans toward the right in three-quarter view, one open hand raised in question. At the right, {vishvamitra} sits in three-quarter view, listening. High at the upper right, a small separate vignette: {ahalya} offers a leaf bowl of forest fruits and roots with both hands to a small {rama_teen} who bows, at a hermitage under one tree. Two large figures and one small vignette; open board around the raised hand and the vignette. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "shot": "MS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "mithila",
+      "transition": "cut",
+      "seed": 27003
+    },
+    {
+      "narration": "పాత అన్యాయం రాముడికి చెప్పారా? అమ్మ మళ్ళీ నాన్నను చేరిందా?",
+      "keywords": [
+        "అన్యాయం",
+        "చేరిందా?"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "Together again. A small hermitage under flowering trees. At the centre, {gautama} and {ahalya} stand side by side in three-quarter view, a little apart, palms joined, before a small low fire. Far at the upper left, a faint thin dark cloud fades away into the board. Two figures; open board around both and between the cloud and the figures. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "love",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "divine",
+      "transition": "dust",
+      "overlay": [
+        "petals"
+      ],
+      "seed": 27004
+    },
+    {
+      "narration": "చేయవలసింది చేశాను; రేణుక జమదగ్నిని చేరినట్లే ఆమె గౌతముణ్ణి చేరింది, అన్నాడు ముని.",
+      "keywords": [
+        "రేణుక",
+        "గౌతముణ్ణి"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.51.11, vulgate).",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "नातिक्रान्तं मुनिश्रेष्ठ",
+        "यत्कर्तव्यं कृतं मया।",
+        "संगता मुनिना पत्नी",
+        "भार्गवेणेव रेणुका॥"
+      ],
+      "source": "Valmiki Ramayana 1.51.11 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "seed": 27005
+    },
+    {
+      "narration": "శతానందుడు రాముడితో అన్నాడు: స్వాగతం రాఘవా, అజేయ మహర్షి వెంట నీవు వచ్చావు.",
+      "keywords": [
+        "స్వాగతం",
+        "అజేయ"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The welcome. At the left, {shatananda} stands in three-quarter view, both arms opened toward the right in welcome. At the right, {rama_teen} stands in three-quarter back view, bow on his shoulder, palms joined. Behind Rama, a little apart and taller, {vishvamitra} stands upright in three-quarter view, staff in hand. Three figures; open board around the opened arms, the bow and the staff. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "shot": "MS",
+      "angle": "low",
+      "move": "push",
+      "accent": "mithila",
+      "transition": "cut",
+      "seed": 27006
+    },
+    {
+      "narration": "నీకంటే ధన్యుడు భూమిపై లేడు; నీ రక్షకుడు కుశికుని కొడుకు.",
+      "keywords": [
+        "ధన్యుడు",
+        "రక్షకుడు"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The fortunate one. At the lower centre, {rama_teen} sits in three-quarter back view on a low seat, bow across his knees. Behind him, {vishvamitra} stands tall in three-quarter view, one palm held out over Rama's head in protection, a soft wide circle of pale chalk light around them both. Two figures; open board around the raised palm and the circle of light. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "calm",
+      "shot": "MS",
+      "angle": "high",
+      "move": "tilt",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "transition": "dust",
+      "seed": 27007
+    },
+    {
+      "narration": "నీవు ఈయన అసలు కథ విను: ఈ ముని ఒకప్పుడు ధర్మాత్ముడైన రాజు.",
+      "keywords": [
+        "ఒకప్పుడు",
+        "రాజు."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The reveal. Split board with open space down the middle. At the left, {vishvamitra} the sage stands in three-quarter view facing right, matted hair, bark robe, staff. At the right, the same man as he once was, King Vishvamitra (new token: vishvamitra_king, same face, younger, black beard, tall crown, royal robes, sword at the hip), seated on a throne in three-quarter view facing left, a sceptre in one hand. Two figures mirroring each other; open board between them and around the crown and staff. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "conch"
+        },
+        {
+          "name": "impact"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "mithila",
+      "transition": "flash",
+      "seed": 27008
+    },
+    {
+      "narration": "గాధి కుమారుడు, కుశ వంశీయుడు, వేల ఏళ్ళు భూమిని ఏలాడు.",
+      "keywords": [
+        "గాధి",
+        "వేల"
+      ],
+      "emphasis": "",
+      "pause": 0.3,
+      "visual": "The royal line. A tall chalk family line down the board: at the top a small crowned king labelled by position only (Kusha), below him a crowned {kushanabha}, below him a crowned King Gadhi (new token: gadhi, grey-bearded king), and at the bottom, largest, King Vishvamitra (vishvamitra_king) standing with his sword, all joined by thin chalk lines, open board between each. At the lower right, a small kingdom of towers and fields. Four crowned figures in a column; open board around each. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "shot": "WS",
+      "angle": "eye",
+      "move": "tilt",
+      "accent": "mithila",
+      "transition": "cut",
+      "seed": 27009
+    },
+    {
+      "narration": "సేనతో వెళ్ళి వసిష్ఠుడి ఆశ్రమం చేరాడు. విశ్వామిత్రుడి తండ్రి ఎవరు?",
+      "keywords": [
+        "సేనతో",
+        "తండ్రి"
+      ],
+      "emphasis": "విశ్వామిత్రుడి తండ్రి ఎవరు?",
+      "pause": 0.18,
+      "visual": "The opening composition returns, completed. The same pavilion framing as the opening frame: {mithila_yajna_pavilion}, the fire altar at centre. At the left foreground, {shatananda} sits in three-quarter view, now one hand raised, telling the story. At the right, {rama_teen} and {lakshmana_teen} sit side by side listening, a little apart. Behind the altar, {vishvamitra} sits quietly in three-quarter view. High across the top, one wide separate vignette: King Vishvamitra (vishvamitra_king) on a horse leads a long line of tiny chariots, elephants and foot soldiers toward a flowering hermitage with deer and a small fire, Vasishtha's ashram. Four figures and one vignette; open board around every figure and around the vignette. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "army"
+        },
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "swell": true,
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "mithila",
+      "transition": "erase",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 27010
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 8,
+    "devanagari": "",
+    "title": "ఒకప్పుడు రాజు",
+    "series": "The Epic in Chalk",
+    "episode": "భాగం 25",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.51.1–2",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing Vishvamitra's words, the mighty ascetic Shatananda, Gautama's eldest son, radiant with tapas, thrilled (हृष्टरोमा), was filled with great wonder at the very sight of Rama (रामसंदर्शनादेव परं विस्मयमागतः)"
+    },
+    {
+      "ref": "VR 1.51.3–5",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "seeing the princes comfortably seated, he asked Vishvamitra: was my glorious mother, long in austerity, shown to the prince? did she offer Rama, worthy of all beings' worship, worship with forest things (वन्यैरुपाहरत् पूजाम्)?"
+    },
+    {
+      "ref": "VR 1.51.6",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "was Rama told of that ancient deed wrongly done to my mother (sa.wikisource देवेन दुरनुष्ठितम्, 'by a god'; valmikiramayan.net दैवेन, 'by fate'; narration says only 'the old wrong')"
+    },
+    {
+      "ref": "VR 1.51.7–9",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "is my mother united with my father (गुरुणा मम संगता) since seeing Rama? did my father honour Rama, and did Rama, come here, greet him?"
+    },
+    {
+      "ref": "VR 1.51.10–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishvamitra replied: nothing that was to be done has been left undone; the wife is united with the sage, as Renuka with Bhargava (Jamadagni) (verse card 1.51.11)"
+    },
+    {
+      "ref": "VR 1.51.12–14",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Shatananda to Rama: welcome, best of men; by good fortune you have come, Raghava, placing before you the unconquered great sage; Vishvamitra of unthinkable deeds became a brahmarshi by tapas"
+    },
+    {
+      "ref": "VR 1.51.15",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "there is none on earth more blessed than you, Rama (नास्ति धन्यतरो राम त्वत्तोऽन्यो भुवि कश्चन), your protector is Kushika's son, who performed great tapas"
+    },
+    {
+      "ref": "VR 1.51.16–17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "listen: I shall tell the great Kaushika's story as it truly is; he was a king, righteous, for a long time, subduer of foes, learned, devoted to his people's good"
+    },
+    {
+      "ref": "VR 1.51.18–20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Kusha, son of Prajapati, was a king; his son Kushanabha; Kushanabha's son was the famed Gadhi; Gadhi's son is this Vishvamitra; he ruled the earth many thousands of years (बहुवर्षसहस्राणि)"
+    },
+    {
+      "ref": "VR 1.51.21–28",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "once, marshalling an akshauhini, he went round the earth, cities, kingdoms, rivers, mountains and hermitages, and came upon Vasishtha's hermitage, crowded with flowers, deer, siddhas and sages, like another Brahma-world; end of sarga 51 (28 verses in both sources)"
+    },
+    {
+      "ref": "VR 1.49.12–22",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for 'Rama freed Ahalya' (Episode 23): at the sight of Rama, Ahalya, freed from the curse, shone again and received the princes; Gautama came and was reunited with her"
+    },
+    {
+      "ref": "VR 1.52.1–2",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for the Next card only: Vishvamitra bows to Vasishtha, who welcomes him and offers him a seat"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५१&action=raw",
+    "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga51/balasans51.htm"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+    "caption_font_index": 1,
+    "caption_size": 80,
+    "caption_max_chars": 20
+  },
+  "loop": "composition",
+  "engagement_question": "విశ్వామిత్రుడి తండ్రి ఎవరు?",
+  "next_card": "తర్వాత: రాజు, వసిష్ఠుడు",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "directional",
+      "n": 67,
+      "finding": "F39",
+      "how": "Partly applied. Insights generated 2026-12-09T16:12:45+0530 (last_snapshot_age_h 0.0, stale false). Stakes in the first sentence (అహల్య కొడుకు రాముణ్ణి చూసి మురిశాడు.); the first reveal (the watcher is Shatananda, Gautama's eldest son, 1.51.2) lands in scene 2 from about 3.4 s and his first question in scene 3 from about 8.9 s, inside the 8–10 s rule; the turn (Vishvamitra's answer, verse card) starts at about 19.9 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s, and sarga 51 carries the questions, the answer, the praise and the start of Vishvamitra's royal story. Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "directional",
+      "n": 67,
+      "finding": "F52",
+      "how": "Applied. The last spoken line is a share prompt (విశ్వామిత్రుడి తండ్రి ఎవరు?) with a real answer in scene 9 (Gadhi, गाधेः पुत्रो… विश्वामित्रः, 1.51.19); it is also the scene-10 on-screen title. Compare shares/reach with Ep24."
+    },
+    {
+      "action": "A3",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F41",
+      "how": "Applied. Hook (అహల్య కొడుకు రాముణ్ణి చూసి మురిశాడు.) is 2.87 s by lint, under 3.0 s, written natively in this language around the known name Ahalya, not translated. Frame 0 shows Shatananda gazing at Rama with a small Ahalya vignette, readable muted and at least 70% drawn (O5)."
+    }
+  ],
+  "estimated_seconds": 52.87
+}
