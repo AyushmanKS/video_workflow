@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 
 from . import CONTENT, ROOT, db, gates
 
-DEFAULT_CAP = 5
+DEFAULT_CAP = 6
 MIN_LEAD = timedelta(minutes=10)
 BACKOFF = [timedelta(hours=1), timedelta(hours=2), timedelta(hours=4), timedelta(hours=6)]
 LOG = ROOT / "data" / "publish_queue.log"
