@@ -148,6 +148,80 @@
       "status": "done",
       "at": "2026-12-09T17:08:33+0530",
       "note": "warn (report #310)"
+    },
+    "gate:final": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-09T17:46:29+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "G2 approved in chat 2026-12-09",
+          "sha256": "d41f2aec0beb97fd200dc7edf60ea014d3f3d7ce25427dad503503e7a86ed631",
+          "file": "content/C0027/en/C0027-en.mp4",
+          "qa_report_id": 307
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-09T17:46:29+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "G2 approved in chat 2026-12-09",
+          "sha256": "3dca534b58fd6ee70e244729104d3a7d16dd1501cd856a074eb3ba57ac58c545",
+          "file": "content/C0027/hi/C0027-hi.mp4",
+          "qa_report_id": 308
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-09T17:46:29+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "G2 approved in chat 2026-12-09",
+          "sha256": "95f4e0b0f2a0a691b72a0fb39eff8babf3a718e1f50d12c23d5464c6ffd8f9e6",
+          "file": "content/C0027/te/C0027-te.mp4",
+          "qa_report_id": 309
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-09T17:46:29+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "G2 approved in chat 2026-12-09",
+          "sha256": "6511dc06341a1e4f0b3aa6fab8c2bf50ecf519acd38d6475fd9c129327bd5673",
+          "file": "content/C0027/mr/C0027-mr.mp4",
+          "qa_report_id": 310
+        }
+      },
+      "history": [],
+      "at": "2026-12-09T17:46:29+0530",
+      "note": "G2 approved in chat 2026-12-09"
+    },
+    "schedule:en": {
+      "status": "done",
+      "at": "2026-12-09T17:47:31+0530",
+      "note": "20:30 2026-12-10T20:30:00+05:30"
+    },
+    "schedule:hi": {
+      "status": "done",
+      "at": "2026-12-09T17:47:31+0530",
+      "note": "12:30 2026-12-10T12:30:00+05:30"
+    },
+    "schedule:te": {
+      "status": "done",
+      "at": "2026-12-09T17:47:31+0530",
+      "note": "12:30 2026-12-10T12:30:00+05:30"
+    },
+    "schedule:mr": {
+      "status": "done",
+      "at": "2026-12-09T17:47:31+0530",
+      "note": "18:30 2026-12-10T18:30:00+05:30"
     }
   }
 }
