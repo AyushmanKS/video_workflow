@@ -30,6 +30,56 @@
     "script:mr": {
       "status": "done",
       "at": "2026-12-14T22:28:14+0530"
+    },
+    "gate:script": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-14T22:31:26+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "cdf93434335bd480edc129d52c8d75645efeef0df276c11c2d004fdf9bc44150",
+          "file": "content/C0028/en/script.json"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-14T22:31:26+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "4e8812d700ca7ea8ffa69caeb14d710bce390c6b8e3472d0bbdbaefd82963d7c",
+          "file": "content/C0028/hi/script.json"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-14T22:31:26+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "0f3d5ae2d780cf6012c812c471488b051e8fc3501fedfa2920bbb6cd4d5797de",
+          "file": "content/C0028/te/script.json"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-14T22:31:26+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "c2820b5fad8c6801149b2d8d21831b5c9f9a273835bbdd2d81b5dc0fee16bfdf",
+          "file": "content/C0028/mr/script.json"
+        }
+      },
+      "history": [],
+      "at": "2026-12-14T22:31:26+0530",
+      "note": ""
     }
   }
 }
