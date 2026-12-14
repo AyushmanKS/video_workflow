@@ -1,7 +1,7 @@
 {
   "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0028/hi/C0028-hi.mp4",
   "kind": "automated",
-  "mp4_sha256": "2b45cc7766f9912d73522aefec460bdfe7c8f1ba523a195d3bdd5c534091dbcc",
+  "mp4_sha256": "3333a75254caeb9b330fb20c27617cc3753d9ca278976d536ba9e9c74e3be14f",
   "verdict": "warn",
   "families": {
     "story": {
@@ -21,22 +21,19 @@
       "checks": 3
     },
     "audio": {
-      "score": 60,
-      "pass": false,
+      "score": 80,
+      "pass": true,
       "rejects": [],
       "warns": [
-        "speech_rate",
         "music_under_speech"
       ],
       "checks": 4
     },
     "final": {
-      "score": 94,
+      "score": 100,
       "pass": true,
       "rejects": [],
-      "warns": [
-        "duration_target"
-      ],
+      "warns": [],
       "checks": 10
     }
   },
@@ -48,7 +45,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "estimate_s": 53.38,
+        "estimate_s": 52.88,
         "basis": "letters"
       }
     },
@@ -144,7 +141,7 @@
         "video": "h264",
         "audio": "aac",
         "fps": 30.0,
-        "seconds": 56.4
+        "seconds": 54.4
       }
     },
     {
@@ -154,19 +151,17 @@
       "ok": true,
       "issues": [],
       "data": {
-        "seconds": 56.4
+        "seconds": 54.4
       }
     },
     {
       "name": "duration_target",
       "family": "final",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "duration 56.40 s outside 35–55 s"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
-        "seconds": 56.4
+        "seconds": 54.4
       }
     },
     {
@@ -178,7 +173,7 @@
       "data": {
         "lufs": -14.0,
         "true_peak_dbfs": -1.9,
-        "lra": 3.1
+        "lra": 3.5
       }
     },
     {
@@ -248,9 +243,9 @@
           },
           {
             "scene": 5,
-            "cer": 0.038,
+            "cer": 0.043,
             "length_ratio": 1.0,
-            "heard": "सेना, कोश, मित्र, बेटे, पोते, सबकुशल, राजा बोले, सबकुशल है."
+            "heard": "सेना, कोश और बेटे सबकुशल राजा बोले, सबकुशल है"
           },
           {
             "scene": 6,
@@ -293,10 +288,8 @@
       "name": "speech_rate",
       "family": "audio",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "scene 5: speech rate -37% vs hi reference"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
         "reference_letters_per_s": 6.114,
         "scenes": [
@@ -326,9 +319,9 @@
           },
           {
             "scene": 5,
-            "seconds": 6.72,
-            "letters_per_s": 3.87,
-            "deviation": -0.367
+            "seconds": 4.72,
+            "letters_per_s": 4.87,
+            "deviation": -0.203
           },
           {
             "scene": 6,
@@ -370,11 +363,11 @@
       "ok": true,
       "issues": [],
       "data": {
-        "windows": 27,
-        "window_median": 0.735,
+        "windows": 25,
+        "window_median": 0.749,
         "window_min": 0.535,
         "scene_min": 0.743,
-        "median_f0": 182,
+        "median_f0": 176,
         "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
       }
     },
@@ -384,13 +377,13 @@
       "class": "warn",
       "ok": false,
       "issues": [
-        "speech-band narration only 10.8 dB above the bed (target ≥12 dB)"
+        "speech-band narration only 10.5 dB above the bed (target ≥12 dB)"
       ],
       "data": {
-        "median_db": 10.8,
+        "median_db": 10.5,
         "p10_db": 0.8,
-        "voice_gain": 3.823,
-        "frames": 108
+        "voice_gain": 3.833,
+        "frames": 104
       }
     },
     {
@@ -400,7 +393,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "groups": 47,
+        "groups": 44,
         "timing": "timeline.json",
         "engine_version": 3
       }
@@ -552,6 +545,6 @@
     "storytelling quality",
     "native-speaker listen for non-English"
   ],
-  "created_at": "2026-12-14T23:20:09+0530",
-  "id": 318
+  "created_at": "2026-12-14T23:52:45+0530",
+  "id": 321
 }

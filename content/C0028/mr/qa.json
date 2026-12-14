@@ -1,7 +1,7 @@
 {
   "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0028/mr/C0028-mr.mp4",
   "kind": "automated",
-  "mp4_sha256": "8e7339602289eb13bc0f9cd6e639a755589b02ce64c9afdf51fe0057a13027e5",
+  "mp4_sha256": "3ea31460b4d76dd68f898676d5204816d7d524967aa6c529d7db75918c5c9b2d",
   "verdict": "warn",
   "families": {
     "story": {
@@ -21,12 +21,11 @@
       "checks": 3
     },
     "audio": {
-      "score": 40,
+      "score": 60,
       "pass": false,
       "rejects": [],
       "warns": [
         "narration_asr",
-        "speech_rate",
         "music_under_speech"
       ],
       "checks": 4
@@ -49,7 +48,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "estimate_s": 54.51,
+        "estimate_s": 53.68,
         "basis": "letters"
       }
     },
@@ -145,7 +144,7 @@
         "video": "h264",
         "audio": "aac",
         "fps": 30.0,
-        "seconds": 59.27
+        "seconds": 56.87
       }
     },
     {
@@ -155,7 +154,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "seconds": 59.27
+        "seconds": 56.87
       }
     },
     {
@@ -164,10 +163,10 @@
       "class": "warn",
       "ok": false,
       "issues": [
-        "duration 59.27 s outside 35–55 s"
+        "duration 56.87 s outside 35–55 s"
       ],
       "data": {
-        "seconds": 59.27
+        "seconds": 56.87
       }
     },
     {
@@ -177,9 +176,9 @@
       "ok": true,
       "issues": [],
       "data": {
-        "lufs": -14.0,
+        "lufs": -13.9,
         "true_peak_dbfs": -2.0,
-        "lra": 3.9
+        "lra": 3.7
       }
     },
     {
@@ -252,9 +251,9 @@
           },
           {
             "scene": 5,
-            "cer": 0.138,
-            "length_ratio": 0.97,
-            "heard": "सैन्य, खजीना, मित्र, मुले, नात्वंडे, कुषल, सारे कुषल, राजा मनाले."
+            "cer": 0.083,
+            "length_ratio": 0.96,
+            "heard": "सैन्य खजीना अणि मुले कुशल, सारे कुशल राजा मणाले."
           },
           {
             "scene": 6,
@@ -297,10 +296,8 @@
       "name": "speech_rate",
       "family": "audio",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "scene 5: speech rate -35% vs mr reference"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
         "reference_letters_per_s": 6.037,
         "scenes": [
@@ -330,9 +327,9 @@
           },
           {
             "scene": 5,
-            "seconds": 7.44,
-            "letters_per_s": 3.9,
-            "deviation": -0.354
+            "seconds": 5.04,
+            "letters_per_s": 4.76,
+            "deviation": -0.212
           },
           {
             "scene": 6,
@@ -374,10 +371,10 @@
       "ok": true,
       "issues": [],
       "data": {
-        "windows": 31,
-        "window_median": 0.692,
+        "windows": 30,
+        "window_median": 0.682,
         "window_min": 0.489,
-        "scene_min": 0.768,
+        "scene_min": 0.744,
         "median_f0": 156,
         "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
       }
@@ -388,13 +385,13 @@
       "class": "warn",
       "ok": false,
       "issues": [
-        "speech-band narration only 11.5 dB above the bed (target ≥12 dB)"
+        "speech-band narration only 11.2 dB above the bed (target ≥12 dB)"
       ],
       "data": {
-        "median_db": 11.5,
-        "p10_db": 2.2,
-        "voice_gain": 3.719,
-        "frames": 115
+        "median_db": 11.2,
+        "p10_db": -0.0,
+        "voice_gain": 3.692,
+        "frames": 111
       }
     },
     {
@@ -404,7 +401,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "groups": 43,
+        "groups": 41,
         "timing": "timeline.json",
         "engine_version": 3
       }
@@ -556,6 +553,6 @@
     "storytelling quality",
     "native-speaker listen for non-English"
   ],
-  "created_at": "2026-12-14T23:22:27+0530",
-  "id": 320
+  "created_at": "2026-12-14T23:57:15+0530",
+  "id": 324
 }

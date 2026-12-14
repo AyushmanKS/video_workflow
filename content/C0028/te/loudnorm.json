@@ -1,23 +1,23 @@
 {
   "engine_version": 3,
   "lead": 0.15,
-  "narration_lufs_in": -25.26,
-  "narration_gain_db": 9.26,
+  "narration_lufs_in": -25.04,
+  "narration_gain_db": 9.04,
   "ducking": {
-    "voice_rms_db": -15.16,
-    "bed_rms_db": -33.29,
-    "under_gain_db": -1.87
+    "voice_rms_db": -15.19,
+    "bed_rms_db": -33.38,
+    "under_gain_db": -1.81
   },
   "loudnorm_pass1": {
     "input_i": "-14.04",
-    "input_tp": "-2.04",
-    "input_lra": "3.00",
-    "input_thresh": "-24.59",
-    "output_i": "-13.99",
-    "output_tp": "-1.80",
-    "output_lra": "2.80",
-    "output_thresh": "-24.51",
+    "input_tp": "-2.03",
+    "input_lra": "2.80",
+    "input_thresh": "-24.56",
+    "output_i": "-13.97",
+    "output_tp": "-1.77",
+    "output_lra": "2.70",
+    "output_thresh": "-24.46",
     "normalization_type": "dynamic",
-    "target_offset": "-0.01"
+    "target_offset": "-0.03"
   }
 }

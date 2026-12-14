@@ -26,3 +26,6 @@ lint_hook (all), music_under_speech (all), speech_rate scene 5 (hi/te/mr, comma 
 
 ## Scene 5 trim
 Worth a G1 re-approval of that one line: removes one list item, story unchanged. Scene 5 is slow in every take because Maya pauses at each comma of the short-word list; join items with "and" instead of commas.
+
+## Addendum 2026-12-15 (after the owner-approved scene-5 trim)
+Fixes 1-3 done: scene 5 trimmed in hi/te/mr (G1 re-recorded by the owner), re-voiced, re-rendered. Final: en 53.43 (#311), hi 54.40 (#321), te 55.37 (#322), mr 56.87 s (#324); all WARN, speaker_consistency pass. Remaining warnings: lint_hook (all), music_under_speech (en/hi/mr), duration_target (te 55.37, mr 56.87), narration_asr (te scene 8; mr scenes 7-8, warn-only). The scene-5 vignette still shows allied kings that are no longer named (optional, visual only).
