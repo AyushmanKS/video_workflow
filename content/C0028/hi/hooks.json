@@ -1,0 +1,117 @@
+[
+ {
+  "text": "एक ऋषि ने पूरी सेना को न्योता दिया।",
+  "type": "contradiction / stake (1.52.13–14)",
+  "spoken_s": 2.45,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Native short line: a forest sage inviting a whole army (1.52.13) is the contradiction; payoff Shabala (1.52.20–21). न्योता is everyday Hindi, not a translation of 'feast'.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-14",
+  "hook_to_payoff": "Opens the main loop (how can a forest hermit feed a king's whole army, and will the king accept?). Scene 2 gives the first reveal from about 3 s (the king is Vishvamitra, the hermit Vasishtha, 1.52.1); scenes 3–5 the welcome and mutual questions (1.52.2–10); scene 6 the turn, Vasishtha's offer (verse card 1.52.13); scene 7 the refusal (1.52.15–17); scene 8 the insistence and assent (1.52.18–19); scene 9 closes the loop at about 85–89% (he calls Shabala, the speckled wish-yielding cow, 1.52.20–21). The feast itself is Episode 27 (1.53.1–2) and is not counted as the payoff."
+ },
+ {
+  "text": "राजा ने मना किया, ऋषि नहीं माने।",
+  "type": "reversal (1.52.15–18)",
+  "spoken_s": 2.13,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Clean reversal, but without the army the stake is unclear in the first second.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-14"
+ },
+ {
+  "text": "फल-मूल खाने वाला ऋषि, और पूरी सेना का भोज?",
+  "type": "contrast question (1.52.3, 1.52.13)",
+  "spoken_s": 3.11,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Strong contrast but longer than the hook limit allows comfortably.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-14"
+ },
+ {
+  "text": "विश्वामित्र ने उसी को प्रणाम किया, जिससे आगे युद्ध हुआ।",
+  "type": "foreshadow (1.52.1; 1.54–56)",
+  "spoken_s": 4.25,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 4
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Payoff lies in later sargas; spoils Ep27–28.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-14"
+ },
+ {
+  "text": "एक चितकबरी गाय पूरी सेना को खिलाने वाली थी।",
+  "type": "forbidden detail (1.52.20–23)",
+  "spoken_s": 3.27,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Gives the payoff and the closing answer away.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-14"
+ },
+ {
+  "text": "कुटिया में ऋषि, बाहर पूरी सेना।",
+  "type": "sensory in medias res (1.51.28; 1.52.1)",
+  "spoken_s": 2.13,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Image-led but no stake yet.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-14"
+ }
+]

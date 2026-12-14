@@ -1,0 +1,35 @@
+{
+  "id": "C0028",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 26,
+  "topic": "King Meets Vasishtha: King Vishvamitra bows to the sage Vasishtha, who welcomes him with honour, asks after his kingdom, army and allies, and offers to feast the whole army; Vishvamitra declines, Vasishtha insists, and calls Shabala, the speckled wish-fulfilling cow (Valmiki Ramayana 1.52)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-14T22:28:14+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-14T22:28:14+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-14T22:28:14+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-14T22:28:14+0530"
+    }
+  }
+}

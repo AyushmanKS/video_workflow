@@ -376,6 +376,16 @@
       "prompt": "King Kusha, a small calm ancient Indian king with warm brown skin, clear chalk-drawn eyes, a short dark beard, a simple gold crown, a gold necklace on his bare chest, a white dhoti with a saffron sash, exactly two arms",
       "source_episode": "C0027",
       "notes": "Founder of the line (VR 1.51), a small figure at the top of the family column."
+    },
+    "shabala": {
+      "prompt": "Shabala, the divine wish-yielding cow, a gentle white cow with dark speckles over her whole body, small curved horns, large kind chalk-drawn eyes, a full udder, a soft divine glow around her, four legs",
+      "source_episode": "C0028",
+      "notes": "VR 1.52.20-21: speckled (kalmashi), kamadhuk. One cow only, side or three-quarter view, tail and horns clear of scenery. Divine, symbolic glow, nothing fantasy-coded."
+    },
+    "vasishtha_ashram": {
+      "prompt": "Vasishtha's hermitage, a flowering forest clearing under tall trees with a few thatched leaf huts at the edges, a small sacred fire at the centre, a clay water pot and a kusha grass mat, soft godrays through the branches",
+      "source_episode": "C0028",
+      "notes": "VR 1.52. Same framing for scenes 1 and 10 (composition loop). Calm, open board around figures; huts small and low, no domes."
     }
   },
   "rules": [
