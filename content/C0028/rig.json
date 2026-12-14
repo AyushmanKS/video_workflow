@@ -1,0 +1,257 @@
+{
+ "_doc": "C0028 chalk-puppet rig (engine v3). One shot per scene; scene 5 is the verse card (VR 1.52.13) and has no shot. As in C0024-C0027, motion is slow camera pushes on every shot (head nods tore strokes at beards). Coordinates are normalized x, y on the full 768x1344 still. Sacred fire flickers in 00 and 09. Still 09 is a FLUX.2 klein edit (seed 23, still 00 as second reference: second deer, king upright); 08 klein edit rejected, original kept (originals in content/C0028/img/orig/).",
+ "shots": [
+  {
+   "scene": 0,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": -0.02
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.58,
+       0.71
+      ],
+      [
+       0.5747,
+       0.6909
+      ],
+      [
+       0.5595,
+       0.6746
+      ],
+      [
+       0.5368,
+       0.6638
+      ],
+      [
+       0.51,
+       0.66
+      ],
+      [
+       0.4832,
+       0.6638
+      ],
+      [
+       0.4605,
+       0.6746
+      ],
+      [
+       0.4453,
+       0.6909
+      ],
+      [
+       0.44,
+       0.71
+      ],
+      [
+       0.4453,
+       0.7291
+      ],
+      [
+       0.4605,
+       0.7454
+      ],
+      [
+       0.4832,
+       0.7562
+      ],
+      [
+       0.51,
+       0.76
+      ],
+      [
+       0.5368,
+       0.7562
+      ],
+      [
+       0.5595,
+       0.7454
+      ],
+      [
+       0.5747,
+       0.7291
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.55,
+     "line": 0,
+     "frac": 0.3
+    }
+   ]
+  },
+  {
+   "scene": 1,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": -0.02,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 2,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.03,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 3,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 4,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 6,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": -0.03
+   }
+  },
+  {
+   "scene": 7,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.03,
+    "fy": 0
+   }
+  },
+  {
+   "scene": 8,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": 0.02
+   }
+  },
+  {
+   "scene": 9,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": -0.02
+   },
+   "elements": [
+    {
+     "kind": "flame",
+     "poly": [
+      [
+       0.56,
+       0.77
+      ],
+      [
+       0.5554,
+       0.7528
+      ],
+      [
+       0.5424,
+       0.7382
+      ],
+      [
+       0.523,
+       0.7284
+      ],
+      [
+       0.5,
+       0.725
+      ],
+      [
+       0.477,
+       0.7284
+      ],
+      [
+       0.4576,
+       0.7382
+      ],
+      [
+       0.4446,
+       0.7528
+      ],
+      [
+       0.44,
+       0.77
+      ],
+      [
+       0.4446,
+       0.7872
+      ],
+      [
+       0.4576,
+       0.8018
+      ],
+      [
+       0.477,
+       0.8116
+      ],
+      [
+       0.5,
+       0.815
+      ],
+      [
+       0.523,
+       0.8116
+      ],
+      [
+       0.5424,
+       0.8018
+      ],
+      [
+       0.5554,
+       0.7872
+      ]
+     ],
+     "amp": 0.0,
+     "flicker": 0.1,
+     "phase": 0.0,
+     "grow": 2,
+     "snap": 4,
+     "saturation_min": 0.3,
+     "largest": false,
+     "dim": 0.55,
+     "line": 0,
+     "frac": 0.3
+    }
+   ]
+  }
+ ]
+}

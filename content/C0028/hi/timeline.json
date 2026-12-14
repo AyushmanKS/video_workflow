@@ -1,0 +1,201 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 56.41,
+  "frames": 1692,
+  "first_word": 0.15,
+  "hook_end": 2.55,
+  "verses": [
+    {
+      "index": 5,
+      "start": 26.97,
+      "end": 32.35
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.73,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.55,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 2.73,
+      "cut": 2.73,
+      "end": 8.75,
+      "draw_end": 3.53,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.73,
+      "narration_end": 8.57,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram",
+      "emphasis": "राजा और वसिष्ठ"
+    },
+    {
+      "start": 8.75,
+      "cut": 8.75,
+      "end": 13.89,
+      "draw_end": 9.55,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 8.75,
+      "narration_end": 13.71,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 13.89,
+      "cut": 13.89,
+      "end": 19.75,
+      "draw_end": 14.69,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.89,
+      "narration_end": 19.57,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram"
+    },
+    {
+      "start": 19.75,
+      "cut": 19.75,
+      "end": 26.42,
+      "draw_end": 20.55,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 19.75,
+      "narration_end": 26.47,
+      "kind": "story",
+      "image": 4,
+      "shot": "CU",
+      "move": "tilt",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 26.42,
+      "cut": 26.97,
+      "end": 32.35,
+      "draw_end": 30.736,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 26.97,
+      "narration_end": 32.17,
+      "kind": "verse",
+      "image": 5
+    },
+    {
+      "start": 32.35,
+      "cut": 32.35,
+      "end": 38.77,
+      "draw_end": 33.15,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 32.35,
+      "narration_end": 38.59,
+      "kind": "story",
+      "image": 6,
+      "shot": "CU",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 38.77,
+      "cut": 38.77,
+      "end": 44.45,
+      "draw_end": 39.57,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 38.77,
+      "narration_end": 44.05,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 44.45,
+      "cut": 44.45,
+      "end": 50.48,
+      "draw_end": 45.25,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 44.45,
+      "narration_end": 50.85,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 50.48,
+      "cut": 51.03,
+      "end": 56.41,
+      "draw_end": 51.83,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 51.03,
+      "narration_end": 55.43,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "उस गाय का नाम क्या था?"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 53.44,
+  "frames": 1603,
+  "first_word": 0.15,
+  "hook_end": 2.725,
+  "verses": [
+    {
+      "index": 5,
+      "start": 25.795,
+      "end": 31.225
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 2.905,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.725,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 2.905,
+      "cut": 2.905,
+      "end": 7.985,
+      "draw_end": 3.705,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 2.905,
+      "narration_end": 7.805,
+      "kind": "story",
+      "image": 1,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram",
+      "emphasis": "King Meets Vasishtha"
+    },
+    {
+      "start": 7.985,
+      "cut": 7.985,
+      "end": 13.09,
+      "draw_end": 8.785,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 7.985,
+      "narration_end": 12.91,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 13.09,
+      "cut": 13.09,
+      "end": 19.27,
+      "draw_end": 13.89,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 13.09,
+      "narration_end": 19.09,
+      "kind": "story",
+      "image": 3,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram"
+    },
+    {
+      "start": 19.27,
+      "cut": 19.27,
+      "end": 25.245,
+      "draw_end": 20.07,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 19.27,
+      "narration_end": 25.295,
+      "kind": "story",
+      "image": 4,
+      "shot": "CU",
+      "move": "tilt",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 25.245,
+      "cut": 25.795,
+      "end": 31.225,
+      "draw_end": 29.596,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 25.795,
+      "narration_end": 31.045,
+      "kind": "verse",
+      "image": 5
+    },
+    {
+      "start": 31.225,
+      "cut": 31.225,
+      "end": 36.23,
+      "draw_end": 32.025,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 31.225,
+      "narration_end": 36.05,
+      "kind": "story",
+      "image": 6,
+      "shot": "CU",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 36.23,
+      "cut": 36.23,
+      "end": 41.43,
+      "draw_end": 37.03,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 36.23,
+      "narration_end": 41.03,
+      "kind": "story",
+      "image": 7,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 41.43,
+      "cut": 41.43,
+      "end": 47.16,
+      "draw_end": 42.23,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 41.43,
+      "narration_end": 47.53,
+      "kind": "story",
+      "image": 8,
+      "shot": "WS",
+      "move": "push",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 47.16,
+      "cut": 47.71,
+      "end": 53.44,
+      "draw_end": 48.51,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 47.71,
+      "narration_end": 52.46,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "What was the speckled cow's name?"
+    }
+  ]
+}
