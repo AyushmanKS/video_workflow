@@ -35,7 +35,7 @@ Hook to payoff: Opens the main loop (how can a forest hermit feed a king's whole
 2. రాజు విశ్వామిత్రుడు, ముని వసిష్ఠుడు; రాజు సంతోషంగా వంగి నమస్కరించాడు.
 3. వసిష్ఠుడు స్వాగతం పలికి, ఆసనం ఇచ్చి, పండ్లు, దుంపలు ఇచ్చాడు.
 4. ఒకరి క్షేమం ఒకరు అడిగారు: ముని తపస్సు, అగ్ని; రాజు ప్రజలు, శత్రువులు.
-5. సైన్యం, ఖజానా, మిత్రులు, కొడుకులు మనవలు క్షేమమేనా? అంతా క్షేమమే అన్నాడు రాజు.
+5. సైన్యమూ కోశమూ కొడుకులూ క్షేమమేనా? అంతా క్షేమమే అన్నాడు రాజు.
 6. వసిష్ఠుడు నవ్వుతూ అన్నాడు: అతిథిశ్రేష్ఠా, మీకూ ఈ సైన్యానికీ ఆతిథ్యం ఇస్తాను.
 7. మీ పండ్లు, నీళ్ళు, మీ దర్శనమే నాకు సత్కారం; ఇక సెలవు, అన్నాడు రాజు.
 8. ముని మళ్ళీ మళ్ళీ ఆహ్వానించాడు; సరే, మీ ఇష్టం, అన్నాడు రాజు.
@@ -50,7 +50,7 @@ Hook to payoff: Opens the main loop (how can a forest hermit feed a king's whole
 | 2 | C reveal | 3.4 | 5.23 | 0.18 | రాజు విశ్వామిత్రుడు, ముని వసిష్ఠుడు; రాజు సంతోషంగా వంగి నమస్కరించాడు. | Two-shot: the crowned king in a deep bow, delighted; Vasishtha upright, blessing | VR 1.52.1 (vulgate) |
 | 3 | C welcome | 8.8 | 4.72 | 0.18 | వసిష్ఠుడు స్వాగతం పలికి, ఆసనం ఇచ్చి, పండ్లు, దుంపలు ఇచ్చాడు. | King seated on a kusha mat; Vasishtha offers a leaf bowl of fruits and roots; water pot | VR 1.52.2–3 (vulgate) |
 | 4 | E questions | 13.7 | 5.57 | 0.18 | ఒకరి క్షేమం ఒకరు అడిగారు: ముని తపస్సు, అగ్ని; రాజు ప్రజలు, శత్రువులు. | Both seated, hands raised in question; vignettes: sacred fire with disciples (sage), walled city (king) | VR 1.52.4–8 (vulgate) |
-| 5 | E answer | 19.4 | 5.9 | 0.5 | సైన్యం, ఖజానా, మిత్రులు, కొడుకులు మనవలు క్షేమమేనా? అంతా క్షేమమే అన్నాడు రాజు. | King, hand on heart; four vignettes: soldiers, treasure chest, allied kings, two princes | VR 1.52.9–11 (vulgate) |
+| 5 | E answer | 19.4 | 5.9 | 0.5 | సైన్యమూ కోశమూ కొడుకులూ క్షేమమేనా? అంతా క్షేమమే అన్నాడు రాజు. | King, hand on heart; four vignettes: soldiers, treasure chest, allied kings, two princes | VR 1.52.9–11 (vulgate) |
 | 6 | T offer (verse card) | 25.8 | 6.07 | 0.18 | వసిష్ఠుడు నవ్వుతూ అన్నాడు: అతిథిశ్రేష్ఠా, మీకూ ఈ సైన్యానికీ ఆతిథ్యం ఇస్తాను. | Verse card VR 1.52.13 (vulgate) | VR 1.52.12–14 (vulgate) |
 | 7 | T refusal | 32.1 | 5.06 | 0.18 | మీ పండ్లు, నీళ్ళు, మీ దర్శనమే నాకు సత్కారం; ఇక సెలవు, అన్నాడు రాజు. | Close: king, palms joined, gently declining; leaf bowl and water pot before him; sage at the edge | VR 1.52.15–17 (vulgate) |
 | 8 | E2 insistence | 37.3 | 4.39 | 0.4 | ముని మళ్ళీ మళ్ళీ ఆహ్వానించాడు; సరే, మీ ఇష్టం, అన్నాడు రాజు. | Vasishtha leans in, palms open, urging (echo lines); king raises a palm in assent | VR 1.52.18–19 (vulgate) |

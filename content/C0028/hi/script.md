@@ -34,7 +34,7 @@ Hook to payoff: Opens the main loop (how can a forest hermit feed a king's whole
 2. राजा थे विश्वामित्र, ऋषि थे वसिष्ठ; हर्ष से भरे राजा ने झुककर प्रणाम किया।
 3. वसिष्ठ ने स्वागत किया, आसन दिया, और रीति से फल-मूल भेंट किए।
 4. दोनों ने एक-दूसरे का कुशल पूछा: ऋषि का तप, राजा की प्रजा और शत्रु।
-5. सेना, कोष, मित्र, बेटे-पोते, सब कुशल? राजा बोले, सब कुशल है।
+5. सेना कोष और बेटे सब कुशल? राजा बोले, सब कुशल है।
 6. वसिष्ठ मुस्कुराए: श्रेष्ठ अतिथि, आपका और इस सेना का आतिथ्य करना चाहता हूँ।
 7. राजा बोले, आपके फल, जल और आपके दर्शन ही मेरा सत्कार हैं; अब आज्ञा दीजिए।
 8. पर ऋषि बार-बार आग्रह करते रहे, तब राजा बोले: ठीक है, जैसी आपकी इच्छा।
@@ -49,7 +49,7 @@ Hook to payoff: Opens the main loop (how can a forest hermit feed a king's whole
 | 2 | C reveal | 2.9 | 5.72 | 0.18 | राजा थे विश्वामित्र, ऋषि थे वसिष्ठ; हर्ष से भरे राजा ने झुककर प्रणाम किया। | Two-shot: the crowned king in a deep bow, delighted; Vasishtha upright, blessing | VR 1.52.1 (vulgate) |
 | 3 | C welcome | 8.8 | 4.74 | 0.18 | वसिष्ठ ने स्वागत किया, आसन दिया, और रीति से फल-मूल भेंट किए। | King seated on a kusha mat; Vasishtha offers a leaf bowl of fruits and roots; water pot | VR 1.52.2–3 (vulgate) |
 | 4 | E questions | 13.8 | 4.91 | 0.18 | दोनों ने एक-दूसरे का कुशल पूछा: ऋषि का तप, राजा की प्रजा और शत्रु। | Both seated, hands raised in question; vignettes: sacred fire with disciples (sage), walled city (king) | VR 1.52.4–8 (vulgate) |
-| 5 | E answer | 18.8 | 4.25 | 0.5 | सेना, कोष, मित्र, बेटे-पोते, सब कुशल? राजा बोले, सब कुशल है। | King, hand on heart; four vignettes: soldiers, treasure chest, allied kings, two princes | VR 1.52.9–11 (vulgate) |
+| 5 | E answer | 18.8 | 4.25 | 0.5 | सेना कोष और बेटे सब कुशल? राजा बोले, सब कुशल है। | King, hand on heart; four vignettes: soldiers, treasure chest, allied kings, two princes | VR 1.52.9–11 (vulgate) |
 | 6 | T offer (verse card) | 23.6 | 6.05 | 0.18 | वसिष्ठ मुस्कुराए: श्रेष्ठ अतिथि, आपका और इस सेना का आतिथ्य करना चाहता हूँ। | Verse card VR 1.52.13 (vulgate) | VR 1.52.12–14 (vulgate) |
 | 7 | T refusal | 29.8 | 5.89 | 0.18 | राजा बोले, आपके फल, जल और आपके दर्शन ही मेरा सत्कार हैं; अब आज्ञा दीजिए। | Close: king, palms joined, gently declining; leaf bowl and water pot before him; sage at the edge | VR 1.52.15–17 (vulgate) |
 | 8 | E2 insistence | 35.9 | 5.56 | 0.4 | पर ऋषि बार-बार आग्रह करते रहे, तब राजा बोले: ठीक है, जैसी आपकी इच्छा। | Vasishtha leans in, palms open, urging (echo lines); king raises a palm in assent | VR 1.52.18–19 (vulgate) |

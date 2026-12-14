@@ -10,7 +10,7 @@
       5.72,
       4.74,
       4.91,
-      4.25,
+      3.76,
       6.05,
       5.89,
       5.56,
@@ -18,7 +18,7 @@
       4.25
     ],
     "pauses": 2.34,
-    "total": 53.38,
+    "total": 52.88,
     "words": 127
   },
   "rate_source": "calibrated 2026-11-16 from 5 renders",
@@ -30,6 +30,6 @@
       "scene": 1
     }
   ],
-  "at": "2026-12-14T23:18:26+0530",
-  "script_sha256": "4e8812d700ca7ea8ffa69caeb14d710bce390c6b8e3472d0bbdbaefd82963d7c"
+  "at": "2026-12-14T23:48:38+0530",
+  "script_sha256": "298786064c5920e38ffd5159e1b73c7650babdb7c72d28dba64eb7e008828e59"
 }

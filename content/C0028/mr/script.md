@@ -35,7 +35,7 @@ Hook to payoff: Opens the main loop (how can a forest hermit feed a king's whole
 2. राजा विश्वामित्र, ऋषी वसिष्ठ; आनंदाने राजाने वाकून नमस्कार केला.
 3. वसिष्ठांनी स्वागत केले, आसन दिले, फळे-कंदमुळे दिली.
 4. दोघांनी एकमेकांचे कुशल विचारले: ऋषींचे तप, राजाची प्रजा आणि शत्रू.
-5. सैन्य, खजिना, मित्र, मुले-नातवंडे कुशल? सारे कुशल, राजा म्हणाले.
+5. सैन्य खजिना आणि मुले कुशल? सारे कुशल, राजा म्हणाले.
 6. वसिष्ठ हसून म्हणाले: श्रेष्ठ अतिथी, तुमचा आणि सैन्याचा पाहुणचार करायचा आहे.
 7. राजा म्हणाले, तुमची फळे, पाणी आणि दर्शन हाच माझा सत्कार; आता निरोप द्या.
 8. ऋषींनी पुन्हा पुन्हा आग्रह केला; मग राजा म्हणाले: ठीक आहे, तुमची इच्छा.
@@ -50,7 +50,7 @@ Hook to payoff: Opens the main loop (how can a forest hermit feed a king's whole
 | 2 | C reveal | 3.5 | 5.14 | 0.18 | राजा विश्वामित्र, ऋषी वसिष्ठ; आनंदाने राजाने वाकून नमस्कार केला. | Two-shot: the crowned king in a deep bow, delighted; Vasishtha upright, blessing | VR 1.52.1 (vulgate) |
 | 3 | C welcome | 8.8 | 3.98 | 0.18 | वसिष्ठांनी स्वागत केले, आसन दिले, फळे-कंदमुळे दिली. | King seated on a kusha mat; Vasishtha offers a leaf bowl of fruits and roots; water pot | VR 1.52.2–3 (vulgate) |
 | 4 | E questions | 12.9 | 5.14 | 0.18 | दोघांनी एकमेकांचे कुशल विचारले: ऋषींचे तप, राजाची प्रजा आणि शत्रू. | Both seated, hands raised in question; vignettes: sacred fire with disciples (sage), walled city (king) | VR 1.52.4–8 (vulgate) |
-| 5 | E answer | 18.3 | 4.8 | 0.5 | सैन्य, खजिना, मित्र, मुले-नातवंडे कुशल? सारे कुशल, राजा म्हणाले. | King, hand on heart; four vignettes: soldiers, treasure chest, allied kings, two princes | VR 1.52.9–11 (vulgate) |
+| 5 | E answer | 18.3 | 4.8 | 0.5 | सैन्य खजिना आणि मुले कुशल? सारे कुशल, राजा म्हणाले. | King, hand on heart; four vignettes: soldiers, treasure chest, allied kings, two princes | VR 1.52.9–11 (vulgate) |
 | 6 | T offer (verse card) | 23.6 | 6.29 | 0.18 | वसिष्ठ हसून म्हणाले: श्रेष्ठ अतिथी, तुमचा आणि सैन्याचा पाहुणचार करायचा आहे. | Verse card VR 1.52.13 (vulgate) | VR 1.52.12–14 (vulgate) |
 | 7 | T refusal | 30.0 | 5.63 | 0.18 | राजा म्हणाले, तुमची फळे, पाणी आणि दर्शन हाच माझा सत्कार; आता निरोप द्या. | Close: king, palms joined, gently declining; leaf bowl and water pot before him; sage at the edge | VR 1.52.15–17 (vulgate) |
 | 8 | E2 insistence | 35.8 | 5.47 | 0.4 | ऋषींनी पुन्हा पुन्हा आग्रह केला; मग राजा म्हणाले: ठीक आहे, तुमची इच्छा. | Vasishtha leans in, palms open, urging (echo lines); king raises a palm in assent | VR 1.52.18–19 (vulgate) |
