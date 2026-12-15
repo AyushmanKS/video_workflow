@@ -25,6 +25,8 @@ HOST = "https://graph.instagram.com"
 REFRESH_AFTER_DAYS = 20
 MAX_BYTES = 300 * 1024 * 1024
 TUNNEL_FAILED = 75
+STAGING_REPO = "AyushmanKS/reel-staging"
+STAGING_USER = "AyushmanKS"
 
 
 def emit(kind, message="", flag=None, **kw):
@@ -219,6 +221,80 @@ class PublicFiles:
         shutil.rmtree(getattr(self, "tmp", ""), ignore_errors=True)
 
 
+class StagingFailed(Exception):
+    pass
+
+
+class StagedFiles:
+    def __init__(self, files):
+        self.files = [Path(f) for f in files]
+
+    def _gh(self, *args, check=True):
+        r = subprocess.run([self.gh, *args, "-R", STAGING_REPO], capture_output=True, text=True, env=self.env, timeout=900)
+        if check and r.returncode != 0:
+            raise StagingFailed(f"gh {args[0]} {args[1]}: {(r.stderr or r.stdout).strip()[:200]}")
+        return r
+
+    def __enter__(self):
+        self.gh = shutil.which("gh") or "/opt/homebrew/bin/gh"
+        if not Path(self.gh).exists():
+            raise StagingFailed("gh is not installed")
+        tok = subprocess.run([self.gh, "auth", "token", "--user", STAGING_USER], capture_output=True, text=True, timeout=60)
+        if tok.returncode != 0 or not tok.stdout.strip():
+            raise StagingFailed(f"no GitHub token for {STAGING_USER}")
+        self.env = {**os.environ, "GH_TOKEN": tok.stdout.strip(), "GH_PROMPT_DISABLED": "1"}
+        self.tmp = Path(tempfile.mkdtemp(prefix="ig-stage-"))
+        self.tag = "reel-" + secrets.token_hex(8)
+        names = []
+        for f in self.files:
+            name = secrets.token_hex(8) + f.suffix
+            os.symlink(f.resolve(), self.tmp / name)
+            names.append(name)
+        try:
+            self._gh("release", "create", self.tag, *[str(self.tmp / n) for n in names], "--title", self.tag, "--notes", "Temporary file for a scheduled Instagram Reel; deleted right after posting.")
+            self.created = True
+            self.urls = [f"https://github.com/{STAGING_REPO}/releases/download/{self.tag}/{n}" for n in names]
+            for _ in range(30):
+                try:
+                    if requests.head(self.urls[0], allow_redirects=True, timeout=20).status_code == 200:
+                        return self.urls
+                except requests.RequestException:
+                    pass
+                time.sleep(2)
+            raise StagingFailed("staged file never became reachable")
+        except BaseException:
+            self.__exit__(None, None, None)
+            raise
+
+    def __exit__(self, *exc):
+        if getattr(self, "created", False):
+            r = self._gh("release", "delete", self.tag, "--yes", "--cleanup-tag", check=False)
+            if r.returncode != 0:
+                print(f"  could not delete staged release {self.tag}: {(r.stderr or r.stdout).strip()[:160]}", file=sys.stderr, flush=True)
+            self.created = False
+        shutil.rmtree(getattr(self, "tmp", ""), ignore_errors=True)
+
+
+class HostedFiles:
+    def __init__(self, files):
+        self.files = files
+
+    def __enter__(self):
+        try:
+            self.inner = StagedFiles(self.files)
+            urls = self.inner.__enter__()
+            print("  staged on GitHub; Instagram can fetch the video", flush=True)
+            return urls
+        except StagingFailed as e:
+            print(f"  GitHub staging failed ({e}); falling back to the temporary tunnel", flush=True)
+            emit("warning", f"GitHub staging failed ({e}); falling back to the temporary tunnel")
+        self.inner = PublicFiles(self.files)
+        return self.inner.__enter__()
+
+    def __exit__(self, *exc):
+        return self.inner.__exit__(*exc)
+
+
 def duration(video):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], capture_output=True, text=True, check=True).stdout
     return float(out.strip())
@@ -258,13 +334,13 @@ def publish(video, caption, thumbnail=None, thumb_offset_ms=0, dry_run=False, co
     work = Path(tempfile.mkdtemp(prefix="ig-cover-"))
     try:
         files = [video] + ([cover_jpeg(thumbnail, work)] if thumbnail else [])
-        with PublicFiles(files) as urls:
+        with HostedFiles(files) as urls:
             print("  temporary link is live; Instagram can fetch the video", flush=True)
             emit("info", "temporary link is live; Instagram can fetch the video")
             if dry_run:
                 call("GET", f"{graph(cfg)}/{cfg['ig_user_id']}", "account lookup", params={"fields": "username", "access_token": cfg["access_token"]})
-                print("  dry run OK: token valid, tunnel reachable, file within limits. Nothing was posted.")
-                emit("completed", "dry run OK: token valid, tunnel reachable, file within limits")
+                print("  dry run OK: token valid, video link reachable, file within limits. Nothing was posted.")
+                emit("completed", "dry run OK: token valid, video link reachable, file within limits")
                 return None
             data = {"media_type": "REELS", "video_url": urls[0], "caption": caption, "share_to_feed": "true", "access_token": cfg["access_token"]}
             for k in EXTRA_FIELDS:
@@ -291,7 +367,7 @@ def publish(video, caption, thumbnail=None, thumb_offset_ms=0, dry_run=False, co
                 time.sleep(10)
             else:
                 sys.exit(f"Instagram processing timed out; container {cid}")
-        print("  processed; temporary link closed", flush=True)
+        print("  processed; temporary link removed", flush=True)
         mid = call("POST", f"{graph(cfg)}/{cfg['ig_user_id']}/media_publish", "publish", data={"creation_id": cid, "access_token": cfg["access_token"]})["id"]
         info = call("GET", f"{graph(cfg)}/{mid}", "permalink lookup", params={"fields": "permalink,media_product_type,timestamp", "access_token": cfg["access_token"]})
         print(f"  published: {info.get('permalink') or mid}")

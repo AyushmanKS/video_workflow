@@ -138,13 +138,11 @@ This uses the **Instagram API with Instagram Login** (API v27.0, host `graph.ins
 
 ### How a post works
 
-Instagram Login apps can't upload a file directly; Meta downloads the video from a public HTTPS link. So `instagram.py`:
+Meta downloads the video from a public HTTPS link (direct resumable upload was tried on 2026-12-15 and Meta recorded 0 bytes for this app). So `instagram.py`:
 
-1. Serves only that video, and the thumbnail as the cover JPEG, from your Mac through a temporary **Cloudflare quick tunnel**. That needs `brew install cloudflared`, which is free and needs no account.
-2. Uses a random, unguessable path with directory listing disabled.
-3. Creates the Reel container, waits until Instagram has processed the video, **closes the tunnel**, and then publishes.
-
-The tunnel takes about 1–2 minutes to come up.
+1. **Stages the video and the cover JPEG as assets of a temporary GitHub release** in the public repo `AyushmanKS/reel-staging` (random tag and file names; `gh` signed in as AyushmanKS). Free, stable, no tunnel.
+2. Creates the Reel container, waits until Instagram has processed the video, **deletes the release and its tag**, and then publishes. A post holds a public file only for those few minutes.
+3. Falls back to a temporary **Cloudflare quick tunnel** (`brew install cloudflared`) only if GitHub staging fails. Quick tunnels are rate-limited per IP (HTTP 429): on 2026-12-15 retries plus the dashboard tunnel got the Mac blocked and all four Ep 26 Reels missed their slots, which is why GitHub staging is now primary.
 
 **Reel limits:** 3 s to 15 min, 300 MB or less, H.264/HEVC, AAC at 48 kHz or lower, 25 Mbps or lower. Our renders (about 12 Mbps, 1080×1920, 30 fps) are well inside these.
 
