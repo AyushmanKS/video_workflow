@@ -1,0 +1,95 @@
+{
+ "_doc": "C0030 chalk-puppet rig (engine v3). One shot per scene; scene 6 is the verse card (VR 1.54) and has no shot. As in C0024-C0029, motion is slow camera pushes on every shot. Coordinates are normalized x, y on the full 768x1344 still.",
+ "shots": [
+  {
+   "scene": 0,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 1,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": -0.02,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 2,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.03,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 3,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 4,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 5,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 7,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.05,
+    "fx": 0.02,
+    "fy": -0.02
+   }
+  },
+  {
+   "scene": 8,
+   "transition": "erase",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": -0.03
+   }
+  },
+  {
+   "scene": 9,
+   "transition": "crossfade",
+   "camera": {
+    "z0": 1.0,
+    "z1": 1.06,
+    "fx": 0,
+    "fy": -0.02
+   }
+  }
+ ]
+}
