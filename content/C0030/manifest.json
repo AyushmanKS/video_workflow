@@ -1,0 +1,35 @@
+{
+  "id": "C0030",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 28,
+  "topic": "The King's Answer: refused by Vasishtha, King Vishvamitra has Shabala dragged away by force; she breaks free, runs back weeping to Vasishtha and asks why he has abandoned her; Vasishtha says he cannot match a king's might, and Shabala answers that a brahmin's power is greater and asks him to command her (Valmiki Ramayana 1.54)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-15T11:44:35+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-15T11:44:36+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-15T11:44:36+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-15T11:44:36+0530"
+    }
+  }
+}

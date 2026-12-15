@@ -1,0 +1,28 @@
+{
+  "language": "te",
+  "verdict": "pass",
+  "estimate": {
+    "rate": 1.563,
+    "letter_rate": 5.928,
+    "basis": "letters",
+    "scene_seconds": [
+      2.02,
+      4.72,
+      4.55,
+      4.89,
+      5.9,
+      5.23,
+      6.24,
+      4.05,
+      5.23,
+      6.41
+    ],
+    "pauses": 2.56,
+    "total": 52.97,
+    "words": 80
+  },
+  "rate_source": "calibrated 2026-11-16 from 6 renders",
+  "findings": [],
+  "at": "2026-12-15T11:47:39+0530",
+  "script_sha256": "238e0c7242af7d9c8c77f155ac5ebdb1fe753a2709c76d6a8b63a35b0a6e8a56"
+}

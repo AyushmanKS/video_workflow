@@ -1,0 +1,291 @@
+{
+ "title": "शबला ने बंधन तोड़ा: वसिष्ठ और विश्वामित्र | रामायण भाग 28",
+ "topic": "Sarga 54.1–17: refused by Vasishtha, King Vishvamitra has Shabala dragged away; weeping, she wonders whether the sage has abandoned her, throws off hundreds of the king's men and runs like the wind to his feet; bellowing like a thundercloud, she asks why he has cast her off; he answers, as to a grieving sister, that he has not: the king takes her by force, and his own strength is no match for a Kshatriya king, lord of the earth, with a full akshauhini; Shabala answers humbly that a Kshatriya's might is no might, a brahmin's power is divine and greater, Vishvamitra is not stronger than Vasishtha; command me and I will destroy that wicked one's pride, strength and effort; Vasishtha says: Create an army that crushes enemy armies (Valmiki Ramayana 1.54.1–17; the Pahlava and Shaka battle 1.54.18–23 is not told; the Next card points at it)",
+ "style": "chalk",
+ "language": "hi",
+ "character": "",
+ "engine_version": 3,
+ "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy) and heritage.iitk.ac.in (which merges 1.54.5–6 and numbers every later verse one lower)",
+ "scenes": [
+  {
+   "narration": "राजा शबला को ज़बरदस्ती ले चला।",
+   "keywords": [
+    "शबला",
+    "ज़बरदस्ती"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "Frame 0, the composition-loop anchor. {vasishtha_ashram}. At the centre, {shabala} pulled toward the left by one thick braided chalk rope looped round her neck, head turned back, tears falling. Two generic royal soldiers at the left haul the rope; behind them {vishvamitra_king} stands in three-quarter view facing right, crowned, one arm pointing away. At the right, {vasishtha} stands still in three-quarter view facing left, hands folded. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "impact"
+    },
+    {
+     "name": "birds"
+    }
+   ],
+   "melody": "intro",
+   "swell": true,
+   "seed": 30001
+  },
+  {
+   "narration": "सिपाही उसे घसीट ले चले; रोती शबला सोचती: क्या ऋषि ने मुझे त्याग दिया?",
+   "keywords": [
+    "घसीट",
+    "त्याग"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "Dragged away. {shabala} in profile facing right, legs braced, being dragged left by three generic soldiers on the same thick braided chalk rope looped round her neck; tears on her face; the hermitage huts small behind her at the right. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "cry"
+    }
+   ],
+   "melody": "grief",
+   "seed": 30002
+  },
+  {
+   "narration": "सैकड़ों सिपाहियों को झटककर, वह हवा-सी वसिष्ठ के चरणों में जा पहुँची।",
+   "keywords": [
+    "सैकड़ों",
+    "चरणों"
+   ],
+   "emphasis": "शबला छूट भागी",
+   "pause": 0.18,
+   "visual": "First reveal: she breaks free. {shabala} mid-leap toward the right, the same thick braided chalk rope snapped and trailing from her neck, chalk wind lines streaming behind her; at the left, exactly five generic soldiers tumbling and scattered, open board between them. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "wind"
+    }
+   ],
+   "melody": "rise",
+   "seed": 30003
+  },
+  {
+   "narration": "मेघ-सी गरजकर बोली: हे ब्रह्मपुत्र, आपने मुझे क्यों त्यागा?",
+   "keywords": [
+    "ब्रह्मपुत्र,",
+    "त्यागा?"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "At the sage's feet. {shabala} stands before {vasishtha} in three-quarter view facing right, head raised, mouth open in a cry, storm-cloud chalk lines above her; Vasishtha at the right, facing left, leaning toward her. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "rumble"
+    }
+   ],
+   "melody": "grief",
+   "seed": 30004
+  },
+  {
+   "narration": "दुखी शबला से ऋषि बहन-जैसे स्नेह से बोले: तुम्हें त्यागा नहीं; राजा ज़बरदस्ती ले जा रहा है।",
+   "keywords": [
+    "स्नेह",
+    "ज़बरदस्ती"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "Like a grieving sister. {vasishtha} at the left in three-quarter view facing right, one hand gently on the neck of {shabala}, who stands at the right with lowered head. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "wind"
+    }
+   ],
+   "melody": "calm",
+   "seed": 30005
+  },
+  {
+   "narration": "मेरा बल उसके बराबर नहीं: वह क्षत्रिय है, पृथ्वीपति, साथ में पूरी सेना।",
+   "keywords": [
+    "क्षत्रिय",
+    "सेना।"
+   ],
+   "emphasis": "",
+   "pause": 0.5,
+   "visual": "The king's might. {vishvamitra_king} at the centre in three-quarter view facing left, crowned, on a raised ground; behind him a vast faint chalk army: elephants with banners, horses, chariots. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "army"
+    }
+   ],
+   "melody": "calm",
+   "seed": 30006
+  },
+  {
+   "narration": "शबला ने विनय से कहा: क्षत्रिय का बल, बल नहीं; ब्राह्मण का बल दिव्य है, उससे बड़ा।",
+   "keywords": [
+    "क्षत्रिय",
+    "ब्राह्मण"
+   ],
+   "emphasis": "",
+   "pause": 0.4,
+   "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.54.14, vulgate).",
+   "kind": "verse",
+   "tone": "awe",
+   "pacing": "slow",
+   "devanagari": [
+    "न बलं क्षत्रियस्याहुः",
+    "ब्राह्मणा बलवत्तराः।",
+    "ब्रह्मन् ब्रह्मबलं दिव्यं",
+    "क्षात्राच्च बलवत्तरम्॥"
+   ],
+   "source": "Valmiki Ramayana 1.54.14 (vulgate)",
+   "edition": "vulgate (sa.wikisource)",
+   "sfx": [
+    {
+     "name": "wind"
+    }
+   ],
+   "seed": 30007
+  },
+  {
+   "narration": "आपका बल अपार है; महावीर विश्वामित्र भी आपसे बलवान नहीं।",
+   "keywords": [
+    "अपार",
+    "विश्वामित्र"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "Brahmin power. {vasishtha} seated in three-quarter view facing right, calm, a soft chalk radiance around him; {shabala} at the right facing left, head bowed toward him. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "bell"
+    }
+   ],
+   "melody": "calm",
+   "seed": 30008
+  },
+  {
+   "narration": "मुझे आज्ञा दीजिए; उस दुष्ट का घमंड, बल और प्रयास मैं मिटा दूँगी।",
+   "keywords": [
+    "आज्ञा",
+    "घमंड,"
+   ],
+   "emphasis": "",
+   "pause": 0.4,
+   "visual": "Command me. {shabala} at the centre in three-quarter view facing left, head raised, glowing brightly, chalk sparks around her; far at the left, the small figure of {vishvamitra_king} with his army. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "rumble"
+    }
+   ],
+   "melody": "rise",
+   "swell": true,
+   "seed": 30009
+  },
+  {
+   "narration": "रचो, वसिष्ठ बोले, शत्रु-सेना को कुचलने वाली सेना। शबला ने किसका बल बड़ा बताया?",
+   "keywords": [
+    "रचो,",
+    "बताया?"
+   ],
+   "emphasis": "शबला ने किसका बल बड़ा बताया?",
+   "pause": 0.18,
+   "visual": "The opening composition returns. Same framing as frame 0 in {vasishtha_ashram}: at the centre {shabala}, free and glowing, facing left; at the right {vasishtha} in three-quarter view facing left, one palm raised in command; at the left {vishvamitra_king} facing right, his army behind him on the horizon. Direction placeholder for the creative-director. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "rumble"
+    },
+    {
+     "name": "army"
+    }
+   ],
+   "melody": "rise",
+   "seed": 30010
+  }
+ ],
+ "description": "",
+ "hashtags": [],
+ "thumbnail": {
+  "scene": 3,
+  "devanagari": "",
+  "title": "बंधन तोड़ा",
+  "series": "The Epic in Chalk",
+  "episode": "भाग 28",
+  "subtitle": ""
+ },
+ "sources": [
+  {
+   "ref": "VR 1.54.1–4",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "when the sage would not give up the kamadhenu (कामधेनुं), Vishvamitra dragged Shabala away (अन्वकर्षत); being led away, grieving and weeping (रुदन्ती), she thought: have I been abandoned by the great Vasishtha, that I, wretched, am carried off by the king's servants (राजभृतैः)? What wrong have I done that the righteous one abandons me, innocent and devoted (अनागसं… भक्तां)?"
+  },
+  {
+   "ref": "VR 1.54.5–8",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "sighing again and again, she shook off those servants by the hundreds (निर्धूय तांस्तदा भृत्यान् शतशः) and went with the speed of the wind (अनिलवेगेन) to the great one's feet; weeping and crying out, standing before Vasishtha, with a voice like a thundercloud (मेघनिःस्वना; vr.net मेघदुन्दुभिनिःस्वना), she said: Lord, son of Brahma (ब्रह्मणः सुत), am I abandoned by you, that the king's soldiers lead me away from you?"
+  },
+  {
+   "ref": "VR 1.54.9–12",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "the brahmarshi spoke to her, grieving and heart-burned, as to a sister (स्वसारमिव दुःखिताम्): I do not abandon you, Shabala, nor have you wronged me; this mighty king takes you from me by force (बलान्मत्तः); my strength is not equal, especially to the king today: mighty, a Kshatriya, lord of the earth; this full akshauhini crowded with elephants, horses and chariots, thick with elephant banners: by that he is stronger"
+  },
+  {
+   "ref": "VR 1.54.13–16",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "so addressed, she, skilled in speech, answered humbly (विनीतवत्): they do not call a Kshatriya's strength strength; brahmins are stronger; the brahma-power is divine and stronger than the Kshatriya's (verse card 1.54.14); your strength is immeasurable; mighty Vishvamitra is not stronger than you; your energy is unassailable; command me (नियुङ्क्ष्व मां), filled with brahma-power, and I will destroy the pride, strength and effort of that evil-souled one (तस्य दर्पं बलं यत्नं नाशयामि दुरात्मनः)"
+  },
+  {
+   "ref": "VR 1.54.17",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "so addressed, the famous Vasishtha said: Create (सृजस्व) a force that crushes the enemy's force (बलं परबलार्दनम्)"
+  },
+  {
+   "ref": "VR 1.54.18–23",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "basis for the Next card only: Surabhi creates Pahlavas by the hundreds from her bellow; Vishvamitra destroys them; she creates Shakas mixed with Yavanas; he looses his weapons; not narrated"
+  },
+  "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५४&action=raw (fetched 2026-12-15)",
+  "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga54/balasans54.htm (fetched 2026-12-15)",
+  "https://heritage.iitk.ac.in/VRAM/1.54.13 (fetched 2026-12-15)"
+ ],
+ "style_overrides": {
+  "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+  "caption_font_index": 2,
+  "caption_size": 80,
+  "caption_max_chars": 24
+ },
+ "loop": "composition",
+ "engagement_question": "शबला ने किसका बल बड़ा बताया?",
+ "next_card": "आगे: शबला की सेना",
+ "learnings": [
+  {
+   "action": "A1",
+   "tier": "directional",
+   "n": 75,
+   "finding": "F10",
+   "how": "Partly applied. Insights generated 2026-12-15T11:36:31+0530 (last_snapshot_age_h 0.0, stale false). Stakes in the first sentence (राजा शबला को ज़बरदस्ती ले चला।): the king seizes Shabala by force. The first reveal (she throws off hundreds of men and runs back, 1.54.5–6) starts in scene 3 at about 7–8 s, inside the 8–10 s rule; the turn (Shabala's answer, verse card 1.54.14) starts at about 30 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default and 1.54.1–17 carries the seizure, the escape, two speeches and the command. Conflict noted: A1 prefers 35 s; the approved rule wins."
+  },
+  {
+   "action": "A2",
+   "tier": "directional",
+   "n": 75,
+   "finding": "F24",
+   "how": "Applied. The last spoken line is a share prompt (शबला ने किसका बल बड़ा बताया?) with a real answer spoken in scene 7 (a brahmin's power, ब्रह्मबलं… क्षात्राच्च बलवत्तरम्, 1.54.14, also the verse card) and echoed in scene 8 (1.54.15); it is also the scene-10 on-screen title. Compare shares/reach with Ep27 (relationship question)."
+  },
+  {
+   "action": "A3",
+   "tier": "directional",
+   "n": 70,
+   "finding": "F53",
+   "how": "Same treatment as A1 (YouTube 3–6 d evidence): stakes in line one, first reveal in scene 3 by about 8 s, 45–55 s shape kept under the approved rule."
+  },
+  {
+   "action": "A4",
+   "tier": "anecdote",
+   "n": 1,
+   "finding": "F12",
+   "how": "Applied. Hook (राजा शबला को ज़बरदस्ती ले चला।) is a single short native line, under 3.0 s by lint, written in this language, not translated. Frame 0 shows soldiers hauling Shabala away on a rope toward the king while the sage stands still, readable muted and at least 70% drawn (O5)."
+  },
+  {
+   "action": "A5",
+   "tier": "anecdote",
+   "n": 1,
+   "finding": "F55",
+   "how": "Duplicate of A4 on YouTube evidence; covered by the same hook treatment."
+  }
+ ],
+ "estimated_seconds": 54.74
+}

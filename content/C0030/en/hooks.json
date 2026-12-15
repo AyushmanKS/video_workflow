@@ -1,0 +1,117 @@
+[
+ {
+  "text": "Refused, the king took Shabala by force.",
+  "type": "contradiction / in medias res (1.54.1)",
+  "spoken_s": 2.66,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 30,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Picks up Ep27's refusal and turns it in one line: the sage said no, so the king simply took her (अन्वकर्षत, 1.54.1). Stakes in the first sentence; Ep27's viewers know Shabala's name. Frame 0 shows the soldiers hauling her toward the king while the sage stands still, readable muted. hookscore.py (English-only, 2026-12-15): 32/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15",
+  "hook_to_payoff": "Opens the main loop (the sage refused and the king took her: what will Shabala and Vasishtha do?). Scene 2 she is dragged away weeping (1.54.2–4); scene 3 gives the first reveal at about 7–8 s (she throws off hundreds of men and runs back, 1.54.5–6); scene 4 her cry (1.54.7–8); scenes 5–6 the sage's answer: I have not abandoned you, but the king's might is greater than mine (1.54.9–12); scene 7 the turn, Shabala's answer: a brahmin's power is greater (verse card 1.54.14); scene 8 (1.54.15); scene 9 command me (1.54.16); scene 10 closes the loop at about 90% with Vasishtha's command, Create (1.54.17). The battle (1.54.18–23) is not told and is not counted as the payoff."
+ },
+ {
+  "text": "A king's men dragged away a sage's cow.",
+  "type": "in medias res (1.54.1–3)",
+  "spoken_s": 2.41,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Clear image, but loses Shabala's name and the refusal that makes it a reversal. hookscore.py: 32/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "She threw off hundreds of soldiers.",
+  "type": "forbidden detail (1.54.6)",
+  "spoken_s": 2.41,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Strong, but spends the first reveal in second one and needs the seizure first. hookscore.py: 30/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "Has my sage abandoned me? the cow wept.",
+  "type": "emotional question (1.54.3–4)",
+  "spoken_s": 2.49,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 5,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Moving, but a reported thought reads oddly as the first line and lacks the king. hookscore.py: 32/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "A cow told a sage: you are stronger than a king.",
+  "type": "bold claim (1.54.14–15)",
+  "spoken_s": 2.99,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Gives the turn away at frame 0. hookscore.py: 40/100 WEAK (its winner, overridden by the rubric).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "Who is stronger, a king or a sage?",
+  "type": "question (1.54.11–14)",
+  "spoken_s": 2.08,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 3,
+   "specificity": 2,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Generic; no name or image. hookscore.py: 34/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ }
+]
