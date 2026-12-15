@@ -1,0 +1,558 @@
+{
+  "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0031/te/C0031-te.mp4",
+  "kind": "automated",
+  "mp4_sha256": "bcdf4fd01dc0628055dcb6d8067366f422870af002c2795bac0c1e0c5ddbf868",
+  "verdict": "warn",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "visual": {
+      "score": 67,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "chalk_density"
+      ],
+      "checks": 3
+    },
+    "audio": {
+      "score": 80,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "speech_rate"
+      ],
+      "checks": 4
+    },
+    "final": {
+      "score": 94,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "duration_target"
+      ],
+      "checks": 10
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 53.81,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.7 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "format",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "video": "h264",
+        "audio": "aac",
+        "fps": 30.0,
+        "seconds": 58.87
+      }
+    },
+    {
+      "name": "duration",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "seconds": 58.87
+      }
+    },
+    {
+      "name": "duration_target",
+      "family": "final",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "duration 58.87 s outside 35–55 s"
+      ],
+      "data": {
+        "seconds": 58.87
+      }
+    },
+    {
+      "name": "loudness",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "lufs": -14.0,
+        "true_peak_dbfs": -1.6,
+        "lra": 3.3
+      }
+    },
+    {
+      "name": "black_freeze",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "black": 0,
+        "freeze": 0
+      }
+    },
+    {
+      "name": "silence",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "gaps": 0
+      }
+    },
+    {
+      "name": "first_frame",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "t0.0": 0.3589,
+        "t0.5": 0.3791
+      },
+      "note": "style decision: warn only"
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.0,
+            "length_ratio": 1.06,
+            "heard": "శెబల రంకె వేసింది రాజు సఈన్యం కూలింది"
+          },
+          {
+            "scene": 2,
+            "cer": 0.086,
+            "length_ratio": 1.0,
+            "heard": "ఆ రంకెనుండి వందలాది పహలవులు పుట్టి రాజు చూస్తుండగ సైన్యాన్ని నాసనం జేసారు."
+          },
+          {
+            "scene": 3,
+            "cer": 0.0,
+            "length_ratio": 1.03,
+            "heard": "కోపంతో కళ్ళు పెద్దవి చేసి రాజు రకరకాల ఆయిధాలతో వార్ని చమ్పేడు."
+          },
+          {
+            "scene": 4,
+            "cer": 0.0,
+            "length_ratio": 1.03,
+            "heard": "ఆమే యవనులతో శకులను స్రుష్టించింది బంగారు వస్తరాలు పొడవాటి కత్తులు"
+          },
+          {
+            "scene": 5,
+            "cer": 0.071,
+            "length_ratio": 1.04,
+            "heard": "మంటల్లా సఈన్యాన్ని కాల్ చేసారు. రాజు ఆస్త్రాలకు చెద్రి పోయారు."
+          },
+          {
+            "scene": 6,
+            "cer": 0.077,
+            "length_ratio": 1.04,
+            "heard": "అది చూసి వసిష్టుడు అన్నాడి కామదేను యోగబలంతో స్రిష్టించు."
+          },
+          {
+            "scene": 7,
+            "cer": 0.033,
+            "length_ratio": 1.0,
+            "heard": "హుంకారం నుండి సూర్యుడిలాంటి కాంభోజులు. పొదుగు నుండి ఆయుదధారులు పుట్టారు."
+          },
+          {
+            "scene": 8,
+            "cer": 0.027,
+            "length_ratio": 0.97,
+            "heard": "గర్భంనుండి యవనులు, వెనుకనుండి శకులు, రోమకూపాలనుండి మ్లేచులు, హారితులు, కిరాతులు."
+          },
+          {
+            "scene": 9,
+            "cer": 0.1,
+            "length_ratio": 1.03,
+            "heard": "క్షనన్లో రాజు సైన్యమంతా నసించింది కాల్బలం ఏనుగులు గుర్రాలు రధాలు"
+          },
+          {
+            "scene": 10,
+            "cer": 0.03,
+            "length_ratio": 1.03,
+            "heard": "వందమంది రాకుమారులు వసిష్టుడిపై దూకేరు శబల రంకెనుండి ముందేవరు పుట్ట్టేరు"
+          }
+        ],
+        "transcripts": [
+          "render-time transcript (heard.json)"
+        ]
+      },
+      "note": "CER is warn-only for this language until Indic ASR is validated"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 9: speech rate -27% vs te reference"
+      ],
+      "data": {
+        "reference_letters_per_s": 5.928,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.44,
+            "letters_per_s": 4.65,
+            "deviation": -0.216
+          },
+          {
+            "scene": 2,
+            "seconds": 5.92,
+            "letters_per_s": 5.91,
+            "deviation": -0.003
+          },
+          {
+            "scene": 3,
+            "seconds": 4.88,
+            "letters_per_s": 6.15,
+            "deviation": 0.037
+          },
+          {
+            "scene": 4,
+            "seconds": 5.36,
+            "letters_per_s": 5.97,
+            "deviation": 0.007
+          },
+          {
+            "scene": 5,
+            "seconds": 4.4,
+            "letters_per_s": 6.36,
+            "deviation": 0.073
+          },
+          {
+            "scene": 6,
+            "seconds": 5.36,
+            "letters_per_s": 4.85,
+            "deviation": -0.182
+          },
+          {
+            "scene": 7,
+            "seconds": 5.36,
+            "letters_per_s": 5.6,
+            "deviation": -0.055
+          },
+          {
+            "scene": 8,
+            "seconds": 7.6,
+            "letters_per_s": 4.87,
+            "deviation": -0.178
+          },
+          {
+            "scene": 9,
+            "seconds": 6.96,
+            "letters_per_s": 4.31,
+            "deviation": -0.273
+          },
+          {
+            "scene": 10,
+            "seconds": 6.08,
+            "letters_per_s": 5.43,
+            "deviation": -0.084
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 29,
+        "window_median": 0.751,
+        "window_min": 0.647,
+        "scene_min": 0.719,
+        "median_f0": 175,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    },
+    {
+      "name": "music_under_speech",
+      "family": "audio",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "median_db": 13.1,
+        "p10_db": 2.0,
+        "voice_gain": 3.486,
+        "frames": 115
+      }
+    },
+    {
+      "name": "captions",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "groups": 45,
+        "timing": "timeline.json",
+        "engine_version": 3
+      }
+    },
+    {
+      "name": "caption_overflow",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "widest_px": 907,
+        "limit_px": 1020
+      }
+    },
+    {
+      "name": "glyph_coverage",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "texts": 17,
+        "fontset": "mac"
+      }
+    },
+    {
+      "name": "text_artifacts",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {},
+      "skipped": true,
+      "note": "tesseract binary not installed (brew install tesseract, Apache-2.0); skipped"
+    },
+    {
+      "name": "near_duplicates",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "images": 10
+      }
+    },
+    {
+      "name": "chalk_density",
+      "family": "visual",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 1: chalk density 47.0% outside 3%–45%"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "density": 0.47,
+            "top": 0.063,
+            "bottom": 1.065
+          },
+          {
+            "scene": 2,
+            "density": 0.215,
+            "top": 0.039,
+            "bottom": 0.118
+          },
+          {
+            "scene": 3,
+            "density": 0.238,
+            "top": 0.034,
+            "bottom": 0.237
+          },
+          {
+            "scene": 4,
+            "density": 0.33,
+            "top": 0.04,
+            "bottom": 0.649
+          },
+          {
+            "scene": 5,
+            "density": 0.225,
+            "top": 0.05,
+            "bottom": 0.182
+          },
+          {
+            "scene": 6,
+            "density": 0.299,
+            "top": 0.053,
+            "bottom": 0.606
+          },
+          {
+            "scene": 7,
+            "density": 0.033,
+            "top": 0.0,
+            "bottom": 0.0
+          },
+          {
+            "scene": 8,
+            "density": 0.293,
+            "top": 0.061,
+            "bottom": 0.293
+          },
+          {
+            "scene": 9,
+            "density": 0.198,
+            "top": 0.044,
+            "bottom": 0.057
+          },
+          {
+            "scene": 10,
+            "density": 0.357,
+            "top": 0.05,
+            "bottom": 0.563
+          }
+        ]
+      }
+    },
+    {
+      "name": "safe_zones",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "calibration": {
+          "top_p90": 0.111,
+          "bottom_p90": 1.519,
+          "n": 243
+        }
+      }
+    },
+    {
+      "name": "character_similarity",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "model_present": false
+      },
+      "skipped": true,
+      "note": "DINOv2 similarity is a human flag only; model not present locally and not downloaded"
+    }
+  ],
+  "contact_sheet": "/Users/ayushman/Desktop/work/shorts-studio/content/C0031/te/C0031-te.qa.png",
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-12-15T14:07:04+0530",
+  "id": 343
+}
