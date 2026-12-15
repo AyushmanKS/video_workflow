@@ -1,8 +1,8 @@
 {
   "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0029/hi/C0029-hi.mp4",
   "kind": "automated",
-  "mp4_sha256": "c0540a4854f62fd5abbe103c3858631b85655da4685758920f0e6afa4ece9546",
-  "verdict": "fail",
+  "mp4_sha256": "9ef8fc33989d3b6133e343261f47b52d140c02e02e7094b0c64225902a28b46a",
+  "verdict": "warn",
   "families": {
     "story": {
       "score": 91,
@@ -24,25 +24,20 @@
       "checks": 3
     },
     "audio": {
-      "score": 40,
+      "score": 60,
       "pass": false,
       "rejects": [],
       "warns": [
         "narration_asr",
-        "speech_rate",
         "music_under_speech"
       ],
       "checks": 4
     },
     "final": {
-      "score": 81,
-      "pass": false,
-      "rejects": [
-        "duration"
-      ],
-      "warns": [
-        "duration_target"
-      ],
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
       "checks": 10
     }
   },
@@ -54,7 +49,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "estimate_s": 52.06,
+        "estimate_s": 45.03,
         "basis": "letters"
       }
     },
@@ -150,31 +145,27 @@
         "video": "h264",
         "audio": "aac",
         "fps": 30.0,
-        "seconds": 61.77
+        "seconds": 50.97
       }
     },
     {
       "name": "duration",
       "family": "final",
       "class": "reject",
-      "ok": false,
-      "issues": [
-        "duration 61.77 s ≥ 60.0 s"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
-        "seconds": 61.77
+        "seconds": 50.97
       }
     },
     {
       "name": "duration_target",
       "family": "final",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "duration 61.77 s outside 35–55 s"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
-        "seconds": 61.77
+        "seconds": 50.97
       }
     },
     {
@@ -186,7 +177,7 @@
       "data": {
         "lufs": -13.9,
         "true_peak_dbfs": -2.0,
-        "lra": 2.9
+        "lra": 2.5
       }
     },
     {
@@ -240,15 +231,15 @@
           },
           {
             "scene": 2,
-            "cer": 0.086,
+            "cer": 0.0,
             "length_ratio": 1.0,
-            "heard": "पहले बोच शबला ने गन्ना, शहद, मदीरा, भात के पहार और दही की नदियां बहा दी."
+            "heard": "पहले भोज हुआ, शबला ने भात के पहाड और दही की नदियां बहा दी."
           },
           {
             "scene": 3,
-            "cer": 0.04,
-            "length_ratio": 1.0,
-            "heard": "पूरी सेना त्रप्तुई, राजा, रनिवास, पुरोहित और मंत्री भी."
+            "cer": 0.048,
+            "length_ratio": 1.05,
+            "heard": "पूरी सेना त्रिप्थ हुई, राजा, पुरोहित और मंत्री भी."
           },
           {
             "scene": 4,
@@ -258,27 +249,27 @@
           },
           {
             "scene": 5,
-            "cer": 0.107,
-            "length_ratio": 0.96,
-            "heard": "ये गाएं रत्न है और रत्न राजा के होते हैं धर्म में से ये मेरी है"
+            "cer": 0.05,
+            "length_ratio": 0.95,
+            "heard": "रत्न राजा के होते हैं, धर्म से ये गाय मेरी है."
           },
           {
             "scene": 6,
-            "cer": 0.074,
+            "cer": 0.043,
             "length_ratio": 1.0,
-            "heard": "वसिष्ट बोले, ना लाख गायों में, ना सो करोड में, ना चांदी के धेरों में दूँगा."
+            "heard": "वसिष्ट बोले, न सौ करोड गायों में दूंगा, न चांदी के ढेरों में."
           },
           {
             "scene": 7,
-            "cer": 0.034,
-            "length_ratio": 1.0,
-            "heard": "इसी पर टिके हैं मेरे हव्यकव्य, अगनी होत्र, यज्य, मेरी जीविका."
+            "cer": 0.045,
+            "length_ratio": 0.95,
+            "heard": "मेरा अगनी होत्र और मेरी जीविका इसी पटिकी है।"
           },
           {
             "scene": 8,
-            "cer": 0.057,
+            "cer": 0.034,
             "length_ratio": 1.0,
-            "heard": "आवेश में राजा ने बोली बढ़ाई 14,000 हाथी 800 सोने के रत एक करोड गाई"
+            "heard": "आवेश में राजा ने बोली, बढ़ाई 14,000 हाथी और एक करोड गाएं."
           },
           {
             "scene": 9,
@@ -288,9 +279,9 @@
           },
           {
             "scene": 10,
-            "cer": 0.056,
-            "length_ratio": 0.97,
-            "heard": "बहुत कहने से क्या? ये काम दोहिनी शबला नहीं दूगा. वसिष्ट के लिए शबला क्या थी?"
+            "cer": 0.034,
+            "length_ratio": 1.0,
+            "heard": "बहुत कहने से क्या? शबला नहीं दूगा. वसिष्ट के लिए शबला क्या थी?"
           }
         ],
         "transcripts": [
@@ -303,10 +294,8 @@
       "name": "speech_rate",
       "family": "audio",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "scene 6: speech rate -31% vs hi reference"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
         "reference_letters_per_s": 6.114,
         "scenes": [
@@ -318,15 +307,15 @@
           },
           {
             "scene": 2,
-            "seconds": 6.56,
-            "letters_per_s": 5.34,
-            "deviation": -0.127
+            "seconds": 5.2,
+            "letters_per_s": 5.38,
+            "deviation": -0.12
           },
           {
             "scene": 3,
-            "seconds": 5.2,
-            "letters_per_s": 4.81,
-            "deviation": -0.213
+            "seconds": 4.08,
+            "letters_per_s": 5.15,
+            "deviation": -0.158
           },
           {
             "scene": 4,
@@ -336,27 +325,27 @@
           },
           {
             "scene": 5,
-            "seconds": 5.52,
-            "letters_per_s": 5.07,
-            "deviation": -0.171
+            "seconds": 3.28,
+            "letters_per_s": 6.1,
+            "deviation": -0.002
           },
           {
             "scene": 6,
-            "seconds": 6.4,
-            "letters_per_s": 4.22,
-            "deviation": -0.31
+            "seconds": 4.56,
+            "letters_per_s": 5.04,
+            "deviation": -0.176
           },
           {
             "scene": 7,
-            "seconds": 5.52,
-            "letters_per_s": 5.25,
-            "deviation": -0.141
+            "seconds": 4.0,
+            "letters_per_s": 5.5,
+            "deviation": -0.1
           },
           {
             "scene": 8,
-            "seconds": 7.36,
-            "letters_per_s": 4.76,
-            "deviation": -0.221
+            "seconds": 5.44,
+            "letters_per_s": 5.33,
+            "deviation": -0.128
           },
           {
             "scene": 9,
@@ -366,9 +355,9 @@
           },
           {
             "scene": 10,
-            "seconds": 6.64,
-            "letters_per_s": 5.42,
-            "deviation": -0.114
+            "seconds": 5.84,
+            "letters_per_s": 4.97,
+            "deviation": -0.187
           }
         ]
       }
@@ -380,11 +369,11 @@
       "ok": true,
       "issues": [],
       "data": {
-        "windows": 32,
-        "window_median": 0.691,
-        "window_min": 0.537,
-        "scene_min": 0.751,
-        "median_f0": 168,
+        "windows": 23,
+        "window_median": 0.706,
+        "window_min": 0.575,
+        "scene_min": 0.628,
+        "median_f0": 163,
         "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
       }
     },
@@ -394,13 +383,13 @@
       "class": "warn",
       "ok": false,
       "issues": [
-        "speech-band narration only 11.2 dB above the bed (target ≥12 dB)"
+        "speech-band narration only 10.8 dB above the bed (target ≥12 dB)"
       ],
       "data": {
-        "median_db": 11.2,
-        "p10_db": 2.7,
-        "voice_gain": 3.508,
-        "frames": 116
+        "median_db": 10.8,
+        "p10_db": 3.3,
+        "voice_gain": 3.638,
+        "frames": 98
       }
     },
     {
@@ -410,7 +399,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "groups": 52,
+        "groups": 42,
         "timing": "timeline.json",
         "engine_version": 3
       }
@@ -567,6 +556,6 @@
     "storytelling quality",
     "native-speaker listen for non-English"
   ],
-  "created_at": "2026-12-15T09:10:22+0530",
-  "id": 326
+  "created_at": "2026-12-15T10:54:51+0530",
+  "id": 329
 }

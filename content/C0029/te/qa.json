@@ -1,8 +1,8 @@
 {
   "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0029/te/C0029-te.mp4",
   "kind": "automated",
-  "mp4_sha256": "19b0bc1a6e3ed27f8baed16f160e69922cfe859dbbc65c839764f7abf12b0c0e",
-  "verdict": "fail",
+  "mp4_sha256": "6c1eb2b1db6cb49ae7ab9255c271e33d162eeee378f502728e02aa4d0cef2246",
+  "verdict": "warn",
   "families": {
     "story": {
       "score": 100,
@@ -26,20 +26,16 @@
       "pass": false,
       "rejects": [],
       "warns": [
-        "speech_rate",
-        "music_under_speech"
+        "narration_asr",
+        "speech_rate"
       ],
       "checks": 4
     },
     "final": {
-      "score": 81,
-      "pass": false,
-      "rejects": [
-        "duration"
-      ],
-      "warns": [
-        "duration_target"
-      ],
+      "score": 100,
+      "pass": true,
+      "rejects": [],
+      "warns": [],
       "checks": 10
     }
   },
@@ -51,7 +47,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "estimate_s": 52.39,
+        "estimate_s": 45.31,
         "basis": "letters"
       }
     },
@@ -145,31 +141,27 @@
         "video": "h264",
         "audio": "aac",
         "fps": 30.0,
-        "seconds": 61.9
+        "seconds": 50.7
       }
     },
     {
       "name": "duration",
       "family": "final",
       "class": "reject",
-      "ok": false,
-      "issues": [
-        "duration 61.90 s ≥ 60.0 s"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
-        "seconds": 61.9
+        "seconds": 50.7
       }
     },
     {
       "name": "duration_target",
       "family": "final",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "duration 61.90 s outside 35–55 s"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
-        "seconds": 61.9
+        "seconds": 50.7
       }
     },
     {
@@ -180,8 +172,8 @@
       "issues": [],
       "data": {
         "lufs": -14.0,
-        "true_peak_dbfs": -1.9,
-        "lra": 3.0
+        "true_peak_dbfs": -2.1,
+        "lra": 2.8
       }
     },
     {
@@ -221,8 +213,10 @@
       "name": "narration_asr",
       "family": "audio",
       "class": "warn",
-      "ok": true,
-      "issues": [],
+      "ok": false,
+      "issues": [
+        "scene 8: CER 0.222 length ratio 1.15 (warn) — Whisper wrote digits where the script has number words; likely a false positive"
+      ],
       "data": {
         "scenes": [
           {
@@ -235,13 +229,13 @@
             "scene": 2,
             "cer": 0.0,
             "length_ratio": 1.0,
-            "heard": "ముందు విందు శబల చరకు తేనే మద్యం అన్నపు కొండలు పేరుగు కాలువలు కురిపించింది."
+            "heard": "ముందు, విందు, శబల, అన్నపు కొండలు, పెరుగు కాలువలు కురుపించింది."
           },
           {
             "scene": 3,
             "cer": 0.0,
             "length_ratio": 1.0,
-            "heard": "సైన్యమంతా కడుపారా తిన్నది రాజు రాణి వాసం పురోహితులు మంత్రులు"
+            "heard": "సైన్యమంతా కడుపారా తిన్నది. రాజు మంత్రలు కుడ."
           },
           {
             "scene": 4,
@@ -257,21 +251,21 @@
           },
           {
             "scene": 6,
-            "cer": 0.125,
-            "length_ratio": 0.97,
-            "heard": "వసిష్టుడు అన్నాడు లక్షా ఆవులకు వండకోట్లకు వెండి రాసులకు ఇవను."
+            "cer": 0.143,
+            "length_ratio": 0.93,
+            "heard": "వసిష్టుడాన్నాడు. వందకోట్లా ఆవులకు, వెండి రాసులకు ఇవను."
           },
           {
             "scene": 7,
-            "cer": 0.071,
-            "length_ratio": 1.04,
-            "heard": "నా హవ్యక అవ్యాలు అగ్నిహోత్రం యగ్యాలు జివనం అన్ని దీనిమిదే."
+            "cer": 0.0,
+            "length_ratio": 1.0,
+            "heard": "నా అగ్నిహోత్రం నా జివనం అన్ని దీనింమిదే."
           },
           {
             "scene": 8,
-            "cer": 0.075,
-            "length_ratio": 1.0,
-            "heard": "రాజు ఆవేసంగా వెలపేంచాడు పద్నాలుగు వేల ఏనుబులు ఎనిమిది వందల బంగారు రధాలు కోటి ఆవులు"
+            "cer": 0.222,
+            "length_ratio": 1.15,
+            "heard": "రాజు ఆవేసంగా వెలపేంచాడు. 14 గువేల ఈనుగులు కోటి ఆవులు."
           },
           {
             "scene": 9,
@@ -298,7 +292,6 @@
       "class": "warn",
       "ok": false,
       "issues": [
-        "scene 2: speech rate -26% vs te reference",
         "scene 9: speech rate -28% vs te reference"
       ],
       "data": {
@@ -312,15 +305,15 @@
           },
           {
             "scene": 2,
-            "seconds": 7.76,
-            "letters_per_s": 4.38,
-            "deviation": -0.261
+            "seconds": 5.52,
+            "letters_per_s": 4.71,
+            "deviation": -0.205
           },
           {
             "scene": 3,
-            "seconds": 5.92,
-            "letters_per_s": 4.73,
-            "deviation": -0.202
+            "seconds": 3.36,
+            "letters_per_s": 6.25,
+            "deviation": 0.054
           },
           {
             "scene": 4,
@@ -336,21 +329,21 @@
           },
           {
             "scene": 6,
-            "seconds": 6.96,
-            "letters_per_s": 4.6,
-            "deviation": -0.224
+            "seconds": 4.88,
+            "letters_per_s": 5.74,
+            "deviation": -0.032
           },
           {
             "scene": 7,
-            "seconds": 5.68,
-            "letters_per_s": 4.93,
-            "deviation": -0.168
+            "seconds": 3.36,
+            "letters_per_s": 5.36,
+            "deviation": -0.096
           },
           {
             "scene": 8,
-            "seconds": 7.68,
-            "letters_per_s": 5.21,
-            "deviation": -0.121
+            "seconds": 5.68,
+            "letters_per_s": 4.75,
+            "deviation": -0.199
           },
           {
             "scene": 9,
@@ -374,11 +367,11 @@
       "ok": true,
       "issues": [],
       "data": {
-        "windows": 32,
-        "window_median": 0.71,
+        "windows": 22,
+        "window_median": 0.709,
         "window_min": 0.551,
         "scene_min": 0.679,
-        "median_f0": 149,
+        "median_f0": 157,
         "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
       }
     },
@@ -386,15 +379,13 @@
       "name": "music_under_speech",
       "family": "audio",
       "class": "warn",
-      "ok": false,
-      "issues": [
-        "speech-band narration only 11.6 dB above the bed (target ≥12 dB)"
-      ],
+      "ok": true,
+      "issues": [],
       "data": {
-        "median_db": 11.6,
-        "p10_db": 3.2,
-        "voice_gain": 3.632,
-        "frames": 120
+        "median_db": 12.3,
+        "p10_db": 4.6,
+        "voice_gain": 3.445,
+        "frames": 96
       }
     },
     {
@@ -404,7 +395,7 @@
       "ok": true,
       "issues": [],
       "data": {
-        "groups": 51,
+        "groups": 41,
         "timing": "timeline.json",
         "engine_version": 3
       }
@@ -561,6 +552,6 @@
     "storytelling quality",
     "native-speaker listen for non-English"
   ],
-  "created_at": "2026-12-15T09:14:09+0530",
-  "id": 327
+  "created_at": "2026-12-15T10:56:44+0530",
+  "id": 330
 }
