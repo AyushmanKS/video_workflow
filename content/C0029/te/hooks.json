@@ -1,0 +1,117 @@
+[
+ {
+  "text": "ఒక్క ఆవుకు కోటి ఆవుల వెల!",
+  "type": "number / contrast (1.53.20)",
+  "spoken_s": 2.19,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 29,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Native Telugu one-liner: a price (వెల) of a crore of cows for one (1.53.20); వెల returns in scene 8 (వెల పెంచాడు). బేరం (haggling) was replaced after review: the king offers, he does not haggle. Under 2.2 s, no hook warning.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15",
+  "hook_to_payoff": "Opens the main loop (will Vasishtha sell Shabala, and at what price?). Scene 2 gives the first reveal from about 3 s (Shabala's feast, 1.53.1–3, paying off Ep26's card); scene 3 the army and court feasted (1.53.5–7); scenes 4–5 the demand, a hundred thousand cows, 'a jewel belongs to the king' (1.53.8–10); scene 6 the turn, the first refusal (1.53.11–12); scene 7 why (1.53.13–15); scene 8 the bigger offer, which pays off the hook's ten million cows (1.53.16–20); scene 9 closes the loop at about 85–90% with the absolute refusal (verse card 1.53.23). The seizure (1.54) is not told and is not counted as the payoff."
+ },
+ {
+  "text": "ముని విందు పెట్టాడు, రాజు ఆవును అడిగాడు.",
+  "type": "reversal about a relationship (1.53.5–9)",
+  "spoken_s": 2.87,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Good reversal, less specific.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "ఒక్క ఆవుకు కోటి ఆవులు!",
+  "type": "number (1.53.20)",
+  "spoken_s": 1.86,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 3,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 27,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Shorter; without బేరం the stake is weaker.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "వంద కోట్ల ఆవులకూ ఇవ్వను, అన్నాడు ముని.",
+  "type": "bold claim (1.53.11)",
+  "spoken_s": 3.21,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 5,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Over the 3.0 s limit; gives the turn away.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "కామధేనువుకు బదులు మీరేమిస్తారు?",
+  "type": "question",
+  "spoken_s": 2.53,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 3
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Generic; the text names her శబల / కామదోహిని here.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "ఆ ఆవే మునికి సర్వస్వం.",
+  "type": "forbidden detail (1.53.23)",
+  "spoken_s": 1.86,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Spends the payoff and has no conflict.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ }
+]

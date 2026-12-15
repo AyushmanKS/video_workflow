@@ -1,0 +1,362 @@
+{
+  "title": "Vishvamitra Wants Shabala: Ten Million Cows for One | Ramayana Ep 27",
+  "topic": "Sarga 53 complete: Shabala, told by Vasishtha, produces for each what he desires (sugarcane, honey, liquors, mountains of hot rice, streams of curd); Vishvamitra's whole army, the king, his women, priests, ministers and servants are feasted; overjoyed, the king asks for Shabala for a hundred thousand cows (a jewel belongs to the king; by dharma she is mine); Vasishtha refuses (not for a hundred thousand, not for hundreds of crores of cows, nor heaps of silver; his offerings, fire, rites and livelihood rest on her); the king, more vehement, offers fourteen thousand elephants, eight hundred golden chariots, horses, a crore of cows, gems and gold; Vasishtha refuses absolutely: she is his jewel, wealth, everything, life (Valmiki Ramayana 1.53.1–25; Next card points at 1.54 without telling it)",
+  "style": "chalk",
+  "language": "en",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy) and heritage.iitk.ac.in",
+  "scenes": [
+    {
+      "narration": "A king offered ten million cows for one.",
+      "keywords": [
+        "million",
+        "cows"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Frame 0, the composition-loop anchor. {vasishtha_ashram}: the flowering hermitage, a small sacred fire at the lower centre. At the centre, {shabala} stands in three-quarter view facing left, glowing softly. At the right, {vasishtha} stands in three-quarter view facing left, one hand resting on Shabala's neck. At the left, {vishvamitra_king} stands in three-quarter view facing right, crowned, one arm flung back toward the horizon, the other palm held out toward Shabala. Behind him, filling the far horizon, a vast herd of tiny chalk cows. Three figures and one distant herd; open board around every figure. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "shot": "WS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 29001
+    },
+    {
+      "narration": "First, the feast: Shabala poured out sugarcane, honey, wine, hills of rice and rivers of curd.",
+      "tts": "First, the feast: Shabalaa poured out sugarcane, honey, wine, hills of rice and rivers of curd.",
+      "keywords": [
+        "Shabala",
+        "curd."
+      ],
+      "emphasis": "Shabala's Feast",
+      "pause": 0.18,
+      "visual": "Shabala's feast. {shabala} stands at the centre in three-quarter view facing right, glowing, chalk sparkles falling around her. Around her on the ground, separate chalk heaps with open board between them: at the left a steaming mountain of rice, at the right a bundle of sugarcane and two honey pots, at the lower left a tall wine jar, across the bottom a stream of white curd flowing in a winding channel. One figure and five food vignettes. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "rise",
+      "shot": "WS",
+      "angle": "high",
+      "move": "pull",
+      "accent": "divine",
+      "transition": "flash",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 29002
+    },
+    {
+      "narration": "The whole army ate its fill; so did the king, his court women, priests and ministers.",
+      "keywords": [
+        "army",
+        "fill;"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Everyone eats. In front, seated on low mats in a row, three-quarter view facing right: {vishvamitra_king}, a court lady in a sari with a veiled head, a priest with a sacred thread, and a minister in a turban, each eating from a leaf plate and smiling. Behind them, a faint long row of tiny seated soldiers with leaf plates. Four figures and one faint row; open board around the leaf plates. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "army"
+        }
+      ],
+      "melody": "calm",
+      "shot": "MS",
+      "angle": "eye",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram",
+      "transition": "dust",
+      "seed": 29003
+    },
+    {
+      "narration": "Overjoyed, Vishvamitra said: take a hundred thousand cows; give me Shabala.",
+      "tts": "Overjoyed, Vishvaamitra said: take a hundred thousand cows; give me Shabalaa.",
+      "keywords": [
+        "hundred",
+        "Shabala."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The king asks. {vishvamitra_king} stands at the left in three-quarter view facing right, leaning forward with delight, one palm held out toward {shabala}, who stands at the right in three-quarter view facing left. Above the king's open palm, a small separate chalk vignette of a herd of cows. {vasishtha} stands behind the cow at the right edge, partly visible, listening. Two figures, one partial figure and one small vignette; open board around the palm and the herd. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "ashram",
+      "transition": "cut",
+      "seed": 29004
+    },
+    {
+      "narration": "She is a jewel, and jewels belong to the king; by right, she is mine.",
+      "keywords": [
+        "jewel,",
+        "mine."
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "A jewel for the king. Close view of {vishvamitra_king} in three-quarter view facing right, one hand pressed to his chest, the other pointing toward {shabala} at the right edge. Above the cow, a small bright chalk jewel with sparkle lines. One full figure and one partial figure; open board around the pointing hand and the jewel. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "shot": "CU",
+      "angle": "low",
+      "move": "tilt",
+      "accent": "ayodhya",
+      "transition": "dust",
+      "seed": 29005
+    },
+    {
+      "narration": "Not for a hundred thousand cows, said Vasishtha, not for hundreds of crores, nor heaps of silver.",
+      "keywords": [
+        "crores,",
+        "silver."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The sage refuses. {vasishtha} stands at the right in three-quarter view facing left, upright and calm, one palm raised outward toward the king, his other arm resting on the neck of {shabala} beside him. At his feet at the left, two small separate chalk vignettes set aside: a herd of cows and a heap of silver coins. Two figures and two small vignettes; open board around the raised palm. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "shot": "MS",
+      "angle": "low",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ashram",
+      "transition": "cut",
+      "seed": 29006
+    },
+    {
+      "narration": "My offerings, my sacred fire, my rites, my livelihood: all rest on her.",
+      "keywords": [
+        "fire,",
+        "livelihood:"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "On her rests everything. {vasishtha} sits at the left in three-quarter view facing right beside a small sacred fire, pouring ghee into it from a long wooden ladle. Behind him at the right, {shabala} stands in three-quarter view facing left, milk flowing from her into a clay pot below. Two figures, the fire and the pot; open board around the ladle and the pot. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "fire"
+        }
+      ],
+      "melody": "calm",
+      "shot": "MS",
+      "angle": "eye",
+      "move": "push",
+      "accent": "ashram",
+      "transition": "dust",
+      "seed": 29007
+    },
+    {
+      "narration": "Hotter still, he offered fourteen thousand elephants, eight hundred gold chariots, ten million cows.",
+      "keywords": [
+        "elephants,",
+        "chariots,"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "The bigger offer. {vishvamitra_king} stands at the centre in three-quarter view facing right, both arms flung wide, crown high, brows drawn. Behind him, three separate chalk vignettes with open board between them: at the upper left a row of elephants with golden neck ornaments, at the upper right a golden chariot drawn by four white horses, across the bottom a sea of tiny cows beside heaps of gold. One figure and three vignettes. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "rumble"
+        },
+        {
+          "name": "army"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "shot": "WS",
+      "angle": "low",
+      "move": "pull",
+      "accent": "ayodhya",
+      "transition": "cut",
+      "seed": 29008
+    },
+    {
+      "narration": "Never, said the sage: she alone is my jewel, my wealth, my everything, my life.",
+      "keywords": [
+        "everything,",
+        "life."
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.53.23, vulgate).",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "एतदेव हि मे रत्नम्",
+        "एतदेव हि मे धनम्।",
+        "एतदेव हि सर्वस्वम्",
+        "एतदेव हि जीवितम्॥"
+      ],
+      "source": "Valmiki Ramayana 1.53.23 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "seed": 29009
+    },
+    {
+      "narration": "Why say more? I will not give her. What was Shabala to Vasishtha?",
+      "tts": "Why say more? I will not give her. What was Shabalaa to Vasishtha?",
+      "keywords": [
+        "give",
+        "Vasishtha?"
+      ],
+      "emphasis": "What was Shabala to Vasishtha?",
+      "pause": 0.18,
+      "visual": "The opening composition returns. The same hermitage framing as the opening frame: {vasishtha_ashram}, the small sacred fire at the lower centre. At the centre, {shabala} stands glowing. At the right, {vasishtha} stands in three-quarter view facing left, one arm around Shabala's neck, upright and firm. At the left, {vishvamitra_king} stands in three-quarter view facing right, arms down, fists closed at his sides, jaw set. Far behind him on the horizon, the same vast herd of tiny chalk cows. Three figures and one distant herd; open board around every figure. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "swell": true,
+      "shot": "WS",
+      "angle": "eye",
+      "move": "pull",
+      "accent": "ashram",
+      "transition": "erase",
+      "overlay": [
+        "godrays"
+      ],
+      "seed": 29010
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 6,
+    "devanagari": "",
+    "title": "NOT FOR SALE",
+    "series": "The Epic in Chalk",
+    "episode": "Episode 27",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.53.1–4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "so told by Vasishtha, Shabala the wish-yielder (कामधुक्) produced for each whatever he desired: sugarcane, honey, parched grain, maireya and fine liquors (मैरेयांश्च वरासवान्), costly drinks, foods of every kind, mountains of hot rice (राशयः पर्वतोपमाः), sauces, streams of curd (दधिकुल्याः), thousands of full dishes"
+    },
+    {
+      "ref": "VR 1.53.5–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vishvamitra's whole army was well satisfied; the king with the best of his inner apartments, Brahmins, priest, ministers, counsellors and servants was honoured and, overjoyed, spoke to Vasishtha"
+    },
+    {
+      "ref": "VR 1.53.8–10",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "I am honoured by you; let Shabala be given to me for a hundred thousand cows (गवां शतसहस्रेण); she is a jewel and the king takes jewels (रत्नहारी च पार्थिवः); so give her to me, by dharma she is mine (ममैषा धर्मतो)"
+    },
+    {
+      "ref": "VR 1.53.10–16",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vasishtha replied: not for a hundred thousand, not for hundreds of crores of cows (कोटिशतैर्गवाम्), nor heaps of silver will I give Shabala; she is ever mine, like fame to the self-possessed; on her depend offerings to gods and ancestors (हव्यं च कव्यं च), my livelihood (प्राणयात्रा), agnihotra, bali, homa, svaha and vashat, the branches of learning; in truth she is my everything; for many reasons I will not give her"
+    },
+    {
+      "ref": "VR 1.53.16–21",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "far more vehemently (संरब्धतरमत्यर्थं) Vishvamitra offered fourteen thousand elephants with golden girths, necklets and goads; eight hundred golden chariots with four white horses each and bells; horses of fine breed (सहस्रमेकं दश च); a crore of cows (गवां कोटिं); gems and gold as much as you wish; let Shabala be given to me"
+    },
+    {
+      "ref": "VR 1.53.22–25",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "Vasishtha said he would not give Shabala in any way (कथंचन): she alone is my jewel, my wealth, my everything, my life (verse card 1.53.23); the new- and full-moon rites, sacrifices with gifts and all my rites are rooted in her; why say more, I will not give the wish-yielder (कामदोहिनीम्); end of sarga 53 (25 verses)"
+    },
+    {
+      "ref": "VR 1.54",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for the Next card only: the refused king's response begins sarga 54; not narrated"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५३&action=raw",
+    "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga53/balasans53.htm",
+    "https://heritage.iitk.ac.in/VRAM/1.53.23"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Supplemental/ChalkboardSE.ttc",
+    "caption_font_index": 2,
+    "caption_size": 76,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "What was Shabala to Vasishtha?",
+  "next_card": "Next: The King's Answer",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "directional",
+      "n": 71,
+      "finding": "F24",
+      "how": "Partly applied. Insights generated 2026-12-15T00:07:38+0530 (last_snapshot_age_h 4.0, stale false). Stakes in the first sentence (A king offered ten million cows for one.): a king bidding ten million cows for one cow. The first reveal (Shabala's feast, paying off Ep26's card, 1.53.1–3) lands in scene 2 from about 3 s, and the king's demand (1.53.8–9) by about 15 s; the turn (Vasishtha's first refusal, 1.53.11–12) starts at about 23–25 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default and sarga 53 carries the feast, two offers and two refusals. Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "directional",
+      "n": 71,
+      "finding": "F38",
+      "how": "Applied. The last spoken line is a share prompt (What was Shabala to Vasishtha?) with a real answer spoken in scene 9 (his jewel, wealth, everything, life; एतदेव हि सर्वस्वम्, 1.53.23); it is also the scene-10 on-screen title. Compare shares/reach with Ep26 (name question)."
+    },
+    {
+      "action": "A3",
+      "tier": "directional",
+      "n": 70,
+      "finding": "F69",
+      "how": "Same treatment as A1 (YouTube 3–6 d evidence): stakes in line one, first reveal in scene 2 from about 3 s, 45–55 s shape kept under the approved rule."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F26",
+      "how": "Applied. Hook (A king offered ten million cows for one.) is a single short native line, under 3.0 s by lint, written in this language, not translated. Frame 0 shows the king reaching for Shabala with a vast herd behind him and the sage's hand on her neck, readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A5",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F71",
+      "how": "Duplicate of A4 on YouTube evidence; covered by the same hook treatment."
+    }
+  ],
+  "estimated_seconds": 54.14
+}

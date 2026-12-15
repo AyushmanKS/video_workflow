@@ -1,0 +1,85 @@
+{
+  "id": "C0029",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 27,
+  "topic": "Shabala's Feast: Shabala, the speckled wish-fulfilling cow, pours out a feast of every taste for Vishvamitra's whole army; amazed, King Vishvamitra asks Vasishtha for Shabala in exchange for a hundred thousand cows and more; Vasishtha refuses, for Shabala is his everything (Valmiki Ramayana 1.53)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-15T00:20:53+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-15T00:20:53+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-15T00:20:53+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-15T00:20:53+0530"
+    },
+    "gate:script": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-15T08:48:32+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "ec3b3b0c750efeddf703320483c83e7610c0f257d46b603226ca22fc3c5b56cd",
+          "file": "content/C0029/en/script.json"
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-15T08:48:32+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "140b614488716a1c58a0514bf940849f228a17c8f712aa66e8a3a16c42d08b8c",
+          "file": "content/C0029/hi/script.json"
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-15T08:48:32+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "0f99c3c91cdf8a51e694a37328332ddda25c0894264eb999d6f336fdc58d32d4",
+          "file": "content/C0029/te/script.json"
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-15T08:48:32+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "9612286f09c52b20750b52873c36de0973802d4e10150e3f516fd3449159ae67",
+          "file": "content/C0029/mr/script.json"
+        }
+      },
+      "history": [],
+      "at": "2026-12-15T08:48:32+0530",
+      "note": ""
+    }
+  }
+}
