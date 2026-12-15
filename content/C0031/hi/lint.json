@@ -1,0 +1,28 @@
+{
+  "language": "hi",
+  "verdict": "pass",
+  "estimate": {
+    "rate": 2.639,
+    "letter_rate": 6.114,
+    "basis": "letters",
+    "scene_seconds": [
+      2.13,
+      5.4,
+      5.4,
+      5.23,
+      5.4,
+      4.74,
+      5.4,
+      5.72,
+      4.58,
+      5.89
+    ],
+    "pauses": 2.56,
+    "total": 53.6,
+    "words": 118
+  },
+  "rate_source": "calibrated 2026-11-16 from 5 renders",
+  "findings": [],
+  "at": "2026-12-15T13:06:31+0530",
+  "script_sha256": "57139eaa197df6a7969ea1d58e45ad97ca46c7b1d90b7357c89c7e0e87cff49c"
+}

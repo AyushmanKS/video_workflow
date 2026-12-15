@@ -1,0 +1,117 @@
+[
+ {
+  "text": "Shabala bellowed. The king's army fell.",
+  "type": "contradiction / in medias res (1.54.18–19a)",
+  "spoken_s": 2.57,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 30,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Pays off Ep28's 'Create' and the card 'Shabala's Army' at once: one sound from a hermitage cow and a king's army goes down (हुंभारवोत्सृष्टाः… नाशयन्ति बलं सर्वं, 1.54.18–19a). Stakes and reversal in the first sentence; Ep28's viewers know Shabala's name. Frame 0 shows the bellow, warriors streaming out and the royal army toppling, readable muted. hookscore.py (English-only, 2026-12-15): 30/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15",
+  "hook_to_payoff": "Opens the main loop (her bellow felled the king's army: will the king strike back, and who wins?). Scene 2 gives the first reveal by about 8 s (Pahlavas by the hundreds destroy his army as he watches, 1.54.18–19a); scene 3 the king slays them (1.54.19b–20a); scene 4 the second wave, Shakas mixed with Yavanas (1.54.20b–22); scene 5 they burn his army, his astras scatter them (1.54.22b–23); scene 6 the turn, Vasishtha: create by yoga (1.55.1); scenes 7–8 armies from her roar, udder, womb, rear and pores (verse card 1.55.2; 1.55.3); scene 9 closes the loop at about 85% (his whole army destroyed in an instant, 1.55.4); scene 10 opens the next question (a hundred of his sons charge Vasishtha, 1.55.5–6a). The sage's humkara (1.55.6b–7) is not told and not counted as the payoff."
+ },
+ {
+  "text": "A cow's bellow became an army.",
+  "type": "forbidden detail (1.54.18)",
+  "spoken_s": 1.91,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 27,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Strong image, but no name and no opponent, so the stake is weaker. hookscore.py: 30/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "One cow against a king's whole army.",
+  "type": "contrast (1.54.18–19)",
+  "spoken_s": 2.33,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Clear contest, but it states a set-up instead of an event. hookscore.py: 31/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "She bellowed, and warriors poured out.",
+  "type": "in medias res (1.54.18)",
+  "spoken_s": 2.57,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Vivid but 'she' is unanchored for a new viewer. hookscore.py: 30/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "Who wins: a king's army, or one cow?",
+  "type": "question (1.54.18–1.55.4)",
+  "spoken_s": 2.08,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 24,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Generic question and it gives away the shape of the payoff. hookscore.py: 34/100 WEAK (its winner, overridden by the rubric).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "From her pores came warriors.",
+  "type": "forbidden detail (1.55.3)",
+  "spoken_s": 1.99,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 3,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Striking, but spends the turn at frame 0 and needs context. hookscore.py: 28/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ }
+]

@@ -1,0 +1,35 @@
+{
+  "id": "C0031",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 29,
+  "topic": "Shabala's Army: at Vasishtha's command Shabala bellows and creates armies of Pahlavas, Shakas and Yavanas who fight King Vishvamitra's host; the king destroys them and she brings forth more (Valmiki Ramayana 1.54.17-end)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-15T13:04:28+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-15T13:04:28+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-15T13:04:28+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-15T13:04:28+0530"
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "title": "शबला की सेना: वसिष्ठ और विश्वामित्र का युद्ध | रामायण भाग 29",
+  "topic": "Sarga 54.18–23 and 55.1–6a: at Vasishtha's command Shabala bellows and Pahlavas spring forth by the hundreds, destroying Vishvamitra's army as he watches; enraged, he slays them; she creates Shakas mixed with Yavanas, gold-clad with long swords, who burn his army like fire; his astras throw them into confusion; Vasishtha urges her to create by yoga: from her humkara Kambojas bright as the sun, from her udder armed warriors, from her womb Yavanas, from her rear Shakas, from her pores Mlecchas, Haritas and Kiratas; in an instant they destroy his whole army; a hundred of Vishvamitra's sons charge at Vasishtha (Valmiki Ramayana 1.54.18–1.55.6a; the sage's humkara 1.55.6b–7 is not told; the Next card points at it)",
+  "style": "chalk",
+  "language": "hi",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy; same numbers for 1.54.18–23 and 1.55.1–8) and heritage.iitk.ac.in (numbers sarga 54 one lower here and splits verses differently; sarga 55 numbers match)",
+  "scenes": [
+    {
+      "narration": "शबला रंभाई, राजा की सेना ढही।",
+      "keywords": [
+        "शबला",
+        "सेना"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Frame 0, the composition-loop anchor. {vasishtha_ashram}. At the centre {shabala} in three-quarter view facing left, head thrown up, mouth open in a mighty bellow, bright chalk sound-rings bursting from her; out of those rings a stream of small generic ancient warriors with round shields pours leftward, each separate with open board around them. At the left, the faint lines of the royal army toppling, banners falling, {vishvamitra_king} small on a chariot behind them, facing right. At the right, {vasishtha} stands in three-quarter view facing left, palm raised, clear of the cottage. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "army"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "seed": 31001
+    },
+    {
+      "narration": "उस रंभाहट से सैकड़ों पह्लव निकले, और राजा के देखते-देखते सेना मिटा दी।",
+      "keywords": [
+        "सैकड़ों",
+        "पह्लव"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Warriors from her bellow, first reveal and thumbnail candidate. {shabala} at the right in profile facing left, head up, bellowing; the chalk sound-rings in front of her glow, and from them a few rows of generic ancient warriors with tall shields and spears leap out and charge leftward into the royal host, whose soldiers and horses tumble backward with open board between them. Warriors wear plain simple armour and turbans or helmets, drawn as a generic ancient Indian fighting force. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "army"
+        }
+      ],
+      "melody": "rise",
+      "seed": 31002
+    },
+    {
+      "narration": "क्रोध से आँखें फाड़कर राजा ने तरह-तरह के शस्त्रों से उन्हें मार गिराया।",
+      "keywords": [
+        "क्रोध",
+        "शस्त्रों"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The king's fury. {vishvamitra_king} alone at the centre on his chariot in three-quarter view facing right, eyes wide with anger, bow drawn, long chalk streaks of arrows and thrown weapons flying right through open board; at the far right, a few generic shielded warriors falling back and fading into chalk dust. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "arrow"
+        }
+      ],
+      "melody": "rise",
+      "seed": 31003
+    },
+    {
+      "narration": "फिर उसने यवनों संग भयंकर शक रचे: सुनहरे वस्त्र, लंबी तलवारें।",
+      "keywords": [
+        "शक",
+        "तलवारें।"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "A second wave. Rows of generic ancient warriors in long flowing garments shaded in warm gold chalk, holding long swords and broad spears, stand across the board like a golden field, each figure separate; {shabala} small and softly glowing at the top right behind them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "army"
+        }
+      ],
+      "melody": "rise",
+      "seed": 31004
+    },
+    {
+      "narration": "धधकती आग-से उन्होंने सेना जला डाली; फिर राजा के अस्त्रों से वे बिखर गए।",
+      "keywords": [
+        "आग-से",
+        "अस्त्रों"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "Fire and astras. At the left, the royal army's chariots and tents burning in tall chalk flames with open board around them as the golden warriors sweep through; from the right edge, bright streaks of divine weapons loosed by {vishvamitra_king} strike the golden warriors, who scatter in confusion. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "fire"
+        },
+        {
+          "name": "whoosh"
+        }
+      ],
+      "melody": "rise",
+      "seed": 31005
+    },
+    {
+      "narration": "उन्हें व्याकुल देख वसिष्ठ बोले: कामधेनु, योगबल से सृष्टि करो।",
+      "keywords": [
+        "वसिष्ठ",
+        "योगबल"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The sage's word. {vasishtha} at the left in three-quarter view facing right, calm, one palm raised toward {shabala}, who stands at the right, head lifted, a soft chalk radiance beginning to gather around her. Plain open board between them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "seed": 31006
+    },
+    {
+      "narration": "उसकी हुंकार से सूर्य-से तेजस्वी कंबोज जन्मे, थनों से शस्त्रधारी योद्धा।",
+      "keywords": [
+        "हुंकार",
+        "कंबोज"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.55.2, vulgate).",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "तस्या हुंकारतो जाताः",
+        "काम्बोजा रविसंनिभाः।",
+        "ऊधसश्चाथ सम्भूता",
+        "बर्बराः शस्त्रपाणयः॥"
+      ],
+      "source": "Valmiki Ramayana 1.55.2 (vulgate)",
+      "edition": "vulgate (sa.wikisource)",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "seed": 31007
+    },
+    {
+      "narration": "गर्भ-स्थान से यवन, पिछले भाग से शक, रोमकूपों से म्लेच्छ, हारीत और किरात।",
+      "keywords": [
+        "यवन,",
+        "रोमकूपों"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Armies rise from her glow. {shabala} at the centre in side view facing left, head lifted, wrapped in a bright chalk aura; from the aura around her, streams of light rise and take the shape of many small generic ancient warriors with different banners, bows and spears, spreading outward like sparks. The warriors gather out of the shining halo of light around her, which stays smooth and bright. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "seed": 31008
+    },
+    {
+      "narration": "पल भर में उन्होंने राजा की पूरी सेना मिटा दी: पैदल, हाथी, घोड़े, रथ।",
+      "keywords": [
+        "पल",
+        "सेना"
+      ],
+      "emphasis": "राजा की सेना मिटी",
+      "pause": 0.4,
+      "visual": "The army falls. A wide view: generic ancient warriors with banners sweep across the board in a chalk wave from right to left, overrunning the royal host; a few elephants, horses and chariots of the king tumble, each drawn separate with dust lines and open board around them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "army"
+        },
+        {
+          "name": "rocks"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "seed": 31009
+    },
+    {
+      "narration": "सौ राजपुत्र शस्त्र लेकर वसिष्ठ पर टूट पड़े। पहली रंभाहट से कौन निकले?",
+      "keywords": [
+        "सौ",
+        "निकले?"
+      ],
+      "emphasis": "पहली रंभाहट से कौन निकले?",
+      "pause": 0.18,
+      "visual": "The opening composition returns. Same framing as frame 0 in {vasishtha_ashram}: {shabala} at the centre facing left, glowing; {vasishtha} at the right in three-quarter view facing left, standing firm, palm raised; from the left a short line of generic young princes in crowns and armour, weapons raised, charging toward the sage, weapons still lifted. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "army"
+        },
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "seed": 31010
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 2,
+    "devanagari": "",
+    "title": "शबला की सेना",
+    "series": "The Epic in Chalk",
+    "episode": "भाग 29",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.54.18–19a",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "hearing his word, Surabhi (सुरभिः) created; from her bellow (हुंभारव) Pahlavas sprang by the hundreds and destroyed Vishvamitra's whole army as he watched (नाशयन्ति बलं सर्वं विश्वामित्रस्य पश्यतः); IITK reads पप्लवाः"
+    },
+    {
+      "ref": "VR 1.54.19b–20a",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "the king, utterly enraged, eyes wide with anger (क्रोधविस्फारितेक्षणः), destroyed the Pahlavas with weapons high and low (शस्त्रैरुच्चावचैः); IITK adds a half-line: seeing his army broken, Kaushika came on in his chariot"
+    },
+    {
+      "ref": "VR 1.54.20b–23a",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "seeing the Pahlavas crushed by the hundreds, she again created fierce Shakas mixed with Yavanas (शकान् यवनमिश्रितान्); the earth was covered with them: mighty, splendid like golden lotus filaments, bearing sharp (vr.net/IITK long) swords and pattishas, clad in gold-coloured garments; like blazing fires they burned that whole army (निर्दग्धं तद्बलं सर्वं प्रदीप्तैरिव पावकैः)"
+    },
+    {
+      "ref": "VR 1.54.23b–c",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "then the mighty Vishvamitra released his astras (अस्त्राणि… मुमोच); by them Yavanas, Kambojas and Barbaras were thrown into confusion (आकुलीकृताः)"
+    },
+    {
+      "ref": "VR 1.55.1",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "seeing them confused, bewildered by Vishvamitra's astras, Vasishtha urged: wish-giver (कामधुक्), create by yoga (सृज योगतः)"
+    },
+    {
+      "ref": "VR 1.55.2–3",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "from her humkara (हुंकारतो; IITK हुम्भारवात्) were born Kambojas, bright as the sun; from her udder (ऊधसः) Barbaras (vr.net and IITK: Pahlavas), weapons in hand; from the region of her womb (योनिदेशात्) Yavanas; from the region of her dung (शकृद्देशात्) Shakas; from her pores (रोमकूपेषु) Mlecchas, Haritas and Kiratas (verse card 1.55.2)"
+    },
+    {
+      "ref": "VR 1.55.4",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "by them Vishvamitra's whole army was destroyed in that instant, with foot soldiers, elephants, horses and chariots (सपदातिगजं साश्वं सरथं)"
+    },
+    {
+      "ref": "VR 1.55.5–6a",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "seeing the army destroyed by the great Vasishtha, a hundred of Vishvamitra's sons (विश्वामित्रसुतानां… शतं) with weapons of many kinds rushed in fury at Vasishtha, best of those who chant (अभ्यधावत् सुसंक्रुद्धं वसिष्ठं जपतां वरम्); the story stops here"
+    },
+    {
+      "ref": "VR 1.55.6b–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for the Next card only: with his humkara alone the great sage burned them all; they were reduced to ash in a moment; not narrated"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५४&action=raw (fetched 2026-12-15)",
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५५&action=raw (fetched 2026-12-15)",
+    "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga54/balasans54.htm (fetched 2026-12-15)",
+    "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga55/balasans55.htm (fetched 2026-12-15)",
+    "https://heritage.iitk.ac.in/VRAM/1.55.2 (fetched 2026-12-15)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/Kohinoor.ttc",
+    "caption_font_index": 2,
+    "caption_size": 80,
+    "caption_max_chars": 24
+  },
+  "loop": "composition",
+  "engagement_question": "पहली रंभाहट से कौन निकले?",
+  "next_card": "आगे: सौ पुत्र",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "directional",
+      "n": 75,
+      "finding": "F10",
+      "how": "Partly applied. Insights generated 2026-12-15T12:53:16+0530 (last_snapshot_age_h 1.3, stale false). Stakes in the first sentence (शबला रंभाई, राजा की सेना ढही।): her bellow brings down the king's army. The first reveal (Pahlavas spring from her bellow and destroy his whole army as he watches, 1.54.18–19a) is spoken in scene 2, ending at about 8 s; the turn (Vasishtha's 'create by yoga' and the verse card 1.55.2) starts at about 24–26 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default and 1.54.18–1.55.6a carries three waves of battle and the sons' charge. Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "directional",
+      "n": 75,
+      "finding": "F24",
+      "how": "Applied. The last spoken line is a share prompt (पहली रंभाहट से कौन निकले?) with a real answer spoken in scene 2 (the Pahlavas, पह्लवाः शतशो, 1.54.18) that a viewer can check on a rewatch; it is also the scene-10 on-screen title. Compare shares/reach with Ep28 (concept question)."
+    },
+    {
+      "action": "A3",
+      "tier": "directional",
+      "n": 70,
+      "finding": "F53",
+      "how": "Same treatment as A1 (YouTube 3–6 d evidence): stakes in line one, first reveal in scene 2 by about 8 s, 45–55 s shape kept under the approved rule."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F12",
+      "how": "Applied. Hook (शबला रंभाई, राजा की सेना ढही।) is two short native clauses, under 3.0 s by lint, written in this language, not translated. Frame 0 shows Shabala bellowing with warriors streaming out of the sound and the king's army toppling, readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A5",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F55",
+      "how": "Duplicate of A4 on YouTube evidence; covered by the same hook treatment."
+    }
+  ],
+  "estimated_seconds": 54.09
+}
