@@ -1,6 +1,6 @@
 # విశ్వామిత్రుడు, శబల: ఒక్క ఆవుకు కోటి ఆవులు | రామాయణం భాగం 27
 
-- Language: te (Telugu) · scenes: 10 · lint estimate **52.39 s** (basis letters; target 45–55 s by the 2026-11-26 rule, hard limit < 60 s) · lint verdict: pass
+- Language: te (Telugu) · scenes: 10 · lint estimate **45.31 s** (basis letters; target 45–55 s by the 2026-11-26 rule, hard limit < 60 s) · lint verdict: pass (after the 2026-12-15 trim)
 - Edition: vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy) and heritage.iitk.ac.in (which divides 1.53.10–19 half a verse later). No Critical Edition or Goldman check; no `[CE]` locators.
 - Beat: Bala Kanda sarga 53 complete (VR 1.53.1–25, vulgate; 25 verses): Shabala's feast for the whole army, the king's demand (a hundred thousand cows; a jewel belongs to the king), Vasishtha's refusal, the king's bigger offer (fourteen thousand elephants, eight hundred golden chariots, a crore of cows, gold), and the absolute refusal: she is my jewel, my wealth, my everything, my life.
 - Fidelity (owner standing instruction, no softening, nothing invented): every narrated line is Valmiki's sarga 53, including the wine (मैरेय, 1.53.2) and the king's claim 'by right she is mine' (ममैषा धर्मतो, 1.53.10). Speech is framed or reported, no quotation marks, so no `quote_src` is needed. The seizure (1.54) is not told.
@@ -32,13 +32,13 @@ Hook to payoff: Opens the main loop (will Vasishtha sell Shabala, and at what pr
 ## Narration
 
 1. ఒక్క ఆవుకు కోటి ఆవుల వెల!
-2. ముందు విందు: శబల చెరకు, తేనె, మద్యం, అన్నపు కొండలు, పెరుగు కాలువలు కురిపించింది.
-3. సైన్యమంతా కడుపారా తిన్నది; రాజు, రాణివాసం, పురోహితులు, మంత్రులూ.
+2. ముందు విందు: శబల అన్నపు కొండలూ పెరుగు కాలువలూ కురిపించింది.
+3. సైన్యమంతా కడుపారా తిన్నది, రాజూ మంత్రులూ కూడా.
 4. విశ్వామిత్రుడు ఆనందంగా అన్నాడు: లక్ష ఆవులిస్తాను, శబలను నాకివ్వండి.
 5. ఇది రత్నం, రత్నాలు రాజువే; ధర్మంగా ఇది నాదే.
-6. వసిష్ఠుడు అన్నాడు: లక్ష ఆవులకూ, వంద కోట్లకూ, వెండి రాశులకూ ఇవ్వను.
-7. నా హవ్యకవ్యాలు, అగ్నిహోత్రం, యజ్ఞాలు, జీవనం, అన్నీ దీనిమీదే.
-8. రాజు ఆవేశంగా వెల పెంచాడు: పద్నాలుగు వేల ఏనుగులు, ఎనిమిది వందల బంగారు రథాలు, కోటి ఆవులు.
+6. వసిష్ఠుడు అన్నాడు: వంద కోట్ల ఆవులకూ వెండి రాశులకూ ఇవ్వను.
+7. నా అగ్నిహోత్రం, నా జీవనం, అన్నీ దీనిమీదే.
+8. రాజు ఆవేశంగా వెల పెంచాడు: పద్నాలుగు వేల ఏనుగులూ కోటి ఆవులూ.
 9. ఇవ్వను, అన్నాడు ముని; ఇదే నా రత్నం, నా ధనం, నా సర్వస్వం, నా ప్రాణం.
 10. మాటలెందుకు? ఈ కామదోహిని శబలను ఇవ్వను. వసిష్ఠుడికి శబల ఏమిటి?
 
@@ -47,13 +47,13 @@ Hook to payoff: Opens the main loop (will Vasishtha sell Shabala, and at what pr
 | # | Beat | Start s | Spoken s | Pause | Narration | Visual direction | Locator |
 |---|---|---:|---:|---:|---|---|---|
 | 1 | H1+H2 hook | 0.3 | 2.19 | 0.18 | ఒక్క ఆవుకు కోటి ఆవుల వెల! | Frame 0: Shabala glowing at the centre of the hermitage; the king at the left reaching for her, a vast herd of tiny cows behind him; Vasishtha at the right, hand on her neck | VR 1.53.20 (vulgate) |
-| 2 | C reveal: the feast | 2.7 | 5.74 | 0.18 | ముందు విందు: శబల చెరకు, తేనె, మద్యం, అన్నపు కొండలు, పెరుగు కాలువలు కురిపించింది. | Shabala glowing amid separate heaps: a steaming mountain of rice, sugarcane and honey pots, a wine jar, a winding stream of curd | VR 1.53.1–3 (vulgate) |
-| 3 | C feasted | 8.6 | 4.72 | 0.18 | సైన్యమంతా కడుపారా తిన్నది; రాజు, రాణివాసం, పురోహితులు, మంత్రులూ. | The king, a queen, a priest and a minister eating from leaf plates; a faint row of seated soldiers behind | VR 1.53.5–7 (vulgate) |
+| 2 | C reveal: the feast | 2.7 | 5.74 | 0.18 | ముందు విందు: శబల అన్నపు కొండలూ పెరుగు కాలువలూ కురిపించింది. | Shabala glowing amid separate heaps: a steaming mountain of rice, sugarcane and honey pots, a wine jar, a winding stream of curd | VR 1.53.1–3 (vulgate) |
+| 3 | C feasted | 8.6 | 4.72 | 0.18 | సైన్యమంతా కడుపారా తిన్నది, రాజూ మంత్రులూ కూడా. | The king, a queen, a priest and a minister eating from leaf plates; a faint row of seated soldiers behind | VR 1.53.5–7 (vulgate) |
 | 4 | E the request | 13.5 | 5.57 | 0.18 | విశ్వామిత్రుడు ఆనందంగా అన్నాడు: లక్ష ఆవులిస్తాను, శబలను నాకివ్వండి. | The king leans in, palm held out toward Shabala; small herd vignette above his palm; the sage partly visible behind her | VR 1.53.7–9 (vulgate) |
 | 5 | E the claim | 19.2 | 3.37 | 0.5 | ఇది రత్నం, రత్నాలు రాజువే; ధర్మంగా ఇది నాదే. | Close: the king, hand on chest, pointing at Shabala; a bright chalk jewel above her | VR 1.53.9–10 (vulgate) |
-| 6 | T first refusal | 23.1 | 5.40 | 0.18 | వసిష్ఠుడు అన్నాడు: లక్ష ఆవులకూ, వంద కోట్లకూ, వెండి రాశులకూ ఇవ్వను. | Vasishtha upright, palm raised outward, arm on Shabala's neck; a herd and a silver heap set aside at his feet | VR 1.53.10–12 (vulgate) |
-| 7 | T her worth | 28.7 | 4.72 | 0.18 | నా హవ్యకవ్యాలు, అగ్నిహోత్రం, యజ్ఞాలు, జీవనం, అన్నీ దీనిమీదే. | Vasishtha pouring ghee into the sacred fire; Shabala behind him, milk flowing into a clay pot | VR 1.53.13–15, 24 (vulgate) |
-| 8 | E2 the bigger offer | 33.6 | 6.75 | 0.5 | రాజు ఆవేశంగా వెల పెంచాడు: పద్నాలుగు వేల ఏనుగులు, ఎనిమిది వందల బంగారు రథాలు, కోటి ఆవులు. | The king, arms flung wide; vignettes: elephants with gold ornaments, a golden chariot with four white horses, a sea of cows beside gold | VR 1.53.16–21 (vulgate) |
+| 6 | T first refusal | 23.1 | 5.40 | 0.18 | వసిష్ఠుడు అన్నాడు: వంద కోట్ల ఆవులకూ వెండి రాశులకూ ఇవ్వను. | Vasishtha upright, palm raised outward, arm on Shabala's neck; a herd and a silver heap set aside at his feet | VR 1.53.10–12 (vulgate) |
+| 7 | T her worth | 28.7 | 4.72 | 0.18 | నా అగ్నిహోత్రం, నా జీవనం, అన్నీ దీనిమీదే. | Vasishtha pouring ghee into the sacred fire; Shabala behind him, milk flowing into a clay pot | VR 1.53.13–15, 24 (vulgate) |
+| 8 | E2 the bigger offer | 33.6 | 6.75 | 0.5 | రాజు ఆవేశంగా వెల పెంచాడు: పద్నాలుగు వేల ఏనుగులూ కోటి ఆవులూ. | The king, arms flung wide; vignettes: elephants with gold ornaments, a golden chariot with four white horses, a sea of cows beside gold | VR 1.53.16–21 (vulgate) |
 | 9 | P payoff (verse card) | 40.8 | 4.89 | 0.4 | ఇవ్వను, అన్నాడు ముని; ఇదే నా రత్నం, నా ధనం, నా సర్వస్వం, నా ప్రాణం. | Verse card VR 1.53.23 (vulgate) | VR 1.53.22–23 (vulgate) |
 | 10 | N close + question + loop | 46.1 | 5.23 | 0.18 | మాటలెందుకు? ఈ కామదోహిని శబలను ఇవ్వను. వసిష్ఠుడికి శబల ఏమిటి? | Frame 0 framing returns: the sage's arm around Shabala; the king's arms down, fists closed; the herd on the horizon | VR 1.53.24–25 (vulgate) |
 
@@ -112,3 +112,10 @@ Source: `data/reports/latest_insights.json` (generated 2026-12-15T00:07:38+0530;
 - **A5** (anecdote, n=1; F71): Duplicate of A4 on YouTube evidence; covered by the same hook treatment.
 
 **applied_learnings:** A1 (directional, n=71; partly: stakes in line one, first reveal from about 3 s; 35 s shape not used, approved 45–55 s rule wins), A2 (directional, n=71; applied: closing share question answered in scene 9, 1.53.23), A3 (directional, n=70; same as A1), A4 (anecdote, n=1; applied: native one-line hook under 3.0 s), A5 (anecdote, n=1; duplicate of A4).
+
+## Trim for Maya pacing (2026-12-15, owner-approved; G1 to be re-recorded)
+
+- Why: Maya `maya2:Malini` read the G1 text much slower than the lint estimate; final te render exceeded the 60 s hard limit. Target render 53–55 s (scene clips ≤51.5 s).
+- New lint estimate 45.31 s (deliberately ~45 s because Maya runs 15–20% slower than the letter calibration for these texts). Scene count, visuals and seeds unchanged (visual parity holds); hook (scene 1), verse card VR 1.53.23 (scene 9) and the closing engagement question kept. The 'Spoken s' and 'Start s' columns above are from the G1 text and are now stale.
+- Dropped entirely (no number changed for anything still narrated): scene 2 sugarcane, honey and wine (1.53.2–3); scene 3 the queens and priests; scene 6 the hundred thousand cows (the hundreds of crores stay); scene 7 havya-kavya and yajna (agnihotra and livelihood stay); scene 8 the eight hundred golden chariots. All dropped items remain true to Valmiki and stay in this file's sources and accuracy notes; the shared images may still show them (sugarcane, wine jar, chariot), which matches the text even though the narration no longer names them.
+- Comma lists shortened (C0028 lesson): lists joined with 'and' instead of commas where possible.

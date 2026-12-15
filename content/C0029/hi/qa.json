@@ -1,0 +1,572 @@
+{
+  "video": "/Users/ayushman/Desktop/work/shorts-studio/content/C0029/hi/C0029-hi.mp4",
+  "kind": "automated",
+  "mp4_sha256": "c0540a4854f62fd5abbe103c3858631b85655da4685758920f0e6afa4ece9546",
+  "verdict": "fail",
+  "families": {
+    "story": {
+      "score": 91,
+      "pass": true,
+      "rejects": [],
+      "warns": [
+        "lint_hook"
+      ],
+      "checks": 11
+    },
+    "visual": {
+      "score": 33,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "chalk_density",
+        "safe_zones"
+      ],
+      "checks": 3
+    },
+    "audio": {
+      "score": 40,
+      "pass": false,
+      "rejects": [],
+      "warns": [
+        "narration_asr",
+        "speech_rate",
+        "music_under_speech"
+      ],
+      "checks": 4
+    },
+    "final": {
+      "score": 81,
+      "pass": false,
+      "rejects": [
+        "duration"
+      ],
+      "warns": [
+        "duration_target"
+      ],
+      "checks": 10
+    }
+  },
+  "checks": [
+    {
+      "name": "lint_duration",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "estimate_s": 52.06,
+        "basis": "letters"
+      }
+    },
+    {
+      "name": "lint_hook",
+      "family": "story",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "hook scene spoken 2.5 s > 2.2 s"
+      ],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_count",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_scene_length",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_keywords",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_digits",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_quote_src",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_sources",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_edition",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_silences",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "lint_visual_parity",
+      "family": "story",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {}
+    },
+    {
+      "name": "format",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "video": "h264",
+        "audio": "aac",
+        "fps": 30.0,
+        "seconds": 61.77
+      }
+    },
+    {
+      "name": "duration",
+      "family": "final",
+      "class": "reject",
+      "ok": false,
+      "issues": [
+        "duration 61.77 s ≥ 60.0 s"
+      ],
+      "data": {
+        "seconds": 61.77
+      }
+    },
+    {
+      "name": "duration_target",
+      "family": "final",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "duration 61.77 s outside 35–55 s"
+      ],
+      "data": {
+        "seconds": 61.77
+      }
+    },
+    {
+      "name": "loudness",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "lufs": -13.9,
+        "true_peak_dbfs": -2.0,
+        "lra": 2.9
+      }
+    },
+    {
+      "name": "black_freeze",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "black": 0,
+        "freeze": 0
+      }
+    },
+    {
+      "name": "silence",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "gaps": 0
+      }
+    },
+    {
+      "name": "first_frame",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "t0.0": 0.3318,
+        "t0.5": 0.3302
+      },
+      "note": "style decision: warn only"
+    },
+    {
+      "name": "narration_asr",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 4: CER 0.188 length ratio 0.91 (warn) — listen and regenerate if mispronounced"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "cer": 0.067,
+            "length_ratio": 1.0,
+            "heard": "एक गाई के लिए करोड गायों की बोली."
+          },
+          {
+            "scene": 2,
+            "cer": 0.086,
+            "length_ratio": 1.0,
+            "heard": "पहले बोच शबला ने गन्ना, शहद, मदीरा, भात के पहार और दही की नदियां बहा दी."
+          },
+          {
+            "scene": 3,
+            "cer": 0.04,
+            "length_ratio": 1.0,
+            "heard": "पूरी सेना त्रप्तुई, राजा, रनिवास, पुरोहित और मंत्री भी."
+          },
+          {
+            "scene": 4,
+            "cer": 0.188,
+            "length_ratio": 0.91,
+            "heard": "प्रसंद विश्वा मित्र बोले, एक लाग गाएं ले लीजे, शबला मुझे दे दीजे."
+          },
+          {
+            "scene": 5,
+            "cer": 0.107,
+            "length_ratio": 0.96,
+            "heard": "ये गाएं रत्न है और रत्न राजा के होते हैं धर्म में से ये मेरी है"
+          },
+          {
+            "scene": 6,
+            "cer": 0.074,
+            "length_ratio": 1.0,
+            "heard": "वसिष्ट बोले, ना लाख गायों में, ना सो करोड में, ना चांदी के धेरों में दूँगा."
+          },
+          {
+            "scene": 7,
+            "cer": 0.034,
+            "length_ratio": 1.0,
+            "heard": "इसी पर टिके हैं मेरे हव्यकव्य, अगनी होत्र, यज्य, मेरी जीविका."
+          },
+          {
+            "scene": 8,
+            "cer": 0.057,
+            "length_ratio": 1.0,
+            "heard": "आवेश में राजा ने बोली बढ़ाई 14,000 हाथी 800 सोने के रत एक करोड गाई"
+          },
+          {
+            "scene": 9,
+            "cer": 0.061,
+            "length_ratio": 1.0,
+            "heard": "कभी नहीं, रिशी बोले, यही मेरा रत्न, यही धन, यही सर्वस्व, यही मेरा जीवन."
+          },
+          {
+            "scene": 10,
+            "cer": 0.056,
+            "length_ratio": 0.97,
+            "heard": "बहुत कहने से क्या? ये काम दोहिनी शबला नहीं दूगा. वसिष्ट के लिए शबला क्या थी?"
+          }
+        ],
+        "transcripts": [
+          "render-time transcript (heard.json)"
+        ]
+      },
+      "note": "digits vs number-words and Whisper spelling quirks inflate CER; review flagged scenes by ear"
+    },
+    {
+      "name": "speech_rate",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 6: speech rate -31% vs hi reference"
+      ],
+      "data": {
+        "reference_letters_per_s": 6.114,
+        "scenes": [
+          {
+            "scene": 1,
+            "seconds": 3.2,
+            "letters_per_s": 4.69,
+            "deviation": -0.233
+          },
+          {
+            "scene": 2,
+            "seconds": 6.56,
+            "letters_per_s": 5.34,
+            "deviation": -0.127
+          },
+          {
+            "scene": 3,
+            "seconds": 5.2,
+            "letters_per_s": 4.81,
+            "deviation": -0.213
+          },
+          {
+            "scene": 4,
+            "seconds": 4.72,
+            "letters_per_s": 6.78,
+            "deviation": 0.109
+          },
+          {
+            "scene": 5,
+            "seconds": 5.52,
+            "letters_per_s": 5.07,
+            "deviation": -0.171
+          },
+          {
+            "scene": 6,
+            "seconds": 6.4,
+            "letters_per_s": 4.22,
+            "deviation": -0.31
+          },
+          {
+            "scene": 7,
+            "seconds": 5.52,
+            "letters_per_s": 5.25,
+            "deviation": -0.141
+          },
+          {
+            "scene": 8,
+            "seconds": 7.36,
+            "letters_per_s": 4.76,
+            "deviation": -0.221
+          },
+          {
+            "scene": 9,
+            "seconds": 7.04,
+            "letters_per_s": 4.69,
+            "deviation": -0.233
+          },
+          {
+            "scene": 10,
+            "seconds": 6.64,
+            "letters_per_s": 5.42,
+            "deviation": -0.114
+          }
+        ]
+      }
+    },
+    {
+      "name": "speaker_consistency",
+      "family": "audio",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "windows": 32,
+        "window_median": 0.691,
+        "window_min": 0.537,
+        "scene_min": 0.751,
+        "median_f0": 168,
+        "calibration": "2026-11-16: 2.5s windows — consistent voice min 0.61 / known-mixed median 0.46 (50% < 0.5); 1s clips are unreliable (same voice down to 0.57)"
+      }
+    },
+    {
+      "name": "music_under_speech",
+      "family": "audio",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "speech-band narration only 11.2 dB above the bed (target ≥12 dB)"
+      ],
+      "data": {
+        "median_db": 11.2,
+        "p10_db": 2.7,
+        "voice_gain": 3.508,
+        "frames": 116
+      }
+    },
+    {
+      "name": "captions",
+      "family": "final",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "groups": 52,
+        "timing": "timeline.json",
+        "engine_version": 3
+      }
+    },
+    {
+      "name": "caption_overflow",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "widest_px": 661,
+        "limit_px": 1020
+      }
+    },
+    {
+      "name": "glyph_coverage",
+      "family": "final",
+      "class": "reject",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "texts": 17,
+        "fontset": "mac"
+      }
+    },
+    {
+      "name": "text_artifacts",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {},
+      "skipped": true,
+      "note": "tesseract binary not installed (brew install tesseract, Apache-2.0); skipped"
+    },
+    {
+      "name": "near_duplicates",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "images": 10
+      }
+    },
+    {
+      "name": "chalk_density",
+      "family": "visual",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 1: chalk density 46.8% outside 3%–45%",
+        "scene 10: chalk density 45.7% outside 3%–45%"
+      ],
+      "data": {
+        "scenes": [
+          {
+            "scene": 1,
+            "density": 0.468,
+            "top": 0.067,
+            "bottom": 0.71
+          },
+          {
+            "scene": 2,
+            "density": 0.319,
+            "top": 0.149,
+            "bottom": 1.467
+          },
+          {
+            "scene": 3,
+            "density": 0.201,
+            "top": 0.092,
+            "bottom": 0.4
+          },
+          {
+            "scene": 4,
+            "density": 0.289,
+            "top": 0.041,
+            "bottom": 0.52
+          },
+          {
+            "scene": 5,
+            "density": 0.351,
+            "top": 0.041,
+            "bottom": 0.94
+          },
+          {
+            "scene": 6,
+            "density": 0.28,
+            "top": 0.032,
+            "bottom": 0.53
+          },
+          {
+            "scene": 7,
+            "density": 0.204,
+            "top": 0.04,
+            "bottom": 0.088
+          },
+          {
+            "scene": 8,
+            "density": 0.265,
+            "top": 0.046,
+            "bottom": 0.721
+          },
+          {
+            "scene": 9,
+            "density": 0.032,
+            "top": 0.0,
+            "bottom": 0.0
+          },
+          {
+            "scene": 10,
+            "density": 0.457,
+            "top": 0.038,
+            "bottom": 0.712
+          }
+        ]
+      }
+    },
+    {
+      "name": "safe_zones",
+      "family": "visual",
+      "class": "warn",
+      "ok": false,
+      "issues": [
+        "scene 2: stroke energy in the title zone (top 12%) 0.15 > p90 0.111"
+      ],
+      "data": {
+        "calibration": {
+          "top_p90": 0.111,
+          "bottom_p90": 1.519,
+          "n": 243
+        }
+      }
+    },
+    {
+      "name": "character_similarity",
+      "family": "visual",
+      "class": "warn",
+      "ok": true,
+      "issues": [],
+      "data": {
+        "model_present": false
+      },
+      "skipped": true,
+      "note": "DINOv2 similarity is a human flag only; model not present locally and not downloaded"
+    }
+  ],
+  "contact_sheet": "/Users/ayushman/Desktop/work/shorts-studio/content/C0029/hi/C0029-hi.qa.png",
+  "manual_review_required": [
+    "character consistency",
+    "visual defects / wrong illustrations",
+    "storytelling quality",
+    "native-speaker listen for non-English"
+  ],
+  "created_at": "2026-12-15T09:10:22+0530",
+  "id": 326
+}

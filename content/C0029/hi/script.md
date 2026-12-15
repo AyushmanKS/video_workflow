@@ -1,6 +1,6 @@
 # विश्वामित्र और शबला: एक गाय के लिए करोड़ गायें | रामायण भाग 27
 
-- Language: hi (Hindi) · scenes: 10 · lint estimate **52.06 s** (basis letters; target 45–55 s by the 2026-11-26 rule, hard limit < 60 s) · lint verdict: warn (hook scene spoken 2.5 s > 2.2 s)
+- Language: hi (Hindi) · scenes: 10 · lint estimate **45.03 s** (basis letters; target 45–55 s by the 2026-11-26 rule, hard limit < 60 s) · lint verdict: warn (hook scene spoken 2.5 s > 2.2 s) (after the 2026-12-15 trim)
 - Edition: vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy) and heritage.iitk.ac.in (which divides 1.53.10–19 half a verse later). No Critical Edition or Goldman check; no `[CE]` locators.
 - Beat: Bala Kanda sarga 53 complete (VR 1.53.1–25, vulgate; 25 verses): Shabala's feast for the whole army, the king's demand (a hundred thousand cows; a jewel belongs to the king), Vasishtha's refusal, the king's bigger offer (fourteen thousand elephants, eight hundred golden chariots, a crore of cows, gold), and the absolute refusal: she is my jewel, my wealth, my everything, my life.
 - Fidelity (owner standing instruction, no softening, nothing invented): every narrated line is Valmiki's sarga 53, including the wine (मैरेय, 1.53.2) and the king's claim 'by right she is mine' (ममैषा धर्मतो, 1.53.10). Speech is framed or reported, no quotation marks, so no `quote_src` is needed. The seizure (1.54) is not told.
@@ -31,30 +31,30 @@ Hook to payoff: Opens the main loop (will Vasishtha sell Shabala, and at what pr
 ## Narration
 
 1. एक गाय के लिए, करोड़ गायों की बोली!
-2. पहले भोज: शबला ने गन्ना, शहद, मदिरा, भात के पहाड़ और दही की नदियाँ बहा दीं।
-3. पूरी सेना तृप्त हुई; राजा, रनिवास, पुरोहित और मंत्री भी।
+2. पहले भोज हुआ: शबला ने भात के पहाड़ और दही की नदियाँ बहा दीं।
+3. पूरी सेना तृप्त हुई; राजा, पुरोहित और मंत्री भी।
 4. प्रसन्न विश्वामित्र बोले: एक लाख गायें ले लीजिए, शबला मुझे दे दीजिए।
-5. यह गाय रत्न है, और रत्न राजा के होते हैं; धर्म से यह मेरी है।
-6. वसिष्ठ बोले: न लाख गायों में, न सौ करोड़ में, न चाँदी के ढेरों में दूँगा।
-7. इसी पर टिके हैं मेरे हव्य-कव्य, अग्निहोत्र, यज्ञ, मेरी जीविका।
-8. आवेश में राजा ने बोली बढ़ाई: चौदह हज़ार हाथी, आठ सौ सोने के रथ, एक करोड़ गायें।
+5. रत्न राजा के होते हैं; धर्म से यह गाय मेरी है।
+6. वसिष्ठ बोले: न सौ करोड़ गायों में दूँगा, न चाँदी के ढेरों में।
+7. मेरा अग्निहोत्र और मेरी जीविका इसी पर टिकी है।
+8. आवेश में राजा ने बोली बढ़ाई: चौदह हज़ार हाथी और एक करोड़ गायें।
 9. कभी नहीं, ऋषि बोले; यही मेरा रत्न, यही धन, यही सर्वस्व, यही मेरा जीवन।
-10. बहुत कहने से क्या? यह कामदोहिनी शबला नहीं दूँगा। वसिष्ठ के लिए शबला क्या थी?
+10. बहुत कहने से क्या? शबला नहीं दूँगा। वसिष्ठ के लिए शबला क्या थी?
 
 ## Scene table
 
 | # | Beat | Start s | Spoken s | Pause | Narration | Visual direction | Locator |
 |---|---|---:|---:|---:|---|---|---|
 | 1 | H1+H2 hook | 0.3 | 2.45 | 0.18 | एक गाय के लिए, करोड़ गायों की बोली! | Frame 0: Shabala glowing at the centre of the hermitage; the king at the left reaching for her, a vast herd of tiny cows behind him; Vasishtha at the right, hand on her neck | VR 1.53.20 (vulgate) |
-| 2 | C reveal: the feast | 2.9 | 5.72 | 0.18 | पहले भोज: शबला ने गन्ना, शहद, मदिरा, भात के पहाड़ और दही की नदियाँ बहा दीं। | Shabala glowing amid separate heaps: a steaming mountain of rice, sugarcane and honey pots, a wine jar, a winding stream of curd | VR 1.53.1–3 (vulgate) |
-| 3 | C feasted | 8.8 | 4.09 | 0.18 | पूरी सेना तृप्त हुई; राजा, रनिवास, पुरोहित और मंत्री भी। | The king, a queen, a priest and a minister eating from leaf plates; a faint row of seated soldiers behind | VR 1.53.5–7 (vulgate) |
+| 2 | C reveal: the feast | 2.9 | 5.72 | 0.18 | पहले भोज हुआ: शबला ने भात के पहाड़ और दही की नदियाँ बहा दीं। | Shabala glowing amid separate heaps: a steaming mountain of rice, sugarcane and honey pots, a wine jar, a winding stream of curd | VR 1.53.1–3 (vulgate) |
+| 3 | C feasted | 8.8 | 4.09 | 0.18 | पूरी सेना तृप्त हुई; राजा, पुरोहित और मंत्री भी। | The king, a queen, a priest and a minister eating from leaf plates; a faint row of seated soldiers behind | VR 1.53.5–7 (vulgate) |
 | 4 | E the request | 13.1 | 5.23 | 0.18 | प्रसन्न विश्वामित्र बोले: एक लाख गायें ले लीजिए, शबला मुझे दे दीजिए। | The king leans in, palm held out toward Shabala; small herd vignette above his palm; the sage partly visible behind her | VR 1.53.7–9 (vulgate) |
-| 5 | E the claim | 18.5 | 4.58 | 0.5 | यह गाय रत्न है, और रत्न राजा के होते हैं; धर्म से यह मेरी है। | Close: the king, hand on chest, pointing at Shabala; a bright chalk jewel above her | VR 1.53.9–10 (vulgate) |
-| 6 | T first refusal | 23.6 | 4.42 | 0.18 | वसिष्ठ बोले: न लाख गायों में, न सौ करोड़ में, न चाँदी के ढेरों में दूँगा। | Vasishtha upright, palm raised outward, arm on Shabala's neck; a herd and a silver heap set aside at his feet | VR 1.53.10–12 (vulgate) |
-| 7 | T her worth | 28.2 | 4.74 | 0.18 | इसी पर टिके हैं मेरे हव्य-कव्य, अग्निहोत्र, यज्ञ, मेरी जीविका। | Vasishtha pouring ghee into the sacred fire; Shabala behind him, milk flowing into a clay pot | VR 1.53.13–15, 24 (vulgate) |
-| 8 | E2 the bigger offer | 33.1 | 5.72 | 0.5 | आवेश में राजा ने बोली बढ़ाई: चौदह हज़ार हाथी, आठ सौ सोने के रथ, एक करोड़ गायें। | The king, arms flung wide; vignettes: elephants with gold ornaments, a golden chariot with four white horses, a sea of cows beside gold | VR 1.53.16–21 (vulgate) |
+| 5 | E the claim | 18.5 | 4.58 | 0.5 | रत्न राजा के होते हैं; धर्म से यह गाय मेरी है। | Close: the king, hand on chest, pointing at Shabala; a bright chalk jewel above her | VR 1.53.9–10 (vulgate) |
+| 6 | T first refusal | 23.6 | 4.42 | 0.18 | वसिष्ठ बोले: न सौ करोड़ गायों में दूँगा, न चाँदी के ढेरों में। | Vasishtha upright, palm raised outward, arm on Shabala's neck; a herd and a silver heap set aside at his feet | VR 1.53.10–12 (vulgate) |
+| 7 | T her worth | 28.2 | 4.74 | 0.18 | मेरा अग्निहोत्र और मेरी जीविका इसी पर टिकी है। | Vasishtha pouring ghee into the sacred fire; Shabala behind him, milk flowing into a clay pot | VR 1.53.13–15, 24 (vulgate) |
+| 8 | E2 the bigger offer | 33.1 | 5.72 | 0.5 | आवेश में राजा ने बोली बढ़ाई: चौदह हज़ार हाथी और एक करोड़ गायें। | The king, arms flung wide; vignettes: elephants with gold ornaments, a golden chariot with four white horses, a sea of cows beside gold | VR 1.53.16–21 (vulgate) |
 | 9 | P payoff (verse card) | 39.3 | 5.40 | 0.4 | कभी नहीं, ऋषि बोले; यही मेरा रत्न, यही धन, यही सर्वस्व, यही मेरा जीवन। | Verse card VR 1.53.23 (vulgate) | VR 1.53.22–23 (vulgate) |
-| 10 | N close + question + loop | 45.1 | 5.89 | 0.18 | बहुत कहने से क्या? यह कामदोहिनी शबला नहीं दूँगा। वसिष्ठ के लिए शबला क्या थी? | Frame 0 framing returns: the sage's arm around Shabala; the king's arms down, fists closed; the herd on the horizon | VR 1.53.24–25 (vulgate) |
+| 10 | N close + question + loop | 45.1 | 5.89 | 0.18 | बहुत कहने से क्या? शबला नहीं दूँगा। वसिष्ठ के लिए शबला क्या थी? | Frame 0 framing returns: the sage's arm around Shabala; the king's arms down, fists closed; the herd on the horizon | VR 1.53.24–25 (vulgate) |
 
 ## Verse card (scene 9)
 
@@ -111,3 +111,10 @@ Source: `data/reports/latest_insights.json` (generated 2026-12-15T00:07:38+0530;
 - **A5** (anecdote, n=1; F71): Duplicate of A4 on YouTube evidence; covered by the same hook treatment.
 
 **applied_learnings:** A1 (directional, n=71; partly: stakes in line one, first reveal from about 3 s; 35 s shape not used, approved 45–55 s rule wins), A2 (directional, n=71; applied: closing share question answered in scene 9, 1.53.23), A3 (directional, n=70; same as A1), A4 (anecdote, n=1; applied: native one-line hook under 3.0 s), A5 (anecdote, n=1; duplicate of A4).
+
+## Trim for Maya pacing (2026-12-15, owner-approved; G1 to be re-recorded)
+
+- Why: Maya `maya2:Malini` read the G1 text much slower than the lint estimate; final hi render exceeded the 60 s hard limit. Target render 53–55 s (scene clips ≤51.5 s).
+- New lint estimate 45.03 s (deliberately ~45 s because Maya runs 15–20% slower than the letter calibration for these texts). Scene count, visuals and seeds unchanged (visual parity holds); hook (scene 1), verse card VR 1.53.23 (scene 9) and the closing engagement question kept. The 'Spoken s' and 'Start s' columns above are from the G1 text and are now stale.
+- Dropped entirely (no number changed for anything still narrated): scene 2 sugarcane, honey and wine (1.53.2–3); scene 3 the queens (1.53.6–7); scene 5 the opening clause 'this cow is a jewel'; scene 6 the hundred thousand cows (the hundreds of crores stay); scene 7 havya-kavya and yajna (agnihotra and livelihood stay); scene 8 the eight hundred golden chariots; scene 10 the epithet कामदोहिनी. All dropped items remain true to Valmiki and stay in this file's sources and accuracy notes; the shared images may still show them (sugarcane, wine jar, chariot), which matches the text even though the narration no longer names them.
+- Comma lists shortened (C0028 lesson): lists joined with 'and' instead of commas where possible.

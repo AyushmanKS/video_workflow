@@ -1,0 +1,201 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 54.41,
+  "frames": 1632,
+  "first_word": 0.15,
+  "hook_end": 2.975,
+  "verses": [
+    {
+      "index": 8,
+      "start": 43.88,
+      "end": 48.83
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.155,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.975,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.155,
+      "cut": 3.155,
+      "end": 9.71,
+      "draw_end": 3.955,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.155,
+      "narration_end": 9.53,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "Shabala's Feast"
+    },
+    {
+      "start": 9.71,
+      "cut": 9.71,
+      "end": 15.34,
+      "draw_end": 10.51,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 9.71,
+      "narration_end": 15.16,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 15.34,
+      "cut": 15.34,
+      "end": 20.645,
+      "draw_end": 16.14,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 15.34,
+      "narration_end": 20.465,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 20.645,
+      "cut": 20.645,
+      "end": 25.595,
+      "draw_end": 21.445,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 20.645,
+      "narration_end": 25.095,
+      "kind": "story",
+      "image": 4,
+      "shot": "CU",
+      "move": "tilt",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 25.595,
+      "cut": 25.595,
+      "end": 31.725,
+      "draw_end": 26.395,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 25.595,
+      "narration_end": 31.545,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 31.725,
+      "cut": 31.725,
+      "end": 36.83,
+      "draw_end": 32.525,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 31.725,
+      "narration_end": 36.65,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 36.83,
+      "cut": 36.83,
+      "end": 43.33,
+      "draw_end": 37.63,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 36.83,
+      "narration_end": 43.38,
+      "kind": "story",
+      "image": 7,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 43.33,
+      "cut": 43.88,
+      "end": 48.83,
+      "draw_end": 47.345,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 43.88,
+      "narration_end": 48.98,
+      "kind": "verse",
+      "image": 8
+    },
+    {
+      "start": 48.83,
+      "cut": 49.38,
+      "end": 54.41,
+      "draw_end": 50.18,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 49.38,
+      "narration_end": 53.43,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "What was Shabala to Vasishtha?"
+    }
+  ]
+}

@@ -7,22 +7,22 @@
     "basis": "letters",
     "scene_seconds": [
       2.19,
-      5.74,
-      4.72,
+      4.39,
+      3.54,
       5.57,
       3.37,
-      5.4,
       4.72,
-      6.75,
+      3.04,
+      4.55,
       4.89,
       5.23
     ],
     "pauses": 2.66,
-    "total": 52.39,
-    "words": 86
+    "total": 45.31,
+    "words": 76
   },
   "rate_source": "calibrated 2026-11-16 from 6 renders",
   "findings": [],
-  "at": "2026-12-15T08:48:32+0530",
-  "script_sha256": "0f99c3c91cdf8a51e694a37328332ddda25c0894264eb999d6f336fdc58d32d4"
+  "at": "2026-12-15T10:33:45+0530",
+  "script_sha256": "84435c3138d39110817c9da277a41d441ab3d176f0eb5f8cdd02936f13ce941e"
 }

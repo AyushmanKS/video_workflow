@@ -1,0 +1,201 @@
+{
+  "engine_version": 3,
+  "fps": 30,
+  "total": 65.77,
+  "frames": 1973,
+  "first_word": 0.15,
+  "hook_end": 2.87,
+  "verses": [
+    {
+      "index": 8,
+      "start": 51.27,
+      "end": 58.48
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.0,
+      "cut": 0.0,
+      "end": 3.05,
+      "draw_end": 0.8,
+      "reveal": "hybrid",
+      "transition": "start",
+      "start_drawn": 0.72,
+      "index": 0,
+      "narration_start": 0.15,
+      "narration_end": 2.87,
+      "kind": "story",
+      "image": 0,
+      "shot": "WS",
+      "move": "push",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ]
+    },
+    {
+      "start": 3.05,
+      "cut": 3.05,
+      "end": 11.87,
+      "draw_end": 3.85,
+      "reveal": "fast",
+      "transition": "flash",
+      "start_drawn": 0.0,
+      "index": 1,
+      "narration_start": 3.05,
+      "narration_end": 11.69,
+      "kind": "story",
+      "image": 1,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "divine",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "शबलेची मेजवानी"
+    },
+    {
+      "start": 11.87,
+      "cut": 11.87,
+      "end": 17.65,
+      "draw_end": 12.67,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 2,
+      "narration_start": 11.87,
+      "narration_end": 17.47,
+      "kind": "story",
+      "image": 2,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "right"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 17.65,
+      "cut": 17.65,
+      "end": 23.35,
+      "draw_end": 18.45,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 3,
+      "narration_start": 17.65,
+      "narration_end": 23.17,
+      "kind": "story",
+      "image": 3,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 23.35,
+      "cut": 23.35,
+      "end": 28.97,
+      "draw_end": 24.15,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 4,
+      "narration_start": 23.35,
+      "narration_end": 28.47,
+      "kind": "story",
+      "image": 4,
+      "shot": "CU",
+      "move": "tilt",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 28.97,
+      "cut": 28.97,
+      "end": 36.83,
+      "draw_end": 29.77,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 5,
+      "narration_start": 28.97,
+      "narration_end": 36.65,
+      "kind": "story",
+      "image": 5,
+      "shot": "MS",
+      "move": {
+        "type": "truck",
+        "dir": "left"
+      },
+      "accent": "ashram"
+    },
+    {
+      "start": 36.83,
+      "cut": 36.83,
+      "end": 44.05,
+      "draw_end": 37.63,
+      "reveal": "fast",
+      "transition": "dust",
+      "start_drawn": 0.0,
+      "index": 6,
+      "narration_start": 36.83,
+      "narration_end": 43.87,
+      "kind": "story",
+      "image": 6,
+      "shot": "MS",
+      "move": "push",
+      "accent": "ashram"
+    },
+    {
+      "start": 44.05,
+      "cut": 44.05,
+      "end": 50.72,
+      "draw_end": 44.85,
+      "reveal": "fast",
+      "transition": "cut",
+      "start_drawn": 0.0,
+      "index": 7,
+      "narration_start": 44.05,
+      "narration_end": 50.77,
+      "kind": "story",
+      "image": 7,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ayodhya"
+    },
+    {
+      "start": 50.72,
+      "cut": 51.27,
+      "end": 58.48,
+      "draw_end": 56.317,
+      "reveal": "draw",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 8,
+      "narration_start": 51.27,
+      "narration_end": 58.63,
+      "kind": "verse",
+      "image": 8
+    },
+    {
+      "start": 58.48,
+      "cut": 59.03,
+      "end": 65.77,
+      "draw_end": 59.83,
+      "reveal": "fast",
+      "transition": "erase",
+      "start_drawn": 0.0,
+      "index": 9,
+      "narration_start": 59.03,
+      "narration_end": 64.79,
+      "kind": "story",
+      "image": 9,
+      "shot": "WS",
+      "move": "pull",
+      "accent": "ashram",
+      "overlay": [
+        "godrays"
+      ],
+      "emphasis": "वसिष्ठांसाठी शबला काय होती?"
+    }
+  ]
+}
