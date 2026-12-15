@@ -1,0 +1,35 @@
+{
+  "id": "C0032",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 30,
+  "topic": "The Hundred Sons: Vishvamitra's hundred sons rush at Vasishtha and are burned to ash by his single humkara; their army destroyed, the shamed king hands his kingdom to his one remaining son and goes to the Himalayas to do penance to Shiva for celestial weapons (Valmiki Ramayana 1.55)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-15T15:42:43+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-15T15:42:43+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-15T15:42:43+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-15T15:42:43+0530"
+    }
+  }
+}

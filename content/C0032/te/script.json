@@ -1,0 +1,322 @@
+{
+  "title": "వంద మంది కొడుకులు: వసిష్ఠుని హుంకారం | రామాయణం భాగం 30",
+  "topic": "సర్గ 1.55.6b–20: వసిష్ఠుని హుంకారంతో విశ్వామిత్రుని వంద మంది కొడుకులు బూడిద; సిగ్గుపడిన రాజు ఒక కొడుకుకు రాజ్యమిచ్చి అడవికి, హిమాలయంలో మహాదేవుని కోసం తపస్సు, శివుని నుండి ధనుర్వేదం, అస్త్రాలు, గర్వంతో వసిష్ఠుడు చచ్చినట్టే అనుకోవడం (వాల్మీకి రామాయణం 1.55.5–20, vulgate)",
+  "style": "chalk",
+  "language": "te",
+  "character": "",
+  "engine_version": 3,
+  "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy) and heritage.iitk.ac.in: all three number sarga 55 alike (checked 1.55.4–21 on vr.net; IITK 1.55.7, 9, 11, 12, 17, 20)",
+  "scenes": [
+    {
+      "narration": "వంద మంది రాకుమారులు మునిపై దూకారు.",
+      "keywords": [
+        "వంద",
+        "మునిపై"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Frame 0, the composition-loop anchor. {vasishtha_ashram}. At the right {vasishtha} stands in three-quarter view facing left, calm, one palm raised, mouth open on a single syllable, bright chalk sound-rings bursting from him toward the left. From the left a row of {hundred_princes} in side view facing right, weapons raised mid-charge, the front ones already crumbling into drifting pale chalk ash where the sound-rings touch them, bodies whole and unmarked. Open board between every figure. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "impact"
+        },
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "intro",
+      "swell": true,
+      "seed": 32001
+    },
+    {
+      "narration": "వసిష్ఠుడు హుంకారంతోనే అందరినీ కాల్చేశాడు; క్షణంలో బూడిదయ్యారు.",
+      "keywords": [
+        "హుంకారంతోనే",
+        "బూడిదయ్యారు."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Ash in a moment, first reveal and thumbnail candidate. Wide view of the same clearing: where the princes charged lies a long low drift of pale chalk ash with a few fallen crowns and swords, and empty chariots with riderless horses dissolving into dust; {vasishtha} at the right, palm lowering, untouched and calm; the last chalk sound-ring fading in the air. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "seed": 32002
+    },
+    {
+      "narration": "కొడుకులు, సైన్యం పోవడం చూసి విశ్వామిత్రుడు సిగ్గుతో కుంగిపోయాడు.",
+      "keywords": [
+        "విశ్వామిత్రుడు",
+        "సిగ్గుతో"
+      ],
+      "emphasis": "",
+      "pause": 0.5,
+      "visual": "The king alone. {vishvamitra_king} at the left in three-quarter view facing right, standing beside an empty chariot, head bowed, one hand at his brow in shame; behind him a bare battlefield of ash drifts and broken banners. Plain open board around him. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "grief",
+      "seed": 32003
+    },
+    {
+      "narration": "అలలు లేని కడలిలా, కోరలు విరిగిన పాములా, గ్రహణ సూర్యుడిలా తేజం ఆరిపోయింది.",
+      "keywords": [
+        "కడలిలా,",
+        "తేజం"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.55.9, vulgate). Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "kind": "verse",
+      "tone": "awe",
+      "pacing": "slow",
+      "devanagari": [
+        "समुद्र इव निर्वेगो",
+        "भग्नदंष्ट्र इवोरगः।",
+        "उपरक्त इवादित्यः",
+        "सद्यो निष्प्रभतां गतः॥"
+      ],
+      "source": "Valmiki Ramayana 1.55.9 (vulgate)",
+      "edition": "vulgate (sa.wikisource; reading भग्नदंष्ट्र with valmikiramayan.net and IITK)",
+      "sfx": [
+        {
+          "name": "sea"
+        }
+      ],
+      "seed": 32004
+    },
+    {
+      "narration": "రెక్కలు తెగిన పక్షిలా, ఒక కొడుకుకు రాజ్యమిచ్చి అడవికెళ్ళాడు.",
+      "keywords": [
+        "పక్షిలా,",
+        "అడవికెళ్ళాడు."
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The bird with clipped wings. {vishvamitra_king} at the centre in three-quarter view facing left, crown removed and held out in both hands toward {vishvamitra_son} who kneels to receive it; above them a small chalk bird with clipped wings sits on a bare branch; at the far left a forest path leads into tall trees. Open board between the two figures. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        },
+        {
+          "name": "birds"
+        }
+      ],
+      "melody": "grief",
+      "seed": 32005
+    },
+    {
+      "narration": "హిమాలయంలో మహాదేవుని కృప కోసం ఘోర తపస్సు చేశాడు.",
+      "keywords": [
+        "హిమాలయంలో",
+        "తపస్సు"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "Tapas on the Himalaya. {vishvamitra_ascetic} seated cross-legged in deep meditation on a flat rock in side view facing right, eyes closed, below tall snowy Himalayan peaks; thin chalk lines of heat rise from him into the cold air; wide open board around him. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "wind"
+        }
+      ],
+      "melody": "calm",
+      "seed": 32006
+    },
+    {
+      "narration": "కొంతకాలానికి శివుడు ప్రత్యక్షమై, వరం కోరుకోమన్నాడు.",
+      "keywords": [
+        "శివుడు",
+        "వరం"
+      ],
+      "emphasis": "",
+      "pause": 0.18,
+      "visual": "The giver of boons appears. At the right {rudra_symbol} on a snowy rock, a small chalk bull banner standing beside the trident with open board around it; at the left {vishvamitra_ascetic} bows low with folded hands, facing right. Plain open board between them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "bell"
+        }
+      ],
+      "melody": "calm",
+      "seed": 32007
+    },
+    {
+      "narration": "రాజు ధనుర్వేదమంతా, దేవ దానవ మహర్షుల అస్త్రాలన్నీ కోరాడు.",
+      "keywords": [
+        "ధనుర్వేదమంతా,",
+        "అస్త్రాలన్నీ"
+      ],
+      "emphasis": "",
+      "pause": 0.4,
+      "visual": "The ask. {vishvamitra_ascetic} in three-quarter view facing right, kneeling, hands folded and lifted; around him in the air, a ring of small glowing chalk weapon emblems (bows, discs, spears, arrows of light) begins to take shape, each separate with open board between them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "whoosh"
+        }
+      ],
+      "melody": "rise",
+      "seed": 32008
+    },
+    {
+      "narration": "శివుడు వరమిచ్చి వెళ్ళాడు; రాజు గర్వంతో పౌర్ణమి కడలిలా పొంగాడు.",
+      "keywords": [
+        "వరమిచ్చి",
+        "గర్వంతో"
+      ],
+      "emphasis": "అస్త్రాలన్నీ",
+      "pause": 0.3,
+      "visual": "The astras received. {vishvamitra_ascetic} standing at the centre, arms spread, the ring of glowing weapon emblems spiralling into his chest; at the right edge only the fading outline of the trident and bull banner, the god gone; his chin lifted high, a proud fierce smile. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "whoosh"
+        },
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "swell": true,
+      "seed": 32009
+    },
+    {
+      "narration": "వసిష్ఠుడు చచ్చినట్టేనని తలచాడు. వంద మంది దేనితో బూడిదయ్యారు?",
+      "keywords": [
+        "వసిష్ఠుడు",
+        "బూడిదయ్యారు?"
+      ],
+      "emphasis": "వంద మంది దేనితో బూడిదయ్యారు?",
+      "pause": 0.18,
+      "visual": "The opening composition returns, same framing as frame 0. {vasishtha_ashram}. At the right {vasishtha} stands in three-quarter view facing left, calm, one palm raised, mouth open on a single syllable. At the left {vishvamitra_ascetic} in side view facing right, glowing chalk weapon emblems circling him, chest swelling like a rising tide, tall chalk sea-waves drawn behind him. Open board across the middle. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+      "sfx": [
+        {
+          "name": "sea"
+        },
+        {
+          "name": "rumble"
+        }
+      ],
+      "melody": "rise",
+      "seed": 32010
+    }
+  ],
+  "description": "",
+  "hashtags": [],
+  "thumbnail": {
+    "scene": 2,
+    "devanagari": "",
+    "title": "ఒక్క హుంకారం",
+    "series": "The Epic in Chalk",
+    "episode": "భాగం 30",
+    "subtitle": ""
+  },
+  "sources": [
+    {
+      "ref": "VR 1.55.5–6a",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "a hundred of Vishvamitra's sons (विश्वामित्रसुतानां… शतं), with weapons of many kinds, rushed in fury at Vasishtha, best of those who chant (Ep29's cliff; recap line)"
+    },
+    {
+      "ref": "VR 1.55.6b–7",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "with his humkara alone (हुंकारेणैव) the great sage burned them all (निर्ददाह); with their horses, chariots and foot soldiers the sons were made ash in a moment (भस्मीकृता मुहूर्तेन)"
+    },
+    {
+      "ref": "VR 1.55.8",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "seeing sons (vr.net पुत्रान्; sa सर्वान्) and army destroyed, the glorious Vishvamitra was ashamed and seized by brooding (सव्रीडं चिन्तयाविष्टो)"
+    },
+    {
+      "ref": "VR 1.55.9",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "like a sea without its surge (निर्वेगो), like a snake with broken fangs (भग्नदंष्ट्र इवोरगः), like the eclipsed sun (उपरक्त इवादित्यः), he at once lost his lustre (verse card)"
+    },
+    {
+      "ref": "VR 1.55.10–11",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "his sons and army slain, wretched like a bird with clipped wings (लूनपक्ष इव द्विजः), all strength and zeal gone, he fell into despair (निर्वेदं); he appointed one son (पुत्रमेकं) to the kingdom, bidding him guard the earth by kshatriya dharma, and went to the forest"
+    },
+    {
+      "ref": "VR 1.55.12",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "going to the side of Himavat, frequented by kinnaras and serpents, he did tapas for the grace of Mahadeva (महादेवप्रसादार्थं)"
+    },
+    {
+      "ref": "VR 1.55.13–14",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "in time the lord of gods, bull-bannered (वृषभध्वजः), the boon-giver showed himself; why do you do tapas, king? I am the boon-giver; name the boon you desire"
+    },
+    {
+      "ref": "VR 1.55.15–17",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "bowing, Vishvamitra asked: give me dhanurveda with its limbs, sub-limbs, upanishads and secrets, and let every astra among gods, danavas, great rishis, gandharvas, yakshas and rakshasas dawn in me"
+    },
+    {
+      "ref": "VR 1.55.18–19",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "so be it (एवमस्त्विति), said the lord of gods, and went; having the astras, the mighty Vishvamitra was filled with great pride (दर्पपूर्णः)"
+    },
+    {
+      "ref": "VR 1.55.20",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "swelling in might like the sea at the parva (समुद्र इव पर्वणि), he deemed Vasishtha already slain (हतं मेने… वसिष्ठम्); the story stops here"
+    },
+    {
+      "ref": "VR 1.55.21–28",
+      "edition": "vulgate (sa.wikisource)",
+      "note": "basis for the Next card only: he went to the hermitage and released the astras; the tapovana was burned; sages, disciples, beasts and birds fled; Vasishtha raised his staff (not narrated)"
+    },
+    "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५५&action=raw (fetched 2026-12-15)",
+    "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga55/balasans55.htm (fetched 2026-12-15)",
+    "https://heritage.iitk.ac.in/VRAM/1.55.9 (fetched 2026-12-15)"
+  ],
+  "style_overrides": {
+    "caption_font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+    "caption_font_index": 1,
+    "caption_size": 80,
+    "caption_max_chars": 20
+  },
+  "loop": "composition",
+  "engagement_question": "వంద మంది దేనితో బూడిదయ్యారు?",
+  "next_card": "తర్వాత: ఆశ్రమ దహనం",
+  "learnings": [
+    {
+      "action": "A1",
+      "tier": "directional",
+      "n": 75,
+      "finding": "F10",
+      "how": "Partly applied. Insights generated 2026-12-15T15:33:05+0530 (last_snapshot_age_h 3.9, stale false). Stakes in the first sentence: a hundred princes charge one sage. The first reveal (his humkara alone burns them all to ash in a moment, 1.55.6b–7) is spoken in scene 2, ending at about 8 s; the turn (the king's shame, verse card 1.55.9) starts at about 13–14 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default and 1.55.6b–20 carries the burning, the shame, the abdication, the tapas and Shiva's boon. Conflict noted: A1 prefers 35 s; the approved rule wins."
+    },
+    {
+      "action": "A2",
+      "tier": "directional",
+      "n": 75,
+      "finding": "F24",
+      "how": "Applied. The last spoken line is a share prompt with a real answer in the text: the hundred princes were burned by Vasishtha's humkara alone (हुंकारेणैव, 1.55.6b), spoken in scene 2; also the scene-10 on-screen title. Compare shares/reach with Ep29 (same kind of rewatch question)."
+    },
+    {
+      "action": "A3",
+      "tier": "directional",
+      "n": 70,
+      "finding": "F53",
+      "how": "Same treatment as A1 (YouTube 3–6 d evidence): stakes in line one, first reveal in scene 2 by about 8 s, 45–55 s shape kept under the approved rule."
+    },
+    {
+      "action": "A4",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F12",
+      "how": "Applied. The hook is one short native sentence per language, written in that language, not translated, under 3.0 s by lint. Frame 0 shows the princes' charge meeting Vasishtha's sound-rings, the front ones crumbling to ash, readable muted and at least 70% drawn (O5)."
+    },
+    {
+      "action": "A5",
+      "tier": "anecdote",
+      "n": 1,
+      "finding": "F55",
+      "how": "Duplicate of A4 on YouTube evidence; covered by the same hook treatment."
+    }
+  ],
+  "estimated_seconds": 49.7
+}

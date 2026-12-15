@@ -1,0 +1,117 @@
+[
+ {
+  "text": "A hundred princes charged at one sage.",
+  "type": "contrast / in medias res (1.55.5–6a)",
+  "spoken_s": 2.57,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 30,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Pays off Ep29's cliff and card 'The Hundred Sons' in one line: a hundred armed princes against one sage (विश्वामित्रसुतानां… शतं… अभ्यधावत्, 1.55.5–6a). Stakes in the first sentence, outcome held for scene 2 (first reveal by about 8 s). Frame 0 shows the charge meeting the sage's sound-rings, readable muted. hookscore.py (English-only, 2026-12-15): 31/100 WEAK; advisory only.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15",
+  "hook_to_payoff": "Opens the main loop (a hundred armed princes against one sage: what happens, and what will their father do?). Scene 2 gives the first reveal by about 8 s (his humkara alone burns them all to ash in a moment, 1.55.6b–7); scene 3 the king's shame (1.55.8); scene 4 the turn, verse card 1.55.9 (sea without surge, snake with broken fangs, eclipsed sun); scene 5 one son crowned, the forest (1.55.10–11); scene 6 tapas on the Himalaya for Mahadeva's grace (1.55.12); scene 7 Shiva appears (1.55.13–14); scene 8 the ask (1.55.16–17); scene 9 closes the loop at about 85–90% (Shiva grants it; pride, 1.55.18–20); scene 10 opens the next question (he counts Vasishtha as good as dead, 1.55.20) and ends on the engagement question. The burning of the hermitage (1.55.21) is not told and not counted as the payoff."
+ },
+ {
+  "text": "One sound turned a hundred princes to ash.",
+  "type": "forbidden detail (1.55.6b–7)",
+  "spoken_s": 2.82,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 27,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Striking, but it spends the first reveal in the hook, so scene 2 has nothing to answer. hookscore.py (English-only, 2026-12-15): 32/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "What did a sage do to a hundred armed princes?",
+  "type": "question (1.55.5–7)",
+  "spoken_s": 2.99,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "At the 3.0 s limit; a question hook delays the stake. hookscore.py (English-only, 2026-12-15): 38/100 WEAK (top by the script; advisory only).",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "Like a snake with broken fangs, the king stood alone.",
+  "type": "verse image (1.55.9)",
+  "spoken_s": 3.49,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 21,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Beautiful line from the verse card, but too long and it opens on the aftermath, not the event. hookscore.py (English-only, 2026-12-15): 33/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "He lost a hundred sons, and wanted weapons.",
+  "type": "contrast (1.55.5–17)",
+  "spoken_s": 2.82,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 4,
+   "resonance": 3,
+   "accuracy": 4
+  },
+  "total": 23,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Compresses the whole sarga; 'lost a hundred sons' flattens 'a hundred of his sons' (1.55.5) and gives the plot away. hookscore.py (English-only, 2026-12-15): 36/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ },
+ {
+  "text": "A king lost his army, his sons, and his pride.",
+  "type": "number / list (1.55.4–10)",
+  "spoken_s": 2.82,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 4,
+   "resonance": 3,
+   "accuracy": 5
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": true,
+  "reasoning": "Generic, close to the speed limit, no named opponent. hookscore.py: 37/100 WEAK.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-15"
+ }
+]

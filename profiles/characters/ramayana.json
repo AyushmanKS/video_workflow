@@ -386,6 +386,21 @@
       "prompt": "Vasishtha's hermitage, a flowering forest clearing under tall trees with a few thatched leaf huts at the edges, a small sacred fire at the centre, a clay water pot and a kusha grass mat, soft godrays through the branches",
       "source_episode": "C0028",
       "notes": "VR 1.52. Same framing for scenes 1 and 10 (composition loop). Calm, open board around figures; huts small and low, no domes."
+    },
+    "vishvamitra_ascetic": {
+      "prompt": "the ascetic Vishvamitra, the same strong Indian man as {vishvamitra_king} with warm brown skin, clear chalk-drawn eyes, fierce proud brows, a black beard now streaked with grey, bare head with hair in a high topknot, rudraksha beads, simple ochre cloth, no crown, exactly two arms",
+      "source_episode": "C0032",
+      "notes": "Vishvamitra after giving up the crown (VR 1.55). Scenes 6-10."
+    },
+    "vishvamitra_son": {
+      "prompt": "a young Indian prince, the one surviving son of Vishvamitra, with warm brown skin, clear chalk-drawn eyes, a short crown-less topknot, a simple white dhoti with a gold sash, exactly two arms, kneeling in side view",
+      "source_episode": "C0032",
+      "notes": "The one son who receives the kingdom (VR 1.55.9). Single figure."
+    },
+    "hundred_princes": {
+      "prompt": "five young Indian princes in a spaced row, each a separate whole figure with warm brown skin, clear chalk-drawn eyes, small gold crowns, simple armour over a dhoti, a raised sword or bow, each with exactly two arms, standing well apart from one another",
+      "source_episode": "C0032",
+      "notes": "Stand-in for the hundred sons: a few separate figures only, never a crowd. Turn to ash through sound only, bodies whole."
     }
   },
   "rules": [
