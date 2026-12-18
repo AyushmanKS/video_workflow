@@ -27,6 +27,8 @@ MAX_BYTES = 300 * 1024 * 1024
 TUNNEL_FAILED = 75
 STAGING_REPO = "AyushmanKS/reel-staging"
 STAGING_USER = "AyushmanKS"
+STAGING_ATTEMPTS = 4
+STAGING_WAIT_S = 30
 
 
 def emit(kind, message="", flag=None, **kw):
@@ -280,14 +282,19 @@ class HostedFiles:
         self.files = files
 
     def __enter__(self):
-        try:
-            self.inner = StagedFiles(self.files)
-            urls = self.inner.__enter__()
-            print("  staged on GitHub; Instagram can fetch the video", flush=True)
-            return urls
-        except StagingFailed as e:
-            print(f"  GitHub staging failed ({e}); falling back to the temporary tunnel", flush=True)
-            emit("warning", f"GitHub staging failed ({e}); falling back to the temporary tunnel")
+        for attempt in range(1, STAGING_ATTEMPTS + 1):
+            try:
+                self.inner = StagedFiles(self.files)
+                urls = self.inner.__enter__()
+                print("  staged on GitHub; Instagram can fetch the video", flush=True)
+                return urls
+            except StagingFailed as e:
+                if attempt < STAGING_ATTEMPTS:
+                    print(f"  GitHub staging failed ({e}); retrying in {STAGING_WAIT_S} s (attempt {attempt} of {STAGING_ATTEMPTS})", flush=True)
+                    time.sleep(STAGING_WAIT_S)
+                    continue
+                print(f"  GitHub staging failed ({e}); falling back to the temporary tunnel", flush=True)
+                emit("warning", f"GitHub staging failed ({e}); falling back to the temporary tunnel")
         self.inner = PublicFiles(self.files)
         return self.inner.__enter__()
 
