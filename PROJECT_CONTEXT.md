@@ -478,7 +478,7 @@ shorts-studio/
 - **Brand (2026-11-17):** Chalk Tales package built locally (§27); new episodes run `pipeline promo <ID> --apply` before G3.
 
 **C0032 immediate:** G1 recorded 2026-12-15 (en/hi/te/mr). Next: production — voice (sequential), images (en, reuse), rig.json + rig-qa, render, qa, reviewer G2 review.
-- **AI video track started (2026-12-18).** Second series alongside Ramayana, built from owner reference videos. Inbox `~/Movies/Shorts Studio/references/`. `python -m pipeline refstudy` measures cuts, motion, colour, tempo and narration into `data/refs/<name>/`. Plan and open decisions: `docs/AI_VIDEO_TRACK.md`. Waiting for the owner's references.
+- **AI video track started (2026-12-18).** Second series alongside Ramayana, built from owner reference videos. Inbox `~/Movies/Shorts Studio/references/`. `python -m pipeline refstudy` measures cuts, motion, colour, tempo and narration into `data/refs/<name>/`. Plan and open decisions: `docs/AI_VIDEO_TRACK.md`. Same accounts; niche per video; en/hi/te; slots agreed per video. Waiting for the owner's references.
 
 ## 23. Exact next steps
 **C0020 immediate:** G2 approved 2026-12-01; G3 approved 2026-12-01 for both platforms; next /publish (owner-run) for Dec 2 (YT en/hi 18:30, te 20:30, mr 12:30; IG hi 20:00, en 20:15, te 20:30, mr 20:45 IST).

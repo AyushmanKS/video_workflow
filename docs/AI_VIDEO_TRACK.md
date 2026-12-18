@@ -41,8 +41,8 @@ The owner sees it next to the first scripts. Nothing is copied from the referenc
 5. Render, then QA, then G2.
 6. Packaging, then G3, then `/publish`. This uses the existing queue, Instagram jobs, doctor and no-weekend rule.
 
-## Still to decide with the owner
-- Channel: the same YouTube and Instagram accounts, or new ones.
-- Niche and topic.
-- Languages.
-- Posting slots, so that they don't collide with the Ramayana slots.
+## Decisions (owner, 2026-12-18)
+- **Channel:** the same YouTube and Instagram accounts as Ramayana.
+- **Niche:** the owner gives it per video, along with that video's references.
+- **Languages:** en, hi and te. Marathi is Ramayana only.
+- **Slots:** agreed per video at G3. They avoid the Ramayana slots, the 17:00–20:00 window when the laptop is closed, and weekends. All the publish videos share the YouTube daily cap of 6.
