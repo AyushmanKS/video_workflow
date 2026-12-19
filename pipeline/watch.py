@@ -13,7 +13,7 @@ def busy(cid):
         out = subprocess.run(["ps", "-ax", "-o", "command"], capture_output=True, text=True, timeout=10).stdout
     except (OSError, subprocess.SubprocessError):
         return True
-    keys = (f"pipeline produce {cid}", f"pipeline rig-qa {cid}", f"pipeline qa {cid}", f"studio.py {cid}", f"/content/{cid}/")
+    keys = (f"pipeline aikeys {cid}", f"pipeline produce {cid}", f"pipeline rig-qa {cid}", f"pipeline qa {cid}", f"studio.py {cid}", f"/content/{cid}/")
     return any(k in l for l in out.splitlines() for k in keys if "pipeline watch" not in l)
 
 

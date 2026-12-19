@@ -1,0 +1,48 @@
+{
+  "id": "C0033",
+  "style": "anime-fight",
+  "size": [576, 1024],
+  "steps": 9,
+  "characters": {
+    "ARJUNA": "Arjuna, a lean young Indian warrior prince with dark brown skin, sharp determined eyes, a thin black moustache, long black hair tied back beneath a tall ornate golden crown, gleaming white and gold armour with a gold chest plate and gold arm bands, a white dhoti, holding a huge curved golden longbow",
+    "KARNA": "Karna, a tall broad-shouldered Indian warrior with golden-bronze skin, a stern noble face, a short black beard, long loose black hair, large round shining gold earrings, a bare muscular chest with no armour, a deep maroon dhoti with a gold sash, holding a dark iron longbow with violet glints",
+    "KRISHNA": "Krishna, a youthful Indian charioteer with deep blue-dark skin, calm knowing eyes, a single peacock feather in his black hair, flowing yellow silk garments, a pearl necklace, holding the reins",
+    "SHALYA": "Shalya, an older Indian charioteer with a grey beard, a bronze helmet and brown leather armour, holding the reins",
+    "ABHIMANYU": "Abhimanyu, a brave Indian warrior boy of sixteen with brown skin, a small gold crown and light gold armour, holding a broken chariot wheel as a shield",
+    "ARJUNA_CHARIOT": "a white war chariot drawn by four white horses, a saffron banner with a monkey emblem flying above it",
+    "KARNA_CHARIOT": "a dark bronze war chariot drawn by four dark bay horses, a gold banner with a coiled rope emblem flying above it"
+  },
+  "sheets": [
+    {"id": "arjuna_front", "seed": 3301, "prompt": "character design sheet, full body front view of {ARJUNA}, standing straight, plain warm parchment background"},
+    {"id": "arjuna_34", "seed": 3302, "prompt": "character design sheet, full body three-quarter view of {ARJUNA}, standing, plain warm parchment background"},
+    {"id": "karna_front", "seed": 3303, "prompt": "character design sheet, full body front view of {KARNA}, standing straight, plain warm parchment background"},
+    {"id": "karna_34", "seed": 3304, "prompt": "character design sheet, full body three-quarter view of {KARNA}, standing, plain warm parchment background"},
+    {"id": "krishna_front", "seed": 3305, "prompt": "character design sheet, full body front view of {KRISHNA}, standing straight, plain warm parchment background"},
+    {"id": "krishna_34", "seed": 3306, "prompt": "character design sheet, full body three-quarter view of {KRISHNA}, standing, plain warm parchment background"}
+  ],
+  "keys": [
+    {"id": "01", "beat": 1, "tier": "A", "seed": 3401, "prompt": "vast empty battlefield plain of Kurukshetra at dawn, a huge orange sun rising behind thick drifting dust, tiny silhouettes of distant banners on the horizon, wide open sky in the upper half, extreme wide shot"},
+    {"id": "02", "beat": 2, "tier": "A", "seed": 3402, "prompt": "extreme wide shot of a dusty plain, on the left {ARJUNA_CHARIOT}, on the right {KARNA_CHARIOT}, the two chariots facing each other across open ground, two huge silent armies in rows behind them, banners whipping in strong wind"},
+    {"id": "03", "beat": 3, "tier": "B", "seed": 3403, "prompt": "close-up of {ARJUNA} drawing the golden longbow to full stretch, arrow at his cheek, eyes narrowed at the target, standing in his chariot, wind in his hair"},
+    {"id": "04", "beat": 3, "tier": "A", "seed": 3404, "prompt": "extreme close-up of the eyes of {KARNA}, intense unblinking stare, gold earring catching the sun, dust in the air"},
+    {"id": "05", "beat": 3, "tier": "A", "seed": 3405, "prompt": "four white war horses rearing up in front of a white chariot, hooves high, manes flying, dust exploding from the ground, low angle"},
+    {"id": "06", "beat": 4, "tier": "B", "seed": 3406, "prompt": "wide shot of the sky above a battlefield, two dense storms of arrows flying from left and right and colliding in mid-air, sparks and splintered shafts bursting at the meeting point, chariots small below"},
+    {"id": "07", "beat": 5, "tier": "B", "seed": 3407, "prompt": "{ARJUNA} standing in his chariot releasing a blazing arrow of fire from the golden longbow, the arrow trailing roaring orange flame, embers swirling around him, dynamic low angle"},
+    {"id": "08", "beat": 5, "tier": "B", "seed": 3408, "prompt": "the whole sky filled with raining orange fire, a wall of flame engulfing {KARNA_CHARIOT}, heat haze, glowing embers, wide shot"},
+    {"id": "09", "beat": 6, "tier": "B", "seed": 3409, "prompt": "{KARNA} in his dark bronze chariot loosing an arrow into the sky, the arrow bursting into swirling violet-blue storm clouds and heavy rain falling onto orange fire, clouds of white steam exploding, wide shot"},
+    {"id": "10", "beat": 7, "tier": "B", "seed": 3410, "prompt": "{ARJUNA} in his white chariot loosing an arrow that unleashes a howling wind, violet storm clouds tearing apart into streaks, sand and dust whipping across the frame, banners stretched flat by the gale"},
+    {"id": "11", "beat": 8, "tier": "B", "seed": 3411, "prompt": "close-up of {KARNA} drawing the dark iron longbow, a glowing violet-blue serpent coiled along the arrow shaft with its fanged head at the arrowhead, eyes fierce, violet light on his face"},
+    {"id": "12", "beat": 8, "tier": "A", "seed": 3412, "prompt": "a giant glowing violet-blue serpent arrow flying straight toward the viewer, jaws open, trailing violet energy, battlefield and dust behind, extreme dynamic perspective"},
+    {"id": "13", "beat": 9, "tier": "B", "seed": 3413, "prompt": "{KRISHNA} in the driver's seat of a white war chariot pressing his foot down hard, the chariot wheels sinking into cracking earth, rubble spraying, {ARJUNA} behind him as a violet serpent arrow knocks the golden crown off his head, ground-level low angle"},
+    {"id": "14", "beat": 10, "tier": "B", "seed": 3414, "prompt": "wide shot of two energy beams colliding in the middle of a battlefield, a roaring orange fire beam from the left and a violet-blue beam from the right, a huge red setting sun behind the collision point, two chariots pushed back, shockwave of dust"},
+    {"id": "15", "beat": 10, "tier": "B", "seed": 3415, "prompt": "close-up of {ARJUNA} straining to hold the golden longbow as orange fire pours from it, teeth gritted, hair blown back, violet light pressing against him from the right"},
+    {"id": "16", "beat": 11, "tier": "B", "seed": 3416, "prompt": "{KARNA} standing on the ground beside his dark bronze chariot, both hands gripping a chariot wheel sunk deep in mud and earth, straining with all his strength, muscles tense, dust and long shadows"},
+    {"id": "17", "beat": 11, "tier": "A", "seed": 3417, "prompt": "close-up of {KARNA} with a stricken face, a glowing violet circular sigil of light in front of him breaking apart and fading into sparks, dark dusty background"},
+    {"id": "18", "beat": 12, "tier": "A", "seed": 3418, "prompt": "{KARNA} kneeling beside a sunken chariot wheel, one hand raised open toward the viewer asking him to wait, the dark iron bow on the ground, evening light, medium shot"},
+    {"id": "19", "beat": 12, "tier": "A", "seed": 3419, "prompt": "close-up of {KRISHNA} seated in a white chariot, his calm face turned stern and sorrowful, eyes looking off to the side, red evening light"},
+    {"id": "20", "beat": 12, "tier": "A", "seed": 3420, "prompt": "a translucent ghostly memory image of {ABHIMANYU} alone and surrounded by many warriors closing in with raised swords, faded and dreamlike, pale blue tint"},
+    {"id": "21", "beat": 13, "tier": "B", "seed": 3421, "prompt": "{ARJUNA} drawing the golden longbow with an arrow that glows brilliant white-gold like the sun, rays of light bursting from the arrowhead, his face lit from below, red sunset sky behind"},
+    {"id": "22", "beat": 14, "tier": "A", "seed": 3422, "prompt": "{KARNA} lying fallen beside a sunken chariot wheel, eyes closed, a stream of golden radiance rising from his body up into a large setting sun, peaceful and solemn, wide shot"},
+    {"id": "23", "beat": 15, "tier": "A", "seed": 3423, "prompt": "{ARJUNA} standing in his white chariot lowering the golden longbow, seen from behind against a huge red setting sun over the battlefield, long shadows, smoke drifting"}
+  ]
+}

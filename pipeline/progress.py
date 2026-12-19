@@ -38,6 +38,12 @@ def scene_info(work):
 
 def steps_for(cid):
     m = json.loads((CONTENT / cid / "manifest.json").read_text())
+    if m.get("category") == "ai-video":
+        from . import aikeys
+
+        if not (CONTENT / cid / "visuals.json").exists():
+            return []
+        return [{"name": name, "files": [it["path"] for it in aikeys.items(cid, which)], "rate_key": "images"} for name, which in (("char sheets", "chars"), ("keyframes", "keys"))]
     primary, langs = m["primary_language"], m["languages"]
     voices = json.loads((CONTENT.parent / "profiles" / "voices.json").read_text())
     out = []

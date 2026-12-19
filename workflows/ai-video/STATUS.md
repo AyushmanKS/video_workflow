@@ -18,13 +18,16 @@
 - [x] **G1 approved in chat on 2026-12-19** ("yes keep both, storyboard approved"). The ending and the Abhimanyu flash are both kept.
   - The gate record is still to come. `pipeline approve <ID> script` only hashes `script.json`, so `pipeline aivideo` must add a storyboard gate (hash `content/<ID>/storyboard.md`). The owner then records it in their terminal before G2.
 - [ ] LTX smoke test: one 4 s clip from one keyframe. Time it and review its frames ([LTX_SETUP.md](LTX_SETUP.md)).
-- [ ] Character sheets and keyframes, about 22 images ([03_PRODUCTION.md](03_PRODUCTION.md) §1–2). Reviewer check.
+- [ ] Character sheets and keyframes ([03_PRODUCTION.md](03_PRODUCTION.md) §1–2). Reviewer check.
+  - Prompts and the character lock live in `content/C0033/visuals.json` (6 sheets: Arjuna, Karna, Krishna front + 3/4; 23 keys, 12 tier B = the LTX first frames).
+  - Generator: `python -m pipeline aikeys C0033 [--which chars|keys] [--only 03,07]` (Z-Image Turbo, heavy lock, cached by prompt hash; changing a prompt or seed regenerates only that image). `pipeline watch` now tracks ai-video keyframes.
+  - Run started 2026-12-19 11:03 (about 100 min). Then: `pipeline sheet` on chars and keys, reviewer pass, klein fixes.
 - [ ] 12 LTX motion clips, run overnight as one background job with `pipeline watch`-style Telegram progress (§3).
 - [ ] Tool to build: `pipeline aivideo` (edit, effects, title cards, synth score and SFX, mix, render) (§4–6). **Not written yet.**
 - [ ] QA, the reviewer's contact sheet, then G2.
 - [ ] Packaging and G3 (slots agreed with the owner), then `/publish` ([04_PUBLISH.md](04_PUBLISH.md)).
 
 ## Next action
-1. Check that the LTX download finished ([LTX_SETUP.md](LTX_SETUP.md) § Check). If it didn't, re-run the download; it resumes.
-2. Run the LTX smoke clip.
-3. Character sheets, then keyframes ([03_PRODUCTION.md](03_PRODUCTION.md) §1–2).
+1. When the keyframe run ends: contact sheets + reviewer, then klein fixes or seed changes.
+2. Check that the LTX + Gemma downloads finished ([LTX_SETUP.md](LTX_SETUP.md) § Check); re-run if not (they resume).
+3. LTX smoke clip from `keys/03.png`.
