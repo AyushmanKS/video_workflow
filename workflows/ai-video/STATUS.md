@@ -13,7 +13,8 @@
 - [x] Content folder `content/C0033` created (`pipeline new … --category ai-video --style anime-fight --langs en,hi,te`).
 - [x] Storyboard drafted: `content/C0033/storyboard.md` (15 beats, Karna Parva, Day 17).
 - [x] Disk freed: old Gradle versions, Xcode DerivedData, and the npm, CocoaPods, SwiftPM and VS Code caches (+39 GB; 77 GB free).
-- [ ] **LTX reinstall.** The download was started 2026-12-19 in the old chat: `data/anim_lab/models/ltx-2.3-mlx-q4` (about 20 GB) plus `mlx-community/gemma-3-12b-it-4bit` (about 7.5 GB, HF cache). Verify with [LTX_SETUP.md](LTX_SETUP.md) § Check. The memory patch is already applied in `data/anim_lab/ltx-2-mlx`.
+- [ ] **LTX reinstall.** The download was started 2026-12-19 in the old chat: `data/anim_lab/models/ltx-2.3-mlx-q4` (about 20 GB) plus `mlx-community/gemma-3-12b-it-4bit` (about 7.5 GB, HF cache). Verify with [LTX_SETUP.md](LTX_SETUP.md) § Check.
+  - 10:57: LTX at 1.6 of 20 GB (~3 MB/s, still running). The Gemma cache had been deleted by the disk cleanup; its re-download is queued to start when LTX finishes (log `data/anim_lab/logs/dl_gemma.log`, ends with the HF snapshot path). The memory patch is already applied in `data/anim_lab/ltx-2-mlx`.
 - [x] **G1 approved in chat on 2026-12-19** ("yes keep both, storyboard approved"). The ending and the Abhimanyu flash are both kept.
   - The gate record is still to come. `pipeline approve <ID> script` only hashes `script.json`, so `pipeline aivideo` must add a storyboard gate (hash `content/<ID>/storyboard.md`). The owner then records it in their terminal before G2.
 - [ ] LTX smoke test: one 4 s clip from one keyframe. Time it and review its frames ([LTX_SETUP.md](LTX_SETUP.md)).
