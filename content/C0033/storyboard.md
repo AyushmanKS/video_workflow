@@ -38,6 +38,5 @@
 - **Tier A:** about 18 still shots with camera moves, embers, flashes and impact frames.
 - **Sound:** an original synthesised score at 132 BPM (drums, brass, tanpura) and synthesised SFX, mixed to −14 LUFS.
 
-## Questions for the owner (G1)
-1. Is the ending right: Karna's light entering the sun (in the text), then looping to the sunrise?
-2. Shall I show the Abhimanyu memory flash in beat 12?
+## G1
+The owner approved this in chat on 2026-12-19: "yes keep both, storyboard approved". Both are kept: the ending (Karna's light enters the sun, then the loop to sunrise) and the Abhimanyu flash in beat 12.

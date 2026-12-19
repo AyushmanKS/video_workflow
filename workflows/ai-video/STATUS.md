@@ -14,9 +14,8 @@
 - [x] Storyboard drafted: `content/C0033/storyboard.md` (15 beats, Karna Parva, Day 17).
 - [x] Disk freed: old Gradle versions, Xcode DerivedData, and the npm, CocoaPods, SwiftPM and VS Code caches (+39 GB; 77 GB free).
 - [ ] **LTX reinstall.** The download was started 2026-12-19 in the old chat: `data/anim_lab/models/ltx-2.3-mlx-q4` (about 20 GB) plus `mlx-community/gemma-3-12b-it-4bit` (about 7.5 GB, HF cache). Verify with [LTX_SETUP.md](LTX_SETUP.md) § Check. The memory patch is already applied in `data/anim_lab/ltx-2-mlx`.
-- [ ] **G1: the owner approves the storyboard in chat.** Show them the beat table. Two open questions:
-  1. The ending: Karna's light enters the sun, then the video loops to sunrise.
-  2. The Abhimanyu memory flash in beat 12.
+- [x] **G1 approved in chat on 2026-12-19** ("yes keep both, storyboard approved"). The ending and the Abhimanyu flash are both kept.
+  - The gate record is still to come. `pipeline approve <ID> script` only hashes `script.json`, so `pipeline aivideo` must add a storyboard gate (hash `content/<ID>/storyboard.md`). The owner then records it in their terminal before G2.
 - [ ] LTX smoke test: one 4 s clip from one keyframe. Time it and review its frames ([LTX_SETUP.md](LTX_SETUP.md)).
 - [ ] Character sheets and keyframes, about 22 images ([03_PRODUCTION.md](03_PRODUCTION.md) §1–2). Reviewer check.
 - [ ] 12 LTX motion clips, run overnight as one background job with `pipeline watch`-style Telegram progress (§3).
@@ -25,4 +24,6 @@
 - [ ] Packaging and G3 (slots agreed with the owner), then `/publish` ([04_PUBLISH.md](04_PUBLISH.md)).
 
 ## Next action
-Check that the LTX download finished. Then ask the owner for the G1 storyboard approval, if they haven't given it in chat already.
+1. Check that the LTX download finished ([LTX_SETUP.md](LTX_SETUP.md) § Check). If it didn't, re-run the download; it resumes.
+2. Run the LTX smoke clip.
+3. Character sheets, then keyframes ([03_PRODUCTION.md](03_PRODUCTION.md) §1–2).
