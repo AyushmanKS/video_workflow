@@ -89,42 +89,48 @@
       "beat": 4,
       "tier": "B",
       "seed": 3406,
-      "prompt": "wide shot of the sky above a battlefield, two dense storms of arrows flying from left and right and colliding in mid-air, sparks and splintered shafts bursting at the meeting point, chariots small below"
+      "prompt": "wide shot of the sky above a battlefield, two dense storms of arrows flying from left and right and colliding in mid-air, sparks and splintered shafts bursting at the meeting point, chariots small below",
+      "motion": "embers and splinters streak across the foreground, the two storms of arrows keep flying and colliding in mid-air with bursts of sparks, the camera slowly dollies in toward the collision point, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "07",
       "beat": 5,
       "tier": "B",
       "seed": 3507,
-      "prompt": "{ARJUNA} standing in a white war chariot, both hands on the golden longbow, releasing a single blazing arrow of fire from the bow, the arrow trailing roaring orange flame, embers swirling around him, dynamic low angle"
+      "prompt": "{ARJUNA} standing in a white war chariot, both hands on the golden longbow, releasing a single blazing arrow of fire from the bow, the arrow trailing roaring orange flame, embers swirling around him, dynamic low angle",
+      "motion": "embers swirl across the foreground, the flaming arrow streaks away from the bow trailing roaring orange fire, his hair and cloth whip in the heat, the camera slowly dollies in toward his face, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "08",
       "beat": 5,
       "tier": "B",
       "seed": 3408,
-      "prompt": "the whole sky filled with raining orange fire, a wall of flame engulfing {KARNA_CHARIOT}, heat haze, glowing embers, wide shot"
+      "prompt": "the whole sky filled with raining orange fire, a wall of flame engulfing {KARNA_CHARIOT}, heat haze, glowing embers, wide shot",
+      "motion": "burning embers rain across the foreground, the wall of orange fire surges and rolls over the chariot, heat haze ripples, the camera slowly pushes in, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "09",
       "beat": 6,
       "tier": "B",
       "seed": 3409,
-      "prompt": "{KARNA} in his dark bronze chariot loosing an arrow into the sky, the arrow bursting into swirling violet-blue storm clouds and heavy rain falling onto orange fire, clouds of white steam exploding, wide shot"
+      "prompt": "{KARNA} in his dark bronze chariot loosing an arrow into the sky, the arrow bursting into swirling violet-blue storm clouds and heavy rain falling onto orange fire, clouds of white steam exploding, wide shot",
+      "motion": "rain streaks across the foreground, the violet-blue storm clouds churn and pour down onto the fire, white steam billows upward, the camera slowly pushes in, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "10",
       "beat": 7,
       "tier": "B",
       "seed": 3510,
-      "prompt": "{ARJUNA_CHARIOT} racing across the plain, {KRISHNA} seated at the front holding the reins, {ARJUNA} standing behind him loosing an arrow from the golden longbow that unleashes a howling wind, violet storm clouds tearing apart into streaks above, sand and dust whipping across the frame, banners stretched flat by the gale"
+      "prompt": "{ARJUNA_CHARIOT} racing across the plain, {KRISHNA} seated at the front holding the reins, {ARJUNA} standing behind him loosing an arrow from the golden longbow that unleashes a howling wind, violet storm clouds tearing apart into streaks above, sand and dust whipping across the frame, banners stretched flat by the gale",
+      "motion": "sand and dust whip across the foreground, the chariot races forward, the banners snap in the gale, the violet clouds tear apart into streaks, the camera tracks alongside, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "11",
       "beat": 8,
       "tier": "B",
       "seed": 3411,
-      "prompt": "close-up of {KARNA} drawing the dark iron longbow, a glowing violet-blue serpent coiled along the arrow shaft with its fanged head at the arrowhead, eyes fierce, violet light on his face"
+      "prompt": "close-up of {KARNA} drawing the dark iron longbow, a glowing violet-blue serpent coiled along the arrow shaft with its fanged head at the arrowhead, eyes fierce, violet light on his face",
+      "motion": "violet sparks drift across the foreground, he holds the draw, the string trembling, the glowing serpent on the arrow writhes and flicks its tongue, violet light pulses on his face, the camera slowly dollies in toward his face, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "12",
@@ -138,14 +144,16 @@
       "beat": 9,
       "tier": "B",
       "seed": 3513,
-      "prompt": "low angle shot of {ARJUNA_CHARIOT}, {KRISHNA} seated at the front holding the reins and stamping his foot down hard onto the chariot floor, the chariot wheels sinking into cracking earth with rubble spraying, {ARJUNA} standing behind him, a glowing violet serpent arrow streaking just over his head and knocking his golden crown flying into the air"
+      "prompt": "low angle shot of {ARJUNA_CHARIOT}, {KRISHNA} seated at the front holding the reins and stamping his foot down hard onto the chariot floor, the chariot wheels sinking into cracking earth with rubble spraying, {ARJUNA} standing behind him, a glowing violet serpent arrow streaking just over his head and knocking his golden crown flying into the air",
+      "motion": "rubble and dust spray across the foreground, the chariot wheels sink deeper into the cracking earth, the violet serpent arrow streaks past just over Arjuna's head and the golden crown flies off into the air, the camera holds low and steady, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "14",
       "beat": 10,
       "tier": "B",
       "seed": 3414,
-      "prompt": "wide shot of two energy beams colliding in the middle of a battlefield, a roaring orange fire beam from the left and a violet-blue beam from the right, a huge red setting sun behind the collision point, two chariots pushed back, shockwave of dust"
+      "prompt": "wide shot of two energy beams colliding in the middle of a battlefield, a roaring orange fire beam from the left and a violet-blue beam from the right, a huge red setting sun behind the collision point, two chariots pushed back, shockwave of dust",
+      "motion": "dust and embers streak across the foreground, the orange fire beam and the violet-blue beam push against each other, the collision point flares and pulses, a shockwave ripples outward, the camera slowly pushes in, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "15",
@@ -153,7 +161,8 @@
       "tier": "B",
       "seed": 3415,
       "prompt": "close-up of {ARJUNA} straining to hold the golden longbow as orange fire pours from it, teeth gritted, hair blown back, violet light pressing against him from the right",
-      "edit": "make his hair jet black with no violet tint, keep everything else exactly the same, keep the orange fire"
+      "edit": "make his hair jet black with no violet tint, keep everything else exactly the same, keep the orange fire",
+      "motion": "embers stream across the foreground, he holds the bow against the force, orange fire pouring from it, his arms trembling, his hair blown back, the camera slowly dollies in toward his face, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "16",
@@ -161,7 +170,8 @@
       "tier": "B",
       "seed": 3416,
       "prompt": "{KARNA} standing on the ground beside his dark bronze chariot, both hands gripping a chariot wheel sunk deep in mud and earth, straining with all his strength, muscles tense, dust and long shadows",
-      "edit": "make him lean back and pull hard with both hands gripping the rim of the chariot wheel that is sunk in the earth, keep his face, body, clothes and the background the same"
+      "edit": "make him lean back and pull hard with both hands gripping the rim of the chariot wheel that is sunk in the earth, keep his face, body, clothes and the background the same",
+      "motion": "dust drifts across the foreground, he leans back and heaves at the sunken wheel with all his strength, his muscles straining, the wheel barely moving, the camera slowly pushes in, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "17",
@@ -197,7 +207,8 @@
       "tier": "B",
       "seed": 3421,
       "prompt": "{ARJUNA} drawing the golden longbow with an arrow that glows brilliant white-gold like the sun, rays of light bursting from the arrowhead, his face lit from below, red sunset sky behind",
-      "edit": "make the arrowhead blaze brilliant white-gold like a small sun with big rays of light bursting from it, keep everything else the same"
+      "edit": "make the arrowhead blaze brilliant white-gold like a small sun with big rays of light bursting from it, keep everything else the same",
+      "motion": "golden light particles drift across the foreground, he holds the draw, the arrowhead blazing brighter and brighter like the sun, rays of light flaring outward, the camera slowly dollies in toward the arrowhead, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
       "id": "22",
@@ -213,8 +224,5 @@
       "seed": 3523,
       "prompt": "back view of {ARJUNA}, his back to the viewer, standing in his white chariot facing a huge red setting sun over the battlefield, lowering the golden longbow, long shadows, smoke drifting"
     }
-  ],
-  "clips_only": [
-    "03"
   ]
 }
