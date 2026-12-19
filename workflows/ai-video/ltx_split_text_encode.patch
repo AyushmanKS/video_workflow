@@ -1,0 +1,48 @@
+diff --git a/packages/ltx-pipelines-mlx/src/ltx_pipelines_mlx/utils/blocks.py b/packages/ltx-pipelines-mlx/src/ltx_pipelines_mlx/utils/blocks.py
+index e7ceb30..87dfe28 100644
+--- a/packages/ltx-pipelines-mlx/src/ltx_pipelines_mlx/utils/blocks.py
++++ b/packages/ltx-pipelines-mlx/src/ltx_pipelines_mlx/utils/blocks.py
+@@ -224,6 +224,8 @@ class PromptEncoder:
+         """
+         import os
+ 
++        if os.environ.get("LTX2_SPLIT_TEXT_ENCODE") and self._feature_extractor is None:
++            return self._encode_split(prompt)
+         self.load()
+         assert self._text_encoder is not None
+         assert self._feature_extractor is not None
+@@ -233,6 +235,34 @@ class PromptEncoder:
+         video_embeds, audio_embeds = self._feature_extractor(all_hidden_states, attention_mask=attention_mask)
+         return video_embeds, audio_embeds
+ 
++    def _encode_split(self, prompt: str) -> tuple[mx.array, mx.array]:
++        import os
++
++        max_length = int(os.environ.get("LTX2_GEMMA_MAX_LENGTH", "1024"))
++        self._encoder_kind = select_text_encoder(self.model_dir)
++        if self._text_encoder is None:
++            if self._encoder_kind == "gemma4":
++                from ltx_core_mlx.text_encoders.gemma.encoders.gemma4_encoder import Gemma4TextEncoder
++
++                self._text_encoder = Gemma4TextEncoder()
++                self._text_encoder.load(self.model_dir)
++            else:
++                self._text_encoder = GemmaLanguageModel()
++                self._text_encoder.load(self.gemma_model_id)
++            aggressive_cleanup()
++        hidden, mask = self._text_encoder.encode_all_layers(prompt, max_length=max_length)
++        hidden = list(hidden)
++        _materialize(*hidden, mask)
++        self._text_encoder = None
++        aggressive_cleanup()
++        self._text_encoder = object()
++        try:
++            self.load()
++        finally:
++            self._text_encoder = None
++        video_embeds, audio_embeds = self._feature_extractor(hidden, attention_mask=mask)
++        return video_embeds, audio_embeds
++
+     def __call__(
+         self,
+         prompts: str | list[str],

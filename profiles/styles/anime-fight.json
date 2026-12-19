@@ -1,0 +1,34 @@
+{
+  "name": "anime-fight",
+  "source": "data/refs/fight/study.json (owner reference fight.mp4, measured 2026-12-19); technique only, nothing copied",
+  "format": {"aspect": "9:16", "size": [1080, 1920], "fps": 24, "target_s": [48, 55]},
+  "rhythm": {
+    "avg_shot_s": 0.8,
+    "shot_range_s": [0.1, 4.2],
+    "micro_cuts_s": [0.03, 0.15],
+    "holds": "one 2-2.5 s establishing hold near the start, 1.5-2 s holds at the climax, two 4 s holds at the ending",
+    "tempo_bpm": 132,
+    "cut_to": "drum hits and half beats; impacts land on the downbeat"
+  },
+  "structure": [
+    {"part": "cold open", "t": [0, 5], "what": "a strike already in motion, the opponent's weapon in close-up, one wide establishing hold"},
+    {"part": "build", "t": [5, 14], "what": "first exchange, a line-art impact frame, a fire burst, one fighter thrown back"},
+    {"part": "clash", "t": [14, 29], "what": "leaps, weapon close-ups, alternating fire and violet energy, a huge cross-blast, one fighter downed"},
+    {"part": "climax", "t": [29, 38], "what": "dark turn, both energies collide in a beam struggle in front of a landmark"},
+    {"part": "ending", "t": [38, 54], "what": "the loser kneels, the final strike, a symbolic transformation, the winner's quiet beat that loops to the first frame"}
+  ],
+  "camera_mix": {"push-in": 0.34, "pull-out": 0.25, "static": 0.25, "pan": 0.16},
+  "live_motion_share": 0.65,
+  "shots": ["wide establishing", "extreme weapon close-up", "low-angle hero", "ground-level feet and cracks", "over-the-shoulder exchange", "impact frame"],
+  "transitions": ["hard cut", "white ink line-art impact frame (2-4 frames)", "fire-fill flash", "cloth or dust wipe across lens", "smoke puff"],
+  "particles": ["embers", "sparks", "rubble spray", "dust haze"],
+  "look": {
+    "render": "2D anime cel animation with painted backgrounds, thick clean linework",
+    "palette": "warm desert orange, ochre and sand against a muted teal-grey sky; saturated orange-yellow fire; violet-blue energy as the second accent",
+    "light": "low golden-hour sun, long shadows, dust haze",
+    "prompt_suffix": "2D anime cel animation still, painted background, thick clean ink linework, cinematic composition, low golden-hour sun, long shadows, drifting dust and embers, warm ochre and orange palette with teal-grey sky, high detail, vertical 9:16 frame"
+  },
+  "text": {"title_card": "short per-language title at 0-1.2 s, then no text", "captions": "none (no narration)"},
+  "audio": {"narration": false, "music": "original synthesized score: taiko and dhol drums, low brass stabs, tanpura drone, rising risers into impacts", "sfx": "whoosh, impact boom, fire roar, energy hum, debris", "loudness_lufs": -14},
+  "motion_tiers": {"A": "still + camera move + particles + flashes (wides, close-ups, poses, kneeling, final beat)", "B": "LTX-2.3 image-to-video 4 s clips, cut into 2-5 sub-shots each (strikes, flights, fire, smoke, beam clash)"}
+}

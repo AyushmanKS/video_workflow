@@ -46,3 +46,5 @@ The owner sees it next to the first scripts. Nothing is copied from the referenc
 - **Niche:** the owner gives it per video, along with that video's references.
 - **Languages:** en, hi and te. Marathi is Ramayana only.
 - **Slots:** agreed per video at G3. They avoid the Ramayana slots, the 17:00–20:00 window when the laptop is closed, and weekends. All published videos share the YouTube daily cap of 6.
+
+**Resume point:** `workflows/ai-video/` (README.md, then STATUS.md).
