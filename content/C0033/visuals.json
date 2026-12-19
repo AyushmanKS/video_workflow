@@ -67,7 +67,8 @@
       "beat": 3,
       "tier": "B",
       "seed": 3503,
-      "prompt": "close-up of {ARJUNA} standing in his white war chariot drawing the golden longbow to full stretch, arrow at his cheek, his tall ornate golden crown clearly visible, eyes narrowed at the target, wind in his hair"
+      "prompt": "close-up of {ARJUNA} standing in his white war chariot drawing the golden longbow to full stretch, arrow at his cheek, his tall ornate golden crown clearly visible, eyes narrowed at the target, wind in his hair",
+      "motion": "Arjuna slowly draws the bow to full stretch, the string trembling, wind blowing his hair and cloth, the camera pushes in slowly, dust and embers drift past"
     },
     {
       "id": "04",
@@ -212,5 +213,8 @@
       "seed": 3523,
       "prompt": "back view of {ARJUNA}, his back to the viewer, standing in his white chariot facing a huge red setting sun over the battlefield, lowering the golden longbow, long shadows, smoke drifting"
     }
+  ],
+  "clips_only": [
+    "03"
   ]
 }

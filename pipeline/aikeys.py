@@ -36,6 +36,12 @@ def items(cid, which="all"):
     return out
 
 
+def clip_paths(cid):
+    v, _ = load(cid)
+    only = v.get("clips_only")
+    return [CONTENT / cid / "clips" / f"{k['id']}.mp4" for k in v["keys"] if k.get("tier") == "B" and (not only or k["id"] in only)]
+
+
 def key_of(it):
     return hashlib.sha256(f"{it['prompt']}|{it['seed']}|{it['size']}|{it['steps']}|{MODEL.name}".encode()).hexdigest()[:20]
 

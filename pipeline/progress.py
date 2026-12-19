@@ -6,7 +6,7 @@ from pathlib import Path
 
 from . import CONTENT, DATA
 
-DEFAULT_SECONDS = {"voice:kokoro": 1.5, "voice:veena": 150.0, "images": 100.0, "render": 90.0, "text_scene": 3.0}
+DEFAULT_SECONDS = {"voice:kokoro": 1.5, "voice:veena": 150.0, "images": 100.0, "render": 90.0, "text_scene": 3.0, "ltx": 1020.0}
 RATES = DATA / "rates.json"
 
 
@@ -43,7 +43,11 @@ def steps_for(cid):
 
         if not (CONTENT / cid / "visuals.json").exists():
             return []
-        return [{"name": name, "files": [it["path"] for it in aikeys.items(cid, which)], "rate_key": "images"} for name, which in (("char sheets", "chars"), ("keyframes", "keys"))]
+        steps = [{"name": name, "files": [it["path"] for it in aikeys.items(cid, which)], "rate_key": "images"} for name, which in (("char sheets", "chars"), ("keyframes", "keys"))]
+        clips = aikeys.clip_paths(cid)
+        if clips:
+            steps.append({"name": "motion clips", "files": clips, "rate_key": "ltx"})
+        return steps
     primary, langs = m["primary_language"], m["languages"]
     voices = json.loads((CONTENT.parent / "profiles" / "voices.json").read_text())
     out = []
