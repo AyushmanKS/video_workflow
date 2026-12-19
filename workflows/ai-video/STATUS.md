@@ -21,13 +21,14 @@
 - [ ] Character sheets and keyframes ([03_PRODUCTION.md](03_PRODUCTION.md) §1–2). Reviewer check.
   - Prompts and the character lock live in `content/C0033/visuals.json` (6 sheets: Arjuna, Karna, Krishna front + 3/4; 23 keys, 12 tier B = the LTX first frames).
   - Generator: `python -m pipeline aikeys C0033 [--which chars|keys] [--only 03,07]` (Z-Image Turbo, heavy lock, cached by prompt hash; changing a prompt or seed regenerates only that image). `pipeline watch` now tracks ai-video keyframes.
-  - Run started 2026-12-19 11:03 (about 100 min). Then: `pipeline sheet` on chars and keys, reviewer pass, klein fixes.
+  - Done 2026-12-19 (about 43 s per image, 20 min). Reviewer pass 1 found 9 fixes; fixed by re-prompt and new seed (03, 07, 10, 13, 22, 23) and klein edits recorded as `edit` in visuals.json (15, 16, 21; originals in `keys/orig/`). Pass 2: all pass, none block. 13 (cracks, crown) and 16 (wheel grip) are weak and shown to the owner.
+  - Sheets: `content/C0033/chars_sheet.jpg`, `content/C0033/keys_sheet.jpg`. Waiting for the owner's look.
 - [ ] 12 LTX motion clips, run overnight as one background job with `pipeline watch`-style Telegram progress (§3).
 - [ ] Tool to build: `pipeline aivideo` (edit, effects, title cards, synth score and SFX, mix, render) (§4–6). **Not written yet.**
 - [ ] QA, the reviewer's contact sheet, then G2.
 - [ ] Packaging and G3 (slots agreed with the owner), then `/publish` ([04_PUBLISH.md](04_PUBLISH.md)).
 
 ## Next action
-1. When the keyframe run ends: contact sheets + reviewer, then klein fixes or seed changes.
+1. Owner's verdict on the keys sheet (13 and 16 are the weak ones).
 2. Check that the LTX + Gemma downloads finished ([LTX_SETUP.md](LTX_SETUP.md) § Check); re-run if not (they resume).
 3. LTX smoke clip from `keys/03.png`.
