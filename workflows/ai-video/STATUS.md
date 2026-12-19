@@ -26,10 +26,15 @@
   - Done 2026-12-19 14:32: `content/C0033/clips/03.mp4`, **5 min wall** (not 12–22), Metal peak 7.99 GB, swap +1.6 GB, the split-encode patch works. Reviewer: usable with trim (0–2.4 s; drift after ~3 s), style holds, the camera push is weak and the draw was already full in the key.
   - Batch rules from it: start keys at the start of an action; motion prompts say "holds/continues", "camera slowly dollies in, background stays fixed, same setting", "flat 2D cel anime, consistent linework"; plan 3 s of usable motion per clip; reroll only clips that drift before 2.4 s (pass: spike ratio < 2.5, first-to-last diff < 40).
   - Downloads: `hf` hung twice on `connector.safetensors` at 3.9 GB; finished with `curl -C -` and a SHA-256 check (see LTX_SETUP).
-- [ ] 12 LTX motion clips, run overnight as one background job with `pipeline watch`-style Telegram progress (§3).
-- [ ] Tool to build: `pipeline aivideo` (edit, effects, title cards, synth score and SFX, mix, render) (§4–6). **Not written yet.**
-- [ ] QA, the reviewer's contact sheet, then G2.
+- [x] 12 LTX motion clips, run overnight as one background job with `pipeline watch`-style Telegram progress (§3).
+- [x] Tool built: `pipeline aivideo` (edit, effects, title cards, synth score and SFX, mix, render) (§4–6). Written 2026-12-19: `python -m pipeline aivideo <ID> [--lang en] [--audio-only] [--qa-only]` reads `content/<ID>/edit.json` and renders at about 50 s per language.
+- [x] QA, the reviewer's contact sheet. All three PASS; see `content/C0033/review_g2.md`.
+  - Clips: 9 took 5.5–8.7 min each. The reviewer trimmed 09, 15 and 21; clip 16 uses two takes.
+  - **Key 10 had Krishna firing the bow.** It was regenerated with Arjuna alone (seed 3611) and its clip re-rolled. Lesson: for any shot with both Krishna and Arjuna, check who holds the bow.
+- [ ] **G2: the owner watches `content/C0033/{en,hi,te}/C0033-*.mp4`.** The owner pre-authorised the intermediate steps on 2026-12-19 while away; G2, gate recording and publishing stay with the owner.
 - [ ] Packaging and G3 (slots agreed with the owner), then `/publish` ([04_PUBLISH.md](04_PUBLISH.md)).
 
 ## Next action
-1. Owner OK for the clip batch: the remaining 11 tier-B clips (about 5 min each, so about 1 h) as one background job with `pipeline watch`; remove `clips_only` from visuals.json first.
+1. Owner G2 on the three videos (review note: `content/C0033/review_g2.md`).
+2. Add the storyboard / ai-video gate to `pipeline` so the owner can record G1 and G2 for C0033.
+3. After G2: packaging (publish.json en/hi/te, AI disclosure) and G3 slots ([04_PUBLISH.md](04_PUBLISH.md)).
