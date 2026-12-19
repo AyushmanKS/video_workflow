@@ -870,6 +870,12 @@ def cmd_aikeys(a):
     aikeys.run(a.id, a.which, set(a.only.split(",")) if a.only else None)
 
 
+def cmd_aivideo(a):
+    from . import aivideo
+
+    aivideo.run(a.id, a.lang.split(",") if a.lang else None, audio_only=a.audio_only, qa_only=a.qa_only)
+
+
 def cmd_sheet(a):
     from . import sheet
 
@@ -1208,6 +1214,7 @@ def main():
     p = sp.add_parser("doctor", help="publishing health: every approved post of the last 4 days and upcoming, approved vs live, with plain fixes; --fix applies only fixes inside existing approvals (Instagram jobs at approved times, late Reels inside 24 h, re-queue after network errors, confirm stalled YouTube uploads)"); p.add_argument("--fix", action="store_true"); p.add_argument("--notify", action="store_true", help="also send the report to Telegram when something changed"); p.set_defaults(fn=cmd_doctor)
     p = sp.add_parser("brief", help="short session-start brief: newest §22 status block, §23 immediate steps, episodes touched in the last 4 days (read this instead of all of PROJECT_CONTEXT.md)"); p.set_defaults(fn=cmd_brief)
     p = sp.add_parser("contact", help="one downscaled contact sheet of a rendered video (a frame per scene) for visual review: content/<ID>/<lang>/qa_contact.jpg"); p.add_argument("id"); p.add_argument("--lang", required=True); p.add_argument("--n", type=int, default=12); p.add_argument("--out"); p.set_defaults(fn=cmd_contact)
+    p = sp.add_parser("aivideo", help="AI video track: edit.json -> synthesized score + SFX (-14 LUFS), per-language render with title card, and QA, into content/<ID>/<lang>/<ID>-<lang>.mp4"); p.add_argument("id"); p.add_argument("--lang"); p.add_argument("--audio-only", action="store_true"); p.add_argument("--qa-only", action="store_true"); p.set_defaults(fn=cmd_aivideo)
     p = sp.add_parser("aikeys", help="AI video track: character sheets and keyframes from content/<ID>/visuals.json with Z-Image Turbo (cached by prompt hash)"); p.add_argument("id"); p.add_argument("--which", choices=["all", "chars", "keys"], default="all"); p.add_argument("--only"); p.set_defaults(fn=cmd_aikeys)
     p = sp.add_parser("refstudy", help="analyse reference videos (cuts, shot lengths, camera/subject motion, colour, tempo, narration) from shorts-studio/references into data/refs/<name>/"); p.add_argument("files", nargs="*"); p.add_argument("--no-speech", action="store_true"); p.set_defaults(fn=cmd_refstudy)
     p = sp.add_parser("sheet", help="tile any images into one labelled, downscaled sheet (≤1568 px) so they can be reviewed in one look"); p.add_argument("images", nargs="+"); p.add_argument("--out", required=True); p.add_argument("--cols", type=int); p.set_defaults(fn=cmd_sheet)
