@@ -5,9 +5,9 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from . import DATA
+from . import DATA, ROOT
 
-INBOX = Path.home() / "Movies" / "Shorts Studio" / "references"
+INBOX = ROOT / "references"
 OUT = DATA / "refs"
 VIDEO_EXT = (".mp4", ".mov", ".m4v", ".webm", ".mkv")
 

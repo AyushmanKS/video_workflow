@@ -3,7 +3,7 @@
 Started 2026-12-18 at the owner's request. The owner drops reference AI videos. The studio measures how they are cut and made, and turns that into a reusable style, so that new videos in that style come out of the same gated pipeline. The Ramayana Shorts carry on unchanged and keep priority on the heavy-model lock.
 
 ## 1. Drop references
-Put the files (`.mp4`, `.mov`, `.m4v`, `.webm`) in `~/Movies/Shorts Studio/references/`. One folder per style is fine, for example `references/space-facts/`. Pass those files to the command explicitly.
+Put the files (`.mp4`, `.mov`, `.m4v`, `.webm`) in `shorts-studio/references/`. One folder per style is fine, for example `references/space-facts/`. Pass those files to the command explicitly.
 
 ## 2. Measure: `python -m pipeline refstudy [files]`
 With no arguments it processes every new file in the inbox. It writes `data/refs/<name>/` with these outputs:

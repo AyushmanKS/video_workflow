@@ -35,3 +35,5 @@ content/**/*.log
 .claude/settings.local.json
 .vscode/
 content/*/*/qa_contact.jpg
+
+/references/
