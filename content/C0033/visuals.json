@@ -120,8 +120,8 @@
       "id": "10",
       "beat": 7,
       "tier": "B",
-      "seed": 3510,
-      "prompt": "{ARJUNA_CHARIOT} racing across the plain, {KRISHNA} seated at the front holding the reins, {ARJUNA} standing behind him loosing an arrow from the golden longbow that unleashes a howling wind, violet storm clouds tearing apart into streaks above, sand and dust whipping across the frame, banners stretched flat by the gale",
+      "seed": 3611,
+      "prompt": "{ARJUNA} standing alone on the platform of a white war chariot drawn by four white horses, a saffron banner with a monkey emblem above, he looses an arrow from the golden longbow that unleashes a howling wind, violet storm clouds tearing apart into streaks above, sand and dust whipping across the frame, banners stretched flat by the gale",
       "motion": "sand and dust whip across the foreground, the chariot races forward, the banners snap in the gale, the violet clouds tear apart into streaks, the camera tracks alongside, background stays fixed, same setting, flat 2D cel anime, consistent linework"
     },
     {
@@ -171,7 +171,8 @@
       "seed": 3416,
       "prompt": "{KARNA} standing on the ground beside his dark bronze chariot, both hands gripping a chariot wheel sunk deep in mud and earth, straining with all his strength, muscles tense, dust and long shadows",
       "edit": "make him lean back and pull hard with both hands gripping the rim of the chariot wheel that is sunk in the earth, keep his face, body, clothes and the background the same",
-      "motion": "dust drifts across the foreground, he leans back and heaves at the sunken wheel with all his strength, his muscles straining, the wheel barely moving, the camera slowly pushes in, background stays fixed, same setting, flat 2D cel anime, consistent linework"
+      "motion": "dust drifts across the foreground, he keeps the same standing pose and pulls back steadily on the sunken wheel, arms straining, only his arms and hair move, the wheel shudders slightly, the camera slowly pushes in, background stays fixed, same setting, flat 2D cel anime, consistent linework",
+      "motion_seed": 7
     },
     {
       "id": "17",

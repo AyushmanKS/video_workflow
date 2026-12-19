@@ -238,7 +238,7 @@ def render_frame(n, shots, idx, frames, parts, vig, title, edit, W, H, first_fra
         if s.get("frames", 3) > 3 and k >= 3:
             out = np.clip(out * 0.4 + 0.6, 0, 1)
         return out
-    src_t = s.get("in", 0.0) + t
+    src_t = s.get("in", 0.0) + t * s.get("speed", 1.0)
     src = frames.get(s["src"], src_t, fps)
     z, cx, cy = camera(s, t, edit["seed"] * 97 + idx)
     img = warp(src, z, cx, cy, W, H).astype(np.float32) / 255

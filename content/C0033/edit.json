@@ -1,50 +1,720 @@
 {
   "id": "C0033",
   "fps": 24,
-  "size": [1080, 1920],
+  "size": [
+    1080,
+    1920
+  ],
   "bpm": 132,
   "grid_start": 1.2,
   "seed": 33,
   "titles": {
-    "en": {"lines": ["ARJUNA", "vs", "KARNA"], "sub": "MAHABHARATA BATTLES · EP 1", "font": "/System/Library/Fonts/Avenir Next Condensed.ttc", "index": 0},
-    "hi": {"lines": ["अर्जुन", "बनाम", "कर्ण"], "sub": "महाभारत के युद्ध · एपिसोड 1", "font": "/System/Library/Fonts/Kohinoor.ttc", "index": 3},
-    "te": {"lines": ["అర్జునుడు", "ఢీ", "కర్ణుడు"], "sub": "మహాభారత యుద్ధాలు · ఎపిసోడ్ 1", "font": "/System/Library/Fonts/KohinoorTelugu.ttc", "index": 3}
+    "en": {
+      "lines": [
+        "ARJUNA",
+        "vs",
+        "KARNA"
+      ],
+      "sub": "MAHABHARATA BATTLES · EP 1",
+      "font": "/System/Library/Fonts/Avenir Next Condensed.ttc",
+      "index": 0
+    },
+    "hi": {
+      "lines": [
+        "अर्जुन",
+        "बनाम",
+        "कर्ण"
+      ],
+      "sub": "महाभारत के युद्ध · एपिसोड 1",
+      "font": "/System/Library/Fonts/Kohinoor.ttc",
+      "index": 3
+    },
+    "te": {
+      "lines": [
+        "అర్జునుడు",
+        "ఢీ",
+        "కర్ణుడు"
+      ],
+      "sub": "మహాభారత యుద్ధాలు · ఎపిసోడ్ 1",
+      "font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+      "index": 3
+    }
   },
   "shots": [
-    {"beat": 1, "src": "keys/01.png", "dur": 1.2, "move": "push", "fx": ["dust", "embers"], "title": true, "sfx": [["riser", 0, 1.2]]},
-    {"beat": 2, "src": "keys/02.png", "dur": 2.4, "move": "slowpush", "fx": ["dust"], "hit": "big", "sfx": [["wind", 0, 2.4]]},
-    {"beat": 3, "src": "clips/03.mp4", "in": 0.0, "dur": 0.9, "move": "push", "fx": ["embers"], "hit": "small", "sfx": [["creak", 0.1, 0.6]]},
-    {"beat": 3, "src": "keys/04.png", "dur": 0.45, "move": "punch", "hit": "small", "sfx": [["whoosh", 0, 0.35]]},
-    {"beat": 3, "src": "keys/05.png", "dur": 0.55, "move": "shake", "z": 1.08, "fx": ["dust"], "hit": "small", "sfx": [["debris", 0, 0.5]]},
-    {"beat": 3, "src": "clips/03.mp4", "in": 1.3, "dur": 0.5, "move": "static", "z": 1.35, "cy": 0.42, "sfx": [["riser", 0, 0.5]]},
-    {"beat": 4, "src": "clips/06.mp4", "in": 0.0, "dur": 1.6, "move": "push", "fx": ["embers"], "hit": "big", "sfx": [["whoosh", 0.1, 0.4], ["whoosh", 0.7, 0.4]]},
-    {"beat": 4, "type": "impact", "src": "clips/06.mp4", "at": 1.6, "frames": 3, "hit": "big", "sfx": [["boom", 0, 1.2]]},
-    {"beat": 4, "src": "clips/06.mp4", "in": 1.6, "dur": 1.275, "move": "pull", "z": 1.1, "shake": 0.5, "fx": ["embers"], "sfx": [["debris", 0, 0.8]]},
-    {"beat": 5, "src": "clips/07.mp4", "in": 0.0, "dur": 1.8, "move": "push", "fx": ["embers"], "hit": "small", "sfx": [["fire", 0.2, 1.6], ["whoosh", 0.3, 0.4]]},
-    {"beat": 5, "src": "clips/08.mp4", "in": 0.0, "dur": 2.2, "move": "push", "fx": ["fireflash", "embers"], "hit": "big", "sfx": [["boom", 0, 1.2], ["fire", 0, 2.2]]},
-    {"beat": 6, "src": "clips/09.mp4", "in": 0.0, "dur": 2.5, "move": "push", "fx": ["flash_violet"], "hit": "big", "sfx": [["steam", 0, 2.5], ["boom", 0, 0.9]]},
-    {"beat": 6, "src": "clips/09.mp4", "in": 0.5, "dur": 1.5, "move": "static", "z": 1.4, "cy": 0.35, "sfx": [["steam", 0, 1.5]]},
-    {"beat": 7, "src": "clips/10.mp4", "in": 0.0, "dur": 2.1, "move": "pan", "fx": ["dust", "wipe"], "hit": "small", "sfx": [["wind", 0, 2.1], ["whoosh", 1.8, 0.4]]},
-    {"beat": 7, "src": "clips/10.mp4", "in": 1.2, "dur": 0.9, "move": "push", "z": 1.3, "fx": ["dust"], "sfx": [["whoosh", 0, 0.4]]},
-    {"beat": 8, "src": "clips/11.mp4", "in": 0.0, "dur": 2.4, "move": "push", "fx": ["violet_glow"], "hit": "small", "sfx": [["hum", 0, 2.4]]},
-    {"beat": 8, "src": "keys/12.png", "dur": 1.2, "move": "punch", "shake": 1.0, "fx": ["flash_violet"], "hit": "big", "sfx": [["whoosh", 0, 0.6], ["hum", 0, 1.2]]},
-    {"beat": 8, "src": "clips/11.mp4", "in": 0.6, "dur": 1.4, "move": "static", "z": 1.45, "cy": 0.35, "sfx": [["hum", 0, 1.4], ["riser", 0.4, 1.0]]},
-    {"beat": 9, "src": "clips/13.mp4", "in": 0.0, "dur": 2.4, "move": "shake", "z": 1.08, "fx": ["dust"], "hit": "big", "sfx": [["boom", 0, 1.2], ["debris", 0.2, 2.0]]},
-    {"beat": 9, "type": "impact", "src": "clips/13.mp4", "at": 1.8, "frames": 3, "hit": "big", "sfx": [["boom", 0, 0.8]]},
-    {"beat": 9, "src": "clips/13.mp4", "in": 1.6, "dur": 0.475, "move": "static", "z": 1.35, "sfx": [["debris", 0, 0.45]]},
-    {"beat": 10, "src": "clips/14.mp4", "in": 0.0, "dur": 2.4, "move": "push", "fx": ["embers"], "hit": "big", "sfx": [["boom", 0, 1.2], ["hum", 0, 2.4], ["fire", 0, 2.4]]},
-    {"beat": 10, "src": "clips/15.mp4", "in": 0.0, "dur": 1.6, "move": "push", "shake": 0.6, "fx": ["embers"], "hit": "small", "sfx": [["hum", 0, 1.6], ["fire", 0, 1.6]]},
-    {"beat": 10, "src": "clips/14.mp4", "in": 1.2, "dur": 1.0, "move": "static", "z": 1.4, "fx": ["flash_end"], "hit": "small", "sfx": [["riser", 0, 1.0]]},
-    {"beat": 11, "src": "clips/16.mp4", "in": 0.0, "dur": 2.6, "move": "slowpush", "fx": ["dust"], "hit": "big", "sfx": [["boom", 0, 1.0], ["debris", 0.3, 2.2]]},
-    {"beat": 11, "src": "keys/17.png", "dur": 2.4, "move": "push", "fx": ["violet_fade"], "hit": "small", "sfx": [["hum_fade", 0, 2.4]]},
-    {"beat": 12, "src": "keys/18.png", "dur": 1.8, "move": "slowpush", "fx": ["dust"], "section": "break"},
-    {"beat": 12, "src": "keys/19.png", "dur": 1.4, "move": "push"},
-    {"beat": 12, "src": "keys/20.png", "dur": 0.8, "move": "push", "fx": ["ghost"], "sfx": [["whoosh_soft", 0, 0.8]]},
-    {"beat": 13, "src": "clips/21.mp4", "in": 0.0, "dur": 2.6, "move": "push", "fx": ["gold_glow"], "hit": "small", "sfx": [["hum", 0, 2.6], ["riser", 1.0, 2.5]]},
-    {"beat": 13, "src": "clips/21.mp4", "in": 1.6, "dur": 0.9, "move": "static", "z": 1.4, "cy": 0.4, "fx": ["gold_glow"]},
-    {"beat": 13, "type": "impact", "src": "clips/21.mp4", "at": 2.4, "frames": 6, "hit": "final", "sfx": [["boom", 0, 2.5], ["whoosh", 0, 0.6]]},
-    {"beat": 13, "src": "clips/21.mp4", "in": 2.5, "dur": 0.75, "move": "static", "z": 1.2, "fx": ["whiteout"]},
-    {"beat": 14, "src": "keys/22.png", "dur": 4.0, "move": "slowpush", "fx": ["fade_from_white", "gold_rise"], "section": "ending"},
-    {"beat": 15, "src": "keys/23.png", "dur": 2.0, "move": "pull", "fx": ["embers", "dust", "loop_to_first"], "sfx": [["wind", 0, 2.0]]}
+    {
+      "beat": 1,
+      "src": "keys/01.png",
+      "dur": 1.2,
+      "move": "push",
+      "fx": [
+        "dust",
+        "embers"
+      ],
+      "title": true,
+      "sfx": [
+        [
+          "riser",
+          0,
+          1.2
+        ]
+      ]
+    },
+    {
+      "beat": 2,
+      "src": "keys/02.png",
+      "dur": 2.4,
+      "move": "slowpush",
+      "fx": [
+        "dust"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "wind",
+          0,
+          2.4
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "src": "clips/03.mp4",
+      "in": 0.0,
+      "dur": 0.9,
+      "move": "push",
+      "fx": [
+        "embers"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "creak",
+          0.1,
+          0.6
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "src": "keys/04.png",
+      "dur": 0.45,
+      "move": "punch",
+      "hit": "small",
+      "sfx": [
+        [
+          "whoosh",
+          0,
+          0.35
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "src": "keys/05.png",
+      "dur": 0.55,
+      "move": "shake",
+      "z": 1.08,
+      "fx": [
+        "dust"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "debris",
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "beat": 3,
+      "src": "clips/03.mp4",
+      "in": 1.3,
+      "dur": 0.5,
+      "move": "static",
+      "z": 1.35,
+      "cy": 0.42,
+      "sfx": [
+        [
+          "riser",
+          0,
+          0.5
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "src": "clips/06.mp4",
+      "in": 0.0,
+      "dur": 1.6,
+      "move": "push",
+      "fx": [
+        "embers"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "whoosh",
+          0.1,
+          0.4
+        ],
+        [
+          "whoosh",
+          0.7,
+          0.4
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "type": "impact",
+      "src": "clips/06.mp4",
+      "at": 1.6,
+      "frames": 3,
+      "hit": "big",
+      "sfx": [
+        [
+          "boom",
+          0,
+          1.2
+        ]
+      ]
+    },
+    {
+      "beat": 4,
+      "src": "clips/06.mp4",
+      "in": 1.6,
+      "dur": 1.275,
+      "move": "pull",
+      "z": 1.1,
+      "shake": 0.5,
+      "fx": [
+        "embers"
+      ],
+      "sfx": [
+        [
+          "debris",
+          0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "src": "clips/07.mp4",
+      "in": 0.0,
+      "dur": 1.8,
+      "move": "push",
+      "fx": [
+        "embers"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "fire",
+          0.2,
+          1.6
+        ],
+        [
+          "whoosh",
+          0.3,
+          0.4
+        ]
+      ]
+    },
+    {
+      "beat": 5,
+      "src": "clips/08.mp4",
+      "in": 0.0,
+      "dur": 2.2,
+      "move": "push",
+      "fx": [
+        "fireflash",
+        "embers"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "boom",
+          0,
+          1.2
+        ],
+        [
+          "fire",
+          0,
+          2.2
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "src": "keys/09.png",
+      "dur": 1.3,
+      "move": "push",
+      "fx": [
+        "flash_violet"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "steam",
+          0,
+          1.3
+        ],
+        [
+          "boom",
+          0,
+          0.9
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "src": "clips/09.mp4",
+      "in": 1.25,
+      "dur": 1.4,
+      "move": "push",
+      "sfx": [
+        [
+          "steam",
+          0,
+          1.4
+        ]
+      ]
+    },
+    {
+      "beat": 6,
+      "src": "clips/09.mp4",
+      "in": 1.3,
+      "dur": 1.3,
+      "move": "static",
+      "z": 1.4,
+      "cy": 0.35,
+      "sfx": [
+        [
+          "steam",
+          0,
+          1.3
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "src": "clips/10.mp4",
+      "in": 0.0,
+      "dur": 2.1,
+      "move": "pan",
+      "fx": [
+        "dust",
+        "wipe"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "wind",
+          0,
+          2.1
+        ],
+        [
+          "whoosh",
+          1.8,
+          0.4
+        ]
+      ]
+    },
+    {
+      "beat": 7,
+      "src": "clips/10.mp4",
+      "in": 1.2,
+      "dur": 0.9,
+      "move": "push",
+      "z": 1.3,
+      "fx": [
+        "dust"
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0,
+          0.4
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "src": "clips/11.mp4",
+      "in": 0.0,
+      "dur": 2.4,
+      "move": "push",
+      "fx": [
+        "violet_glow"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "hum",
+          0,
+          2.4
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "src": "keys/12.png",
+      "dur": 1.2,
+      "move": "punch",
+      "shake": 1.0,
+      "fx": [
+        "flash_violet"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "whoosh",
+          0,
+          0.6
+        ],
+        [
+          "hum",
+          0,
+          1.2
+        ]
+      ]
+    },
+    {
+      "beat": 8,
+      "src": "clips/11.mp4",
+      "in": 0.6,
+      "dur": 1.4,
+      "move": "static",
+      "z": 1.45,
+      "cy": 0.35,
+      "sfx": [
+        [
+          "hum",
+          0,
+          1.4
+        ],
+        [
+          "riser",
+          0.4,
+          1.0
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "src": "clips/13.mp4",
+      "in": 0.0,
+      "dur": 2.4,
+      "move": "shake",
+      "z": 1.08,
+      "fx": [
+        "dust"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "boom",
+          0,
+          1.2
+        ],
+        [
+          "debris",
+          0.2,
+          2.0
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "type": "impact",
+      "src": "clips/13.mp4",
+      "at": 1.8,
+      "frames": 3,
+      "hit": "big",
+      "sfx": [
+        [
+          "boom",
+          0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "beat": 9,
+      "src": "clips/13.mp4",
+      "in": 1.6,
+      "dur": 0.475,
+      "move": "static",
+      "z": 1.35,
+      "sfx": [
+        [
+          "debris",
+          0,
+          0.45
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "src": "clips/14.mp4",
+      "in": 0.0,
+      "dur": 2.4,
+      "move": "push",
+      "fx": [
+        "embers"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "boom",
+          0,
+          1.2
+        ],
+        [
+          "hum",
+          0,
+          2.4
+        ],
+        [
+          "fire",
+          0,
+          2.4
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "src": "clips/15.mp4",
+      "in": 0.0,
+      "dur": 1.2,
+      "move": "push",
+      "shake": 0.6,
+      "fx": [
+        "embers"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "hum",
+          0,
+          1.6
+        ],
+        [
+          "fire",
+          0,
+          1.6
+        ]
+      ]
+    },
+    {
+      "beat": 10,
+      "src": "clips/14.mp4",
+      "in": 1.2,
+      "dur": 1.4,
+      "move": "static",
+      "z": 1.4,
+      "fx": [
+        "flash_end"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "riser",
+          0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "src": "clips/16.mp4",
+      "in": 0.5,
+      "dur": 1.5,
+      "move": "slowpush",
+      "fx": [
+        "dust"
+      ],
+      "hit": "big",
+      "sfx": [
+        [
+          "boom",
+          0,
+          1.0
+        ],
+        [
+          "debris",
+          0.3,
+          1.2
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "src": "clips/16.seed42.mp4",
+      "in": 1.6,
+      "dur": 1.1,
+      "move": "push",
+      "z": 1.1,
+      "speed": 0.82,
+      "fx": [
+        "dust"
+      ],
+      "sfx": [
+        [
+          "debris",
+          0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "beat": 11,
+      "src": "keys/17.png",
+      "dur": 2.4,
+      "move": "push",
+      "fx": [
+        "violet_fade"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "hum_fade",
+          0,
+          2.4
+        ]
+      ]
+    },
+    {
+      "beat": 12,
+      "src": "keys/18.png",
+      "dur": 1.8,
+      "move": "slowpush",
+      "fx": [
+        "dust"
+      ],
+      "section": "break"
+    },
+    {
+      "beat": 12,
+      "src": "keys/19.png",
+      "dur": 1.4,
+      "move": "push"
+    },
+    {
+      "beat": 12,
+      "src": "keys/20.png",
+      "dur": 0.8,
+      "move": "push",
+      "fx": [
+        "ghost"
+      ],
+      "sfx": [
+        [
+          "whoosh_soft",
+          0,
+          0.8
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "src": "clips/21.mp4",
+      "in": 0.0,
+      "dur": 2.0,
+      "move": "push",
+      "fx": [
+        "gold_glow"
+      ],
+      "hit": "small",
+      "sfx": [
+        [
+          "hum",
+          0,
+          2.6
+        ],
+        [
+          "riser",
+          1.0,
+          2.5
+        ]
+      ],
+      "speed": 0.8
+    },
+    {
+      "beat": 13,
+      "src": "clips/21.mp4",
+      "in": 0.9,
+      "dur": 1.5,
+      "move": "static",
+      "z": 1.4,
+      "cy": 0.4,
+      "fx": [
+        "gold_glow"
+      ],
+      "speed": 0.47
+    },
+    {
+      "beat": 13,
+      "type": "impact",
+      "src": "clips/21.mp4",
+      "at": 1.55,
+      "frames": 6,
+      "hit": "final",
+      "sfx": [
+        [
+          "boom",
+          0,
+          2.5
+        ],
+        [
+          "whoosh",
+          0,
+          0.6
+        ]
+      ]
+    },
+    {
+      "beat": 13,
+      "src": "clips/21.mp4",
+      "in": 1.55,
+      "dur": 0.75,
+      "move": "static",
+      "z": 1.2,
+      "fx": [
+        "whiteout"
+      ],
+      "speed": 0.0
+    },
+    {
+      "beat": 14,
+      "src": "keys/22.png",
+      "dur": 4.0,
+      "move": "slowpush",
+      "fx": [
+        "fade_from_white",
+        "gold_rise"
+      ],
+      "section": "ending"
+    },
+    {
+      "beat": 15,
+      "src": "keys/23.png",
+      "dur": 2.0,
+      "move": "pull",
+      "fx": [
+        "embers",
+        "dust",
+        "loop_to_first"
+      ],
+      "sfx": [
+        [
+          "wind",
+          0,
+          2.0
+        ]
+      ]
+    }
   ]
 }
