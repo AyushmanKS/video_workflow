@@ -21,6 +21,8 @@ Logs: `data/anim_lab/logs/dl_ltx.log` and `dl_gemma.log`.
 
 Without it, 16 GB swaps hard. In the old patch this was mandatory. The 2026-12-19 version is newly written and **untested until the smoke clip runs**.
 
+**If `hf` hangs on a file** (2026-12-19: `connector.safetensors` stuck at 3.9 GB twice): stop it, move `.cache/huggingface/download/*<sha>.incomplete` to `<file>.part`, run `curl -L -C - --retry 30 --retry-all-errors -o <file>.part https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/main/<file>`, check the size and `shasum -a 256` against `curl -sIL` (`x-linked-size`, `x-linked-etag`), then rename it.
+
 ## Check
 ```
 du -sh data/anim_lab/models/ltx-2.3-mlx-q4            # about 20 GB
@@ -38,7 +40,7 @@ LTX2_SPLIT_TEXT_ENCODE=1 data/anim_lab/venv-ltx/bin/ltx-2-mlx generate --distill
   --image keyframe.png -p "<motion prompt>" -H 1024 -W 576 -f 97 --frame-rate 24 --seed 42 -o out.mp4
 ```
 
-Measured in 2026-11: 12–22 min per 4 s clip, about 8 GB Metal peak. Style held; there was slight drift on detailed props (the crown jewels).
+Measured in 2026-11: 12–22 min per 4 s clip, about 8 GB Metal peak. 2026-12-19 with the split-encode patch: **5 min** per 4 s clip, 7.99 GB Metal peak, swap +1.6 GB. Style held; there was slight drift on detailed props (the crown jewels).
 
 Watch the output for `[estimate]` lines (time projections). Hold `data/heavy.lock`, and never run it alongside a Ramayana voice, image or render job.
 
