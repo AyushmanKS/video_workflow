@@ -362,6 +362,26 @@
       "history": [],
       "at": "2026-12-21T20:54:55+0530",
       "note": ""
+    },
+    "instagram_scheduled:te": {
+      "status": "done",
+      "at": "2026-12-21T20:56:11+0530",
+      "note": "2026-12-22T20:00+05:30"
+    },
+    "instagram_scheduled:mr": {
+      "status": "done",
+      "at": "2026-12-21T20:56:11+0530",
+      "note": "2026-12-22T20:15+05:30"
+    },
+    "instagram_scheduled:hi": {
+      "status": "done",
+      "at": "2026-12-21T20:56:12+0530",
+      "note": "2026-12-22T20:45+05:30"
+    },
+    "instagram_scheduled:en": {
+      "status": "done",
+      "at": "2026-12-21T20:56:12+0530",
+      "note": "2026-12-22T21:00+05:30"
     }
   },
   "platforms": [
