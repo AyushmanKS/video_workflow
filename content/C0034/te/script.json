@@ -1,0 +1,338 @@
+{
+ "title": "వసిష్ఠుని ఆశ్రమ దహనం: విశ్వామిత్రుని అస్త్రాలు | రామాయణం భాగం 31",
+ "topic": "సర్గ 1.55.21–1.56.4: శివుని అస్త్రాలతో విశ్వామిత్రుడు వసిష్ఠుని తపోవనాన్ని కాల్చాడు; మునులు, శిష్యులు, మృగాలు, పక్షులు పారిపోయారు; వసిష్ఠుడు భయపడకండి, సూర్యుడు పొగమంచును చెదరగొట్టినట్టు గాధి కొడుకును నాశనం చేస్తానన్నాడు; రాజును నిందించి దండం ఎత్తాడు; విశ్వామిత్రుడు ఆగ్నేయాస్త్రం ఎత్తాడు; వసిష్ఠుడు బ్రహ్మదండంతో సవాలు చేశాడు (వాల్మీకి రామాయణం 1.55.21–1.56.4, vulgate; బ్రహ్మాస్త్రం 1.56.5–19 తర్వాతి భాగంలో)",
+ "style": "chalk",
+ "language": "te",
+ "character": "",
+ "engine_version": 3,
+ "edition": "vulgate (southern recension), sa.wikisource; verse numbers cross-checked on valmikiramayan.net (Internet Archive copy) and heritage.iitk.ac.in: all three number 1.55.21–28 and 1.56.1–5 alike (IITK checked 1.55.22, 24, 25, 27, 28; 1.56.1, 3, 4)",
+ "scenes": [
+  {
+   "narration": "శివాస్త్రాలతో ఆశ్రమం భగ్గుమంది.",
+   "keywords": [
+    "శివాస్త్రాలతో",
+    "భగ్గుమంది."
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "Frame 0, the composition-loop anchor. {vasishtha_ashram} catching fire. At the left {vishvamitra_ascetic} in side view facing right, one arm thrust forward, a volley of glowing chalk astras (arrows of light, spinning discs, spears of fire) streaking from his hand toward the right; at the right the thatched huts and tall trees of the hermitage bursting into bright chalk flames where the astras land; {vasishtha} small at the far right, standing upright and calm before his huts, facing left. Flames on huts and trees only, no figure burning. Open board between the king and the hermitage. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "impact"
+    },
+    {
+     "name": "fire"
+    }
+   ],
+   "melody": "intro",
+   "swell": true,
+   "seed": 34001
+  },
+  {
+   "narration": "విశ్వామిత్రుడు వసిష్ఠునిపై అస్త్రాలు వదిలాడు; తపోవనం కాలిపోయింది.",
+   "keywords": [
+    "వసిష్ఠునిపై",
+    "తపోవనం"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "The forest of tapas burns, first reveal. Wide view of {vasishtha_ashram}: rows of trees, thatched huts, the sacred fire-altar and a cow-pen all ablaze in tall bright chalk flames, sparks rising into the dark; the last astra streaks still arriving from the left edge. No figure burning. Open board above the flames. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "fire"
+    },
+    {
+     "name": "whoosh"
+    }
+   ],
+   "melody": "rise",
+   "seed": 34002
+  },
+  {
+   "narration": "వందలాది మునులు పారిపోయారు; శిష్యులు, మృగపక్షులు వేలల్లో పరుగెత్తారు.",
+   "keywords": [
+    "మునులు",
+    "వేలల్లో"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "Flight. {ashram_sages} with water pots and bundles running away in many directions, looking back over their shoulders in terror; young disciples among them; deer bounding away and flocks of birds lifting from the burning trees; chalk flames behind them. Each figure separate with open board between them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "birds"
+    },
+    {
+     "name": "fire"
+    }
+   ],
+   "melody": "grief",
+   "seed": 34003
+  },
+  {
+   "narration": "క్షణంలో ఆశ్రమం బోసిపోయింది, బీడులా నిశ్శబ్దమైంది.",
+   "keywords": [
+    "బోసిపోయింది,",
+    "నిశ్శబ్దమైంది."
+   ],
+   "emphasis": "",
+   "pause": 0.5,
+   "visual": "The empty hermitage. {empty_hermitage}: charred tree stumps, collapsed thatch, grey chalk ash drifting over bare ground, a cold fire-altar, not a single creature left; a wide hush of open dark board. No figures. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "wind"
+    }
+   ],
+   "melody": "grief",
+   "seed": 34004
+  },
+  {
+   "narration": "వసిష్ఠుడు, “భయపడకండి! సూర్యుడు పొగమంచును చెరిపినట్టు గాధి సుతుని చెరిపేస్తాను” అన్నాడు.",
+   "keywords": [
+    "“భయపడకండి!",
+    "పొగమంచును"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "quote_src": "VR 1.55.25 (vulgate)",
+   "visual": "A clean Sanskrit verse card on plain dark chalkboard. Render the supplied Sanskrit verse exactly as authored in large, high-contrast, evenly spaced Devanagari (VR 1.55.25, vulgate). Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "kind": "verse",
+   "tone": "awe",
+   "pacing": "slow",
+   "devanagari": [
+    "वदतो वै वसिष्ठस्य",
+    "मा भैरिति मुहुर्मुहुः।",
+    "नाशयाम्यद्य गाधेयं",
+    "नीहारमिव भास्करः॥"
+   ],
+   "source": "Valmiki Ramayana 1.55.25 (vulgate)",
+   "edition": "vulgate (sa.wikisource; reading मा भैरिति with heritage.iitk.ac.in; valmikiramayan.net reads मा भैष्टेति)",
+   "sfx": [
+    {
+     "name": "wind"
+    }
+   ],
+   "seed": 34005
+  },
+  {
+   "narration": "కోపంతో అన్నాడు, “చిరకాలపు ఆశ్రమాన్ని నాశనం చేశావు; మూర్ఖుడా, నువ్వు బతకవు.”",
+   "keywords": [
+    "కోపంతో",
+    "బతకవు.”"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "quote_src": "VR 1.55.26–27 (vulgate)",
+   "visual": "The rebuke. {vasishtha} at the right in three-quarter view facing left, standing amid the ash of his hermitage, one arm stretched out pointing hard at {vishvamitra_ascetic}, brows knitted in fury, mouth open in speech; {vishvamitra_ascetic} at the left in side view facing right, chin raised. Open board between them. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "rumble"
+    }
+   ],
+   "melody": "rise",
+   "seed": 34006
+  },
+  {
+   "narration": "పొగ లేని ప్రళయాగ్నిలా, యముని దండంలా, తన దండం ఎత్తాడు.",
+   "keywords": [
+    "ప్రళయాగ్నిలా,",
+    "దండంలా,"
+   ],
+   "emphasis": "",
+   "pause": 0.18,
+   "visual": "The staff raised. {vasishtha} at the centre in three-quarter view facing left, both hands lifting a plain wooden staff high above his head; the staff glows with a clean white smokeless flame from end to end, a faint chalk ring of light behind it; ash drifting at his feet. Open board around him. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "fire"
+    },
+    {
+     "name": "rumble"
+    }
+   ],
+   "melody": "rise",
+   "seed": 34007
+  },
+  {
+   "narration": "విశ్వామిత్రుడు ఆగ్నేయాస్త్రం ఎత్తి, “ఆగు! ఆగు!” అని గర్జించాడు.",
+   "keywords": [
+    "ఆగ్నేయాస్త్రం",
+    "గర్జించాడు."
+   ],
+   "emphasis": "",
+   "pause": 0.4,
+   "quote_src": "VR 1.56.1 (vulgate)",
+   "visual": "The fire astra. {vishvamitra_ascetic} at the left in side view facing right, feet apart, lifting a blazing chalk arrow of flame overhead, mouth wide in a roar, sparks streaming from the fire astra; the burned grove behind him. Open board in front of him. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "fire"
+    },
+    {
+     "name": "whoosh"
+    }
+   ],
+   "melody": "rise",
+   "seed": 34008
+  },
+  {
+   "narration": "వసిష్ఠుడు బ్రహ్మదండం పట్టి, “ఇక్కడే ఉన్నాను, నీ బలం చూపు” అన్నాడు.",
+   "keywords": [
+    "బ్రహ్మదండం",
+    "బలం"
+   ],
+   "emphasis": "బ్రహ్మదండం",
+   "pause": 0.3,
+   "quote_src": "VR 1.56.3 (vulgate)",
+   "visual": "The Brahmadanda, payoff. {vasishtha} at the right in three-quarter view facing left, feet planted, holding the radiant staff upright before him in one hand, the other palm open in challenge, face calm and fierce; a tall column of white chalk light rising from the staff; open board between him and the left edge. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "bell"
+    },
+    {
+     "name": "rumble"
+    }
+   ],
+   "melody": "rise",
+   "swell": true,
+   "seed": 34009
+  },
+  {
+   "narration": "“నా బ్రహ్మబలం చూడు!” వసిష్ఠుడు ఎవరిని పొగమంచుతో పోల్చాడు?",
+   "keywords": [
+    "బ్రహ్మబలం",
+    "పొగమంచుతో"
+   ],
+   "emphasis": "వసిష్ఠుడు ఎవరిని పొగమంచుతో పోల్చాడు?",
+   "pause": 0.18,
+   "quote_src": "VR 1.56.4 (vulgate)",
+   "visual": "The opening composition returns, same framing as frame 0. At the left {vishvamitra_ascetic} in side view facing right, the blazing fire astra drawn back and aimed; at the right {vasishtha} in three-quarter view facing left, the radiant Brahmadanda raised before him; between them the ash and charred stumps of the burned hermitage, a few last embers glowing. Open board across the middle. Every face is drawn with soft chalk hatching and clear eyes, nose and mouth. Top 12% plain empty dark title board; bottom 25% plain empty dark caption board. At the opening frame the key pose and at least 70% of the essential chalk drawing are already visible and readable. Sparse warm chalk-puppet art on a dark chalkboard, vertical 9:16.",
+   "sfx": [
+    {
+     "name": "fire"
+    },
+    {
+     "name": "rumble"
+    }
+   ],
+   "melody": "rise",
+   "seed": 34010
+  }
+ ],
+ "description": "",
+ "hashtags": [],
+ "thumbnail": {
+  "scene": 2,
+  "devanagari": "",
+  "title": "ఆశ్రమ దహనం",
+  "series": "The Epic in Chalk",
+  "episode": "భాగం 31",
+  "subtitle": ""
+ },
+ "sources": [
+  {
+   "ref": "VR 1.55.20",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "Ep30's cliff: swelling in might like the sea at the parva, he deemed Vasishtha already slain (not narrated; continuity)"
+  },
+  {
+   "ref": "VR 1.55.21",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "then the king went to the hermitage grounds (आश्रमपदं) and released the astras (मुमोचास्त्राणि पार्थिवः), by whose fire the tapovana was burned down (निर्दग्धं चास्त्रतेजसा; vr.net तपोवनं सर्वं)"
+  },
+  {
+   "ref": "VR 1.55.22–23",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "seeing the astra rising, the munis fled in fear by hundreds (शतशो) in all directions; Vasishtha's disciples and the beasts and birds (मृगपक्षिणः) fled in fear by thousands (सहस्रशः)"
+  },
+  {
+   "ref": "VR 1.55.24",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "the great-souled Vasishtha's hermitage was empty (शून्यम्); for a moment it was soundless (निःशब्दम्), like a barren waste (इरिणसंनिभम्)"
+  },
+  {
+   "ref": "VR 1.55.25",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "even as Vasishtha kept saying again and again 'do not fear' (मा भैरिति मुहुर्मुहुः; vr.net मा भैष्टेति): today I destroy Gadhi's son as the sun the mist (नाशयाम्यद्य गाधेयं नीहारमिव भास्करः) (verse card)"
+  },
+  {
+   "ref": "VR 1.55.26–27",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "having said this, the radiant Vasishtha spoke in anger to Vishvamitra: since you destroyed the hermitage long nurtured (चिरसंवृद्धं), you fool of evil conduct (दुराचारो… मूढ), you shall not be (न भविष्यसि)"
+  },
+  {
+   "ref": "VR 1.55.28",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "so saying, in the height of fury, he swiftly raised his staff (दण्डमुद्यम्य), like the smokeless fire of doom (विधूम इव कालाग्निः), like a second rod of Yama (यमदण्डमिवापरम्)"
+  },
+  {
+   "ref": "VR 1.56.1",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "so addressed, mighty Vishvamitra aimed (sa उद्दिश्य; vr.net उत्क्षिप्य, raised) the fire astra (आग्नेयमस्त्रम्) and said 'stand, stand' (तिष्ठ तिष्ठेति)"
+  },
+  {
+   "ref": "VR 1.56.2–3",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "raising the Brahmadanda (ब्रह्मदण्डं समुद्यम्य), like a second staff of Kala, the blessed Vasishtha said in anger: kshatriya-wretch (क्षत्रबन्धो), here I stand (स्थितोऽस्म्येष); show whatever strength you have; today I destroy your pride in your weapons, son of Gadhi"
+  },
+  {
+   "ref": "VR 1.56.4",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "where is your kshatriya strength, and where the great strength of Brahman? See my divine Brahma-strength (पश्य ब्रह्मबलं दिव्यं मम), disgrace of kshatriyas; the story stops here"
+  },
+  {
+   "ref": "VR 1.56.5–19",
+   "edition": "vulgate (sa.wikisource)",
+   "note": "basis for the Next card only: the Brahmadanda quenches the fire astra like water fire (5); every astra hurled is swallowed by the staff (6–13); the Brahmastra is loosed and the three worlds tremble (14–15); Vasishtha swallows it with the staff (16–19) (not narrated)"
+  },
+  "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५५&action=raw (fetched 2026-12-21)",
+  "https://sa.wikisource.org/w/index.php?title=रामायणम्/बालकाण्डम्/सर्गः_५६&action=raw (fetched 2026-12-21)",
+  "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga55/balasans55.htm (fetched 2026-12-21)",
+  "https://web.archive.org/web/2024/https://www.valmikiramayan.net/utf8/baala/sarga56/balasans56.htm (fetched 2026-12-21)",
+  "https://heritage.iitk.ac.in/VRAM/1.55.25 (fetched 2026-12-21)"
+ ],
+ "style_overrides": {
+  "caption_font": "/System/Library/Fonts/KohinoorTelugu.ttc",
+  "caption_font_index": 1,
+  "caption_size": 80,
+  "caption_max_chars": 20
+ },
+ "loop": "composition",
+ "engagement_question": "వసిష్ఠుడు ఎవరిని పొగమంచుతో పోల్చాడు?",
+ "next_card": "తర్వాత: బ్రహ్మాస్త్రం",
+ "learnings": [
+  {
+   "action": "A1",
+   "tier": "directional",
+   "n": 86,
+   "finding": "F76",
+   "how": "Partly applied. Insights generated 2026-12-21T14:29:41+0530 (last_snapshot_age_h 0.0, stale false). Stakes in the first sentence: Shiva's astras set a hermitage ablaze. The first reveal (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21) is spoken in scene 2, ending by about 8 s; the turn (verse card 1.55.25) starts at about 17–18 s. The 35 s shape is not used: the approved 2026-11-26 rule sets 45–55 s by default, and 1.55.21–1.56.4 carries the burning, the flight, the vow, the rebuke and the two raised weapons. Conflict noted: A1 prefers 35 s; the approved rule wins."
+  },
+  {
+   "action": "A2",
+   "tier": "directional",
+   "n": 82,
+   "finding": "F25",
+   "how": "Same treatment as A1 (Instagram 7 d evidence): stakes in line one, first reveal in scene 2 by about 8 s, 45–55 s shape kept under the approved rule."
+  },
+  {
+   "action": "A3",
+   "tier": "directional",
+   "n": 82,
+   "finding": "F40",
+   "how": "Applied. The last spoken line is a share prompt with a real answer in the text: Vasishtha likens Gadhi's son, Vishvamitra, to the mist the sun destroys (नीहारमिव भास्करः, 1.55.25), spoken in scene 5 and shown on the verse card; also the scene-10 on-screen title. Compare shares/reach with Ep30."
+  },
+  {
+   "action": "A4",
+   "tier": "anecdote",
+   "n": 1,
+   "finding": "F78",
+   "how": "Applied. The hook is one short native sentence per language, written in that language, not translated, under 3.0 s by lint. Frame 0 shows the astras streaking from the king into the burning huts and trees, the calm sage before them, readable muted and at least 70% drawn (O5)."
+  },
+  {
+   "action": "A5",
+   "tier": "anecdote",
+   "n": 1,
+   "finding": "F27",
+   "how": "Duplicate of A4 on the same hook rule; covered by the same hook treatment."
+  }
+ ],
+ "estimated_seconds": 52.4
+}

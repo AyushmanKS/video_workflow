@@ -1,0 +1,122 @@
+[
+ {
+  "text": "शिव के अस्त्रों से आश्रम धधका।",
+  "type": "in medias res / stake (1.55.21)",
+  "spoken_s": 2.45,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 5,
+   "specificity": 5,
+   "speed": 5,
+   "resonance": 5,
+   "accuracy": 5
+  },
+  "total": 30,
+  "selected": true,
+  "visual_hook": true,
+  "reasoning": "Selected. Native and short; 'धधक उठा' carries the blaze; pays off Ep30's card 'आश्रम में आग'. Whose hermitage is held for scene 2.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-21",
+  "hook_to_payoff": "Opens the main loop (Shiva's astras set a hermitage ablaze: whose, and what will its sage do?). Scene 2 gives the first reveal by about 8 s (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21); scene 3 the flight of sages, disciples, beasts and birds (1.55.22–23); scene 4 the empty, silent hermitage (1.55.24); scene 5 the turn, verse card 1.55.25 (do not fear; as the sun the mist); scene 6 the rebuke (1.55.26–27); scene 7 the staff raised like the fire of doom (1.55.28); scene 8 the fire astra, 'Stand! Stand!' (1.56.1); scene 9 closes the loop at about 85–90% (the Brahmadanda held up: here I stand, show your strength, 1.56.2–3); scene 10 opens the next question (see my Brahma-power, 1.56.4) and ends on the engagement question. The quenching of the fire astra (1.56.5) and the Brahmastra (1.56.14–19) are not told."
+ },
+ {
+  "text": "सब मुनि भागे, बस वसिष्ठ डटे रहे।",
+  "type": "contrast (1.55.22–25, 1.56.3)",
+  "spoken_s": 2.62,
+  "scores": {
+   "curiosity": 5,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 4
+  },
+  "total": 26,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Strong, but spends the turn in the hook and compresses the text.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-21",
+  "hook_to_payoff": "Opens the main loop (Shiva's astras set a hermitage ablaze: whose, and what will its sage do?). Scene 2 gives the first reveal by about 8 s (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21); scene 3 the flight of sages, disciples, beasts and birds (1.55.22–23); scene 4 the empty, silent hermitage (1.55.24); scene 5 the turn, verse card 1.55.25 (do not fear; as the sun the mist); scene 6 the rebuke (1.55.26–27); scene 7 the staff raised like the fire of doom (1.55.28); scene 8 the fire astra, 'Stand! Stand!' (1.56.1); scene 9 closes the loop at about 85–90% (the Brahmadanda held up: here I stand, show your strength, 1.56.2–3); scene 10 opens the next question (see my Brahma-power, 1.56.4) and ends on the engagement question. The quenching of the fire astra (1.56.5) and the Brahmastra (1.56.14–19) are not told."
+ },
+ {
+  "text": "महादेव का वरदान एक आश्रम पर बरसा।",
+  "type": "contradiction (1.55.18–21)",
+  "spoken_s": 3.27,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 1,
+   "resonance": 5,
+   "accuracy": 4
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Resonant irony; 'वरदान बरसा' is a figure the text does not use.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-21",
+  "hook_to_payoff": "Opens the main loop (Shiva's astras set a hermitage ablaze: whose, and what will its sage do?). Scene 2 gives the first reveal by about 8 s (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21); scene 3 the flight of sages, disciples, beasts and birds (1.55.22–23); scene 4 the empty, silent hermitage (1.55.24); scene 5 the turn, verse card 1.55.25 (do not fear; as the sun the mist); scene 6 the rebuke (1.55.26–27); scene 7 the staff raised like the fire of doom (1.55.28); scene 8 the fire astra, 'Stand! Stand!' (1.56.1); scene 9 closes the loop at about 85–90% (the Brahmadanda held up: here I stand, show your strength, 1.56.2–3); scene 10 opens the next question (see my Brahma-power, 1.56.4) and ends on the engagement question. The quenching of the fire astra (1.56.5) and the Brahmastra (1.56.14–19) are not told."
+ },
+ {
+  "text": "जलते आश्रम में वसिष्ठ ने क्या किया?",
+  "type": "question (1.55.21–28)",
+  "spoken_s": 2.78,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 3,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Question hook delays the stake.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-21",
+  "hook_to_payoff": "Opens the main loop (Shiva's astras set a hermitage ablaze: whose, and what will its sage do?). Scene 2 gives the first reveal by about 8 s (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21); scene 3 the flight of sages, disciples, beasts and birds (1.55.22–23); scene 4 the empty, silent hermitage (1.55.24); scene 5 the turn, verse card 1.55.25 (do not fear; as the sun the mist); scene 6 the rebuke (1.55.26–27); scene 7 the staff raised like the fire of doom (1.55.28); scene 8 the fire astra, 'Stand! Stand!' (1.56.1); scene 9 closes the loop at about 85–90% (the Brahmadanda held up: here I stand, show your strength, 1.56.2–3); scene 10 opens the next question (see my Brahma-power, 1.56.4) and ends on the engagement question. The quenching of the fire astra (1.56.5) and the Brahmastra (1.56.14–19) are not told."
+ },
+ {
+  "text": "सैकड़ों मुनि भागे, एक ऋषि अडिग रहे।",
+  "type": "number / contrast (1.55.22, 1.56.3)",
+  "spoken_s": 2.62,
+  "scores": {
+   "curiosity": 4,
+   "emotion": 4,
+   "specificity": 4,
+   "speed": 5,
+   "resonance": 4,
+   "accuracy": 4
+  },
+  "total": 25,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Good rhythm, loses the fire and the names.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-21",
+  "hook_to_payoff": "Opens the main loop (Shiva's astras set a hermitage ablaze: whose, and what will its sage do?). Scene 2 gives the first reveal by about 8 s (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21); scene 3 the flight of sages, disciples, beasts and birds (1.55.22–23); scene 4 the empty, silent hermitage (1.55.24); scene 5 the turn, verse card 1.55.25 (do not fear; as the sun the mist); scene 6 the rebuke (1.55.26–27); scene 7 the staff raised like the fire of doom (1.55.28); scene 8 the fire astra, 'Stand! Stand!' (1.56.1); scene 9 closes the loop at about 85–90% (the Brahmadanda held up: here I stand, show your strength, 1.56.2–3); scene 10 opens the next question (see my Brahma-power, 1.56.4) and ends on the engagement question. The quenching of the fire astra (1.56.5) and the Brahmastra (1.56.14–19) are not told."
+ },
+ {
+  "text": "जैसे सूरज कोहरे को, वैसे राजा को मिटाऊँगा।",
+  "type": "verse image (1.55.25)",
+  "spoken_s": 2.94,
+  "scores": {
+   "curiosity": 3,
+   "emotion": 3,
+   "specificity": 3,
+   "speed": 4,
+   "resonance": 4,
+   "accuracy": 5
+  },
+  "total": 22,
+  "selected": false,
+  "visual_hook": false,
+  "reasoning": "Beautiful but needs context; long.",
+  "speed_rule": "speed score from the lint estimate: >3.0 s = 1 (fails the hard limit), 2.8–3.0 s = 4, ≤2.8 s = 5",
+  "added": "2026-12-21",
+  "hook_to_payoff": "Opens the main loop (Shiva's astras set a hermitage ablaze: whose, and what will its sage do?). Scene 2 gives the first reveal by about 8 s (Vishvamitra looses them at Vasishtha's hermitage and the tapovana burns, 1.55.21); scene 3 the flight of sages, disciples, beasts and birds (1.55.22–23); scene 4 the empty, silent hermitage (1.55.24); scene 5 the turn, verse card 1.55.25 (do not fear; as the sun the mist); scene 6 the rebuke (1.55.26–27); scene 7 the staff raised like the fire of doom (1.55.28); scene 8 the fire astra, 'Stand! Stand!' (1.56.1); scene 9 closes the loop at about 85–90% (the Brahmadanda held up: here I stand, show your strength, 1.56.2–3); scene 10 opens the next question (see my Brahma-power, 1.56.4) and ends on the engagement question. The quenching of the fire astra (1.56.5) and the Brahmastra (1.56.14–19) are not told."
+ }
+]

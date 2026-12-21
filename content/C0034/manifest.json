@@ -1,0 +1,35 @@
+{
+  "id": "C0034",
+  "series": "RAMAYANA — The Epic in Chalk",
+  "episode": 31,
+  "topic": "The Ashram Burns: armed with Shiva's astras, Vishvamitra attacks Vasishtha's hermitage and burns the tapovana; the sages and birds flee, Vasishtha calms them and raises his Brahmadanda, the staff of Brahma, against the king (Valmiki Ramayana 1.55.21-28, 1.56)",
+  "category": "mythology",
+  "style": "chalk",
+  "languages": [
+    "en",
+    "hi",
+    "te",
+    "mr"
+  ],
+  "primary_language": "en",
+  "engine_version": 3,
+  "format": "short",
+  "stages": {
+    "script:en": {
+      "status": "done",
+      "at": "2026-12-21T14:39:25+0530"
+    },
+    "script:hi": {
+      "status": "done",
+      "at": "2026-12-21T14:39:25+0530"
+    },
+    "script:te": {
+      "status": "done",
+      "at": "2026-12-21T14:39:25+0530"
+    },
+    "script:mr": {
+      "status": "done",
+      "at": "2026-12-21T14:39:25+0530"
+    }
+  }
+}
