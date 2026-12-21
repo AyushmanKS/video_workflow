@@ -1,0 +1,176 @@
+{
+  "checked_at": "2026-12-19T16:04:18",
+  "results": {
+    "en": [
+      {
+        "check": "sources_present",
+        "ok": true,
+        "detail": "all clips and keys present"
+      },
+      {
+        "check": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "check": "fps",
+        "ok": true,
+        "detail": "24/1"
+      },
+      {
+        "check": "duration_target",
+        "ok": true,
+        "detail": "52.58 s (target 48-55)"
+      },
+      {
+        "check": "duration_hard_limit",
+        "ok": true,
+        "detail": "52.58 s"
+      },
+      {
+        "check": "audio_stream",
+        "ok": true,
+        "detail": "{\"sr\": \"48000\", \"ch\": 2}"
+      },
+      {
+        "check": "loudness",
+        "ok": true,
+        "detail": "-14.1 LUFS"
+      },
+      {
+        "check": "true_peak",
+        "ok": true,
+        "detail": "-1.5 dBTP"
+      },
+      {
+        "check": "black_frames",
+        "ok": true,
+        "detail": "0 segments"
+      },
+      {
+        "check": "frozen_video",
+        "ok": true,
+        "detail": "none"
+      },
+      {
+        "check": "audio_silence",
+        "ok": true,
+        "detail": "0 gaps"
+      }
+    ],
+    "hi": [
+      {
+        "check": "sources_present",
+        "ok": true,
+        "detail": "all clips and keys present"
+      },
+      {
+        "check": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "check": "fps",
+        "ok": true,
+        "detail": "24/1"
+      },
+      {
+        "check": "duration_target",
+        "ok": true,
+        "detail": "52.58 s (target 48-55)"
+      },
+      {
+        "check": "duration_hard_limit",
+        "ok": true,
+        "detail": "52.58 s"
+      },
+      {
+        "check": "audio_stream",
+        "ok": true,
+        "detail": "{\"sr\": \"48000\", \"ch\": 2}"
+      },
+      {
+        "check": "loudness",
+        "ok": true,
+        "detail": "-14.1 LUFS"
+      },
+      {
+        "check": "true_peak",
+        "ok": true,
+        "detail": "-1.5 dBTP"
+      },
+      {
+        "check": "black_frames",
+        "ok": true,
+        "detail": "0 segments"
+      },
+      {
+        "check": "frozen_video",
+        "ok": true,
+        "detail": "none"
+      },
+      {
+        "check": "audio_silence",
+        "ok": true,
+        "detail": "0 gaps"
+      }
+    ],
+    "te": [
+      {
+        "check": "sources_present",
+        "ok": true,
+        "detail": "all clips and keys present"
+      },
+      {
+        "check": "resolution",
+        "ok": true,
+        "detail": "1080x1920"
+      },
+      {
+        "check": "fps",
+        "ok": true,
+        "detail": "24/1"
+      },
+      {
+        "check": "duration_target",
+        "ok": true,
+        "detail": "52.58 s (target 48-55)"
+      },
+      {
+        "check": "duration_hard_limit",
+        "ok": true,
+        "detail": "52.58 s"
+      },
+      {
+        "check": "audio_stream",
+        "ok": true,
+        "detail": "{\"sr\": \"48000\", \"ch\": 2}"
+      },
+      {
+        "check": "loudness",
+        "ok": true,
+        "detail": "-14.1 LUFS"
+      },
+      {
+        "check": "true_peak",
+        "ok": true,
+        "detail": "-1.5 dBTP"
+      },
+      {
+        "check": "black_frames",
+        "ok": true,
+        "detail": "0 segments"
+      },
+      {
+        "check": "frozen_video",
+        "ok": true,
+        "detail": "none"
+      },
+      {
+        "check": "audio_silence",
+        "ok": true,
+        "detail": "0 gaps"
+      }
+    ]
+  }
+}
