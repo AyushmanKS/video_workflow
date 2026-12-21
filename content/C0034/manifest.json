@@ -148,6 +148,60 @@
       "status": "done",
       "at": "2026-12-21T20:32:15+0530",
       "note": "warn (report #351)"
+    },
+    "gate:final": {
+      "status": "approved",
+      "langs": [
+        "en",
+        "hi",
+        "te",
+        "mr"
+      ],
+      "entries": {
+        "en": {
+          "status": "approved",
+          "at": "2026-12-21T20:48:20+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "4e6c20a98ab95e3a52fd98df818450b4a197373187227411763e862bc28f9be9",
+          "file": "content/C0034/en/C0034-en.mp4",
+          "qa_report_id": 348
+        },
+        "hi": {
+          "status": "approved",
+          "at": "2026-12-21T20:48:20+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "91781eee6170b59e9a6b086b0ab8f78cf0893d6c7450c709a7198b57e38e3938",
+          "file": "content/C0034/hi/C0034-hi.mp4",
+          "qa_report_id": 352
+        },
+        "te": {
+          "status": "approved",
+          "at": "2026-12-21T20:48:20+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "a15e2ecd85e5563015ae12fb3e5329d25cf21d917887e8a9d33d13ae6ea195f1",
+          "file": "content/C0034/te/C0034-te.mp4",
+          "qa_report_id": 353
+        },
+        "mr": {
+          "status": "approved",
+          "at": "2026-12-21T20:48:20+0530",
+          "by": "owner",
+          "channel": "terminal",
+          "note": "",
+          "sha256": "37c93d41bac28aaf01cfa8050fe6a3f8d0e14307fc823e6022470c63f6248961",
+          "file": "content/C0034/mr/C0034-mr.mp4",
+          "qa_report_id": 351
+        }
+      },
+      "history": [],
+      "at": "2026-12-21T20:48:20+0530",
+      "note": ""
     }
   }
 }
